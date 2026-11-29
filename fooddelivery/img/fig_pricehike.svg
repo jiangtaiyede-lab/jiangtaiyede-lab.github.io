@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="2027年1月・2月・3月のカレンダーと出荷価格改定の値札の図解（自作イラスト）"><rect width="800" height="450" fill="#e9f4ea"/>
+<g>
+<rect x="35" y="70" width="220" height="245" rx="14" fill="#ffffff" stroke="#2e7d32" stroke-width="7"/>
+<rect x="35" y="70" width="220" height="56" rx="14" fill="#2e7d32"/>
+<rect x="35" y="112" width="220" height="14" fill="#2e7d32"/>
+<circle cx="80" cy="58" r="12" fill="#ffffff" stroke="#2e7d32" stroke-width="6"/>
+<circle cx="210" cy="58" r="12" fill="#ffffff" stroke="#2e7d32" stroke-width="6"/>
+<text x="145" y="110" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">2027年1月</text>
+<text x="145" y="225" font-size="76" font-weight="900" fill="#ff0000" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">1日</text>
+<text x="145" y="272" font-size="21" font-weight="800" fill="#20262b" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">明治</text>
+<text x="145" y="298" font-size="16" font-weight="700" fill="#5c676d" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">出荷分から</text>
+</g>
+<g>
+<rect x="290" y="70" width="220" height="245" rx="14" fill="#ffffff" stroke="#2e7d32" stroke-width="7"/>
+<rect x="290" y="70" width="220" height="56" rx="14" fill="#2e7d32"/>
+<rect x="290" y="112" width="220" height="14" fill="#2e7d32"/>
+<circle cx="335" cy="58" r="12" fill="#ffffff" stroke="#2e7d32" stroke-width="6"/>
+<circle cx="465" cy="58" r="12" fill="#ffffff" stroke="#2e7d32" stroke-width="6"/>
+<text x="400" y="110" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">2027年2月</text>
+<text x="400" y="225" font-size="76" font-weight="900" fill="#ff0000" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">1日</text>
+<text x="400" y="272" font-size="21" font-weight="800" fill="#20262b" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">紀文・ニッスイ</text>
+<text x="400" y="298" font-size="16" font-weight="700" fill="#5c676d" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">ウミオス（納品・店着分）</text>
+</g>
+<g>
+<rect x="545" y="70" width="220" height="245" rx="14" fill="#ffffff" stroke="#2e7d32" stroke-width="7"/>
+<rect x="545" y="70" width="220" height="56" rx="14" fill="#2e7d32"/>
+<rect x="545" y="112" width="220" height="14" fill="#2e7d32"/>
+<circle cx="590" cy="58" r="12" fill="#ffffff" stroke="#2e7d32" stroke-width="6"/>
+<circle cx="720" cy="58" r="12" fill="#ffffff" stroke="#2e7d32" stroke-width="6"/>
+<text x="655" y="110" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">2027年3月</text>
+<text x="655" y="225" font-size="76" font-weight="900" fill="#ff0000" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">1日</text>
+<text x="655" y="272" font-size="21" font-weight="800" fill="#20262b" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">キッコーマン</text>
+<text x="655" y="298" font-size="16" font-weight="700" fill="#5c676d" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">納品分から</text>
+</g>
+<g transform="rotate(-3 400 375)">
+<rect x="215" y="345" width="370" height="60" rx="12" fill="#ffd900" stroke="#2e7d32" stroke-width="6"/>
+<circle cx="248" cy="375" r="10" fill="#e9f4ea" stroke="#2e7d32" stroke-width="5"/>
+<text x="408" y="386" font-size="27" font-weight="900" fill="#20262b" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif">出荷価格の改定</text>
+</g>
+</svg>
