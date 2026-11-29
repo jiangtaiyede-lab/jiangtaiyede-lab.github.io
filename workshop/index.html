@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ムスビデザイン工房｜メニュー表・名刺・チラシなど紙もののデザイン</title>
+<meta name="description" content="ムスビデザイン工房のサービスと作例の一覧です。メニュー表・名刺・チラシ・パンフレットなど紙もののデザインを、ココナラで承っています。">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+  body { font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif; color:#1c2430; background:#fdfcf9; line-height:1.6; }
+  img { display:block; max-width:100%; }
+  a { color:inherit; }
+  header { position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; height:56px; padding:0 20px; background:rgba(255,255,255,.96); border-bottom:1px solid #eee; }
+  .brandmark { display:flex; align-items:center; gap:9px; text-decoration:none; font-weight:900; font-size:17px; letter-spacing:.06em; color:#111; }
+  nav.main { display:flex; gap:20px; }
+  nav.main a { font-size:13.5px; font-weight:700; text-decoration:none; white-space:nowrap; }
+  nav.main a:hover { text-decoration:underline; }
+  @media (max-width:599px) { nav.main { gap:13px; } nav.main a { font-size:12.5px; } }
+
+  .ws-hero { background:#16283f; color:#fff; padding:52px 20px 44px; text-align:center; }
+  .ws-plate { display:inline-block; border:1.5px solid #c9a45c; outline:1.5px solid rgba(201,164,92,.45); outline-offset:5px; padding:26px 34px 22px; max-width:100%; }
+  .ws-kicker { font-size:12.5px; font-weight:800; letter-spacing:.28em; color:#c9a45c; }
+  .ws-name { margin-top:8px; font-family:'Hiragino Mincho ProN','Hiragino Mincho Pro','Yu Mincho','YuMincho',serif; font-size:clamp(30px,7.5vw,52px); font-weight:700; line-height:1.2; letter-spacing:.06em; }
+  .ws-catch { margin-top:12px; font-size:clamp(14px,3.6vw,17px); font-weight:700; line-height:1.7; }
+  .ws-lead { max-width:680px; margin:22px auto 0; font-size:14px; line-height:1.9; color:#e8ecf2; text-align:left; }
+  .ws-btn { display:inline-block; margin-top:24px; background:#c9a45c; color:#16283f; font-weight:900; font-size:15px; text-decoration:none; padding:13px 32px; border-radius:999px; }
+  .ws-strip { max-width:860px; margin:30px auto 0; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .ws-strip img { width:100%; height:150px; object-fit:cover; object-position:top; border-radius:10px; border:1px solid rgba(255,255,255,.25); }
+  @media (max-width:599px) { .ws-strip img { height:104px; } .ws-plate { padding:22px 16px 18px; } }
+
+  main { max-width:1240px; margin:0 auto; padding:10px 20px 30px; }
+  .grid-head { display:flex; align-items:baseline; justify-content:space-between; margin:30px 0 6px; }
+  .grid-head h2 { font-size:22px; font-weight:900; color:#16283f; }
+  .sec-lead { font-size:13.5px; color:#555; margin-top:2px; line-height:1.8; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:26px 18px; margin-top:14px; }
+  @media (max-width:1023px) { .grid { grid-template-columns:repeat(3,1fr); } }
+  @media (max-width:599px) { .grid { grid-template-columns:repeat(2,1fr); gap:22px 12px; } }
+  .w-card { display:flex; flex-direction:column; background:#fff; border:1.5px solid #e4e0d4; border-radius:20px; box-shadow:5px 5px 0 rgba(22,40,63,.10); padding:12px; }
+  .w-stage { background:#f7f5ef; border-radius:10px; aspect-ratio:4/3; overflow:hidden; }
+  .w-stage img { width:100%; height:100%; object-fit:cover; object-position:top; }
+  .w-cat { margin-top:12px; font-size:12px; font-weight:800; color:#a07f35; letter-spacing:.1em; }
+  .w-name { margin-top:2px; font-size:16px; font-weight:900; line-height:1.4; color:#16283f; }
+  .w-desc { margin-top:6px; font-size:12.5px; color:#555; line-height:1.65; flex:1; }
+  .w-btn { margin-top:12px; display:block; text-align:center; background:#16283f; color:#fff; font-size:14px; font-weight:800; text-decoration:none; padding:11px 10px; border-radius:999px; }
+
+  .record-box { margin-top:14px; background:#fff; border:1.5px solid #e4e0d4; border-radius:20px; box-shadow:5px 5px 0 rgba(22,40,63,.10); padding:22px 22px 18px; }
+  .record-box p { font-size:14px; line-height:1.9; margin-bottom:10px; }
+  .record-box .star { font-weight:900; color:#16283f; }
+  .quote { background:#f7f5ef; border-left:4px solid #c9a45c; border-radius:0 10px 10px 0; padding:12px 16px; font-size:14.5px; font-weight:700; line-height:1.8; }
+  .quote-by { font-size:12px; color:#777; font-weight:400; margin-top:4px; }
+
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:14px; }
+  @media (max-width:599px) { .steps { grid-template-columns:1fr; } }
+  .step { background:#fff; border:1.5px solid #e4e0d4; border-radius:20px; padding:18px; }
+  .step .no { display:inline-block; background:#16283f; color:#fff; font-size:12px; font-weight:900; border-radius:999px; padding:3px 12px; }
+  .step h3 { margin-top:10px; font-size:15.5px; font-weight:900; color:#16283f; }
+  .step p { margin-top:6px; font-size:13px; color:#555; line-height:1.75; }
+  .order-note { margin-top:16px; font-size:13px; color:#555; line-height:1.85; }
+
+  footer { border-top:1px solid #eee; margin-top:44px; padding:28px 20px 36px; background:#fff; }
+  .f-inner { max-width:1240px; margin:0 auto; }
+  .f-brand { display:flex; align-items:center; gap:9px; font-weight:900; font-size:15px; color:#111; }
+  .f-about { font-size:13px; color:#555; margin-top:12px; max-width:640px; }
+  .f-legal { font-size:11.5px; color:#888; margin-top:16px; }
+  .f-links { margin-top:14px; font-size:13px; }
+  .f-links a { margin-right:18px; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FXZPJWXX71');
+</script>
+</head>
+<body>
+<header>
+  <a class="brandmark" href="../"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="30" height="30" role="img" aria-label="オシバズ"><g transform="skewX(-5)"><text x="62" y="84" text-anchor="middle" font-family="'Hiragino Kaku Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif" font-size="80" font-weight="900" fill="#111111">推</text></g><polygon points="38,98 98,98 90,108 30,108" fill="#111111"/></svg><span>オシバズ</span></a>
+  <nav class="main">
+    <a href="#services">サービス一覧</a>
+    <a href="#record">実績</a>
+    <a href="#order">ご注文について</a>
+  </nav>
+</header>
+
+<section class="ws-hero">
+  <div class="ws-plate">
+    <div class="ws-kicker">DESIGN STUDIO</div>
+    <h1 class="ws-name">ムスビデザイン工房</h1>
+    <p class="ws-catch">メニュー表・名刺・チラシなど紙もののデザイン</p>
+  </div>
+  <p class="ws-lead">紙もののデザインを中心に制作している工房です。このページでは、ココナラで受け付けているサービスと作例をご紹介しています。ご注文・お見積りは、すべてココナラの各出品ページから承っています。</p>
+  <a class="ws-btn" href="#services">サービス一覧を見る</a>
+  <div class="ws-strip">
+    <img src="img/menu.svg" alt="メニュー表の作例（カフェのメニュー）">
+    <img src="img/card.svg" alt="名刺の作例（カフェの名刺）">
+    <img src="img/flyer.svg" alt="チラシの作例（ベーカリー＆カフェのチラシ）">
+  </div>
+</section>
+
+<main>
+  <section id="services">
+    <div class="grid-head"><h2>サービス一覧</h2></div>
+    <p class="sec-lead">各サービスの詳細とご注文は、ココナラの出品ページでご確認ください。掲載している画像は、すべて当店で制作した作例（サンプル）です。</p>
+    <div class="grid">
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/menu.svg" alt="メニュー表の作例（カフェのメニュー）"></div>
+        <div class="w-cat">MENU</div>
+        <h3 class="w-name">メニュー表</h3>
+        <p class="w-desc">飲食店のメニュー表を、A4片面1ページからデザインします。両面・複数ページ、価格改定などの更新作業にも対応し、印刷用PDFで納品します。</p>
+        <a class="w-btn" href="https://coconala.com/services/4517350" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/card.svg" alt="名刺の作例（カフェの名刺）"></div>
+        <div class="w-cat">BUSINESS CARD</div>
+        <h3 class="w-name">名刺</h3>
+        <p class="w-desc">片面・両面の名刺デザインです。複数名分や、開業・独立時の新規作成にも対応し、印刷用PDFで納品します。</p>
+        <a class="w-btn" href="https://coconala.com/services/4506518" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/flyer.svg" alt="チラシの作例（ベーカリー＆カフェのチラシ）"></div>
+        <div class="w-cat">FLYER</div>
+        <h3 class="w-name">チラシ</h3>
+        <p class="w-desc">イベント告知や集客用のチラシを、片面・両面でデザインします。写真と文章をもとにレイアウトし、印刷用PDFで納品します。</p>
+        <a class="w-btn" href="https://coconala.com/services/4516560" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/pamphlet.svg" alt="パンフレットの作例紹介画像"></div>
+        <div class="w-cat">PAMPHLET</div>
+        <h3 class="w-name">パンフレット</h3>
+        <p class="w-desc">会社案内・サービス紹介のパンフレットをデザインします。折り加工を前提にしたレイアウトで、印刷用PDFで納品します。</p>
+        <a class="w-btn" href="https://coconala.com/services/4506332" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/menu_en.svg" alt="英語メニュー表の作例（居酒屋の英語メニュー）"></div>
+        <div class="w-cat">ENGLISH MENU</div>
+        <h3 class="w-name">英語メニュー表</h3>
+        <p class="w-desc">日本語メニューをもとにした英語版メニュー表のデザインです。品目名・説明文を英語でレイアウトし、印刷用PDFで納品します。</p>
+        <a class="w-btn" href="https://coconala.com/services/4531021" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/banner.svg" alt="バナーの作例（カフェのオープンバナー）"></div>
+        <div class="w-cat">BANNER</div>
+        <h3 class="w-name">バナー</h3>
+        <p class="w-desc">Web広告用・SNS用のバナー画像を、1サイズから制作します。商品画像や写真をもとにした制作も可能です。</p>
+        <a class="w-btn" href="https://coconala.com/services/4519709" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/poster.svg" alt="ポスターの作例（マルシェの告知ポスター）"></div>
+        <div class="w-cat">POSTER</div>
+        <h3 class="w-name">ポスター</h3>
+        <p class="w-desc">店頭掲示・イベント用のポスターをデザインします。印刷用PDFで納品します。</p>
+        <a class="w-btn" href="https://coconala.com/services/4519746" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/logo.svg" alt="ロゴの作例（美容室のロゴ）"></div>
+        <div class="w-cat">LOGO</div>
+        <h3 class="w-name">ロゴ</h3>
+        <p class="w-desc">開業・開店に使えるお店のロゴを、フォントと図形でデザインします。</p>
+        <a class="w-btn" href="https://coconala.com/services/4507024" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/stamp.svg" alt="スタンプカードの作例（カフェのスタンプカード）"></div>
+        <div class="w-cat">STAMP CARD</div>
+        <h3 class="w-name">スタンプカード</h3>
+        <p class="w-desc">リピートにつながるスタンプカード・ショップカードをデザインします。</p>
+        <a class="w-btn" href="https://coconala.com/services/4517336" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/product.svg" alt="商品画像の作例（ボトルの商品画像）"></div>
+        <div class="w-cat">PRODUCT IMAGE</div>
+        <h3 class="w-name">商品画像</h3>
+        <p class="w-desc">販売ページ用の商品画像を制作します。白背景の切り抜き＋文字入れなど、1点から対応します。</p>
+        <a class="w-btn" href="https://coconala.com/services/4518271" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/slides.svg" alt="資料作成の作例紹介画像"></div>
+        <div class="w-cat">DOCUMENTS</div>
+        <h3 class="w-name">資料・企画書</h3>
+        <p class="w-desc">会社紹介・提案資料などのスライドをデザインします。図や表を含むレイアウトにも対応します。</p>
+        <a class="w-btn" href="https://coconala.com/services/4521375" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+      <article class="w-card">
+        <div class="w-stage"><img src="img/kindle.svg" alt="Kindle表紙の作例（小説の表紙）"></div>
+        <div class="w-cat">KINDLE COVER</div>
+        <h3 class="w-name">Kindle表紙</h3>
+        <p class="w-desc">Kindle本の表紙をデザインします。タイトル・著者名のレイアウトと、ジャンルに合わせた雰囲気づくりを行います。</p>
+        <a class="w-btn" href="https://coconala.com/services/4519736" target="_blank" rel="noopener">ココナラで見る</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="record">
+    <div class="grid-head"><h2>実績</h2></div>
+    <div class="record-box">
+      <p>ココナラで、株式会社北富様のメニュー表デザインを制作・納品しました。ココナラでの販売実績は、現在この1件です。</p>
+      <p>買い手評価：<span class="star">★4.0</span></p>
+      <div class="quote">とても迅速なご対応をしていただけました。
+        <div class="quote-by">― 買い手コメント（ココナラの評価より）</div>
+      </div>
+      <p style="margin-top:12px;">実績はまだ少ない段階ですが、一件ずつ丁寧に対応します。</p>
+    </div>
+  </section>
+
+  <section id="order">
+    <div class="grid-head"><h2>ご注文について</h2></div>
+    <div class="steps">
+      <div class="step"><span class="no">STEP 1</span><h3>ココナラで相談・購入</h3><p>気になるサービスの出品ページから、見積り相談またはご購入をお願いします。内容をうかがってから制作に入ります。</p></div>
+      <div class="step"><span class="no">STEP 2</span><h3>トークルームでやり取り</h3><p>素材のお預かりや確認は、ココナラのトークルームで行います。具体的なデザインのご提案は、ご購入後となります。</p></div>
+      <div class="step"><span class="no">STEP 3</span><h3>納品</h3><p>完成したデザインを、ココナラを通じて納品します。印刷用PDFなど、形式は各出品ページの記載に準じます。</p></div>
+    </div>
+    <p class="order-note">やりとり・お支払い・納品は、すべてココナラ内で行います。ココナラ外でのご連絡・お取引には対応できません。また、電話での対応は行っておりません。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="f-inner">
+    <div class="f-brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="30" height="30" role="img" aria-label="オシバズ"><g transform="skewX(-5)"><text x="62" y="84" text-anchor="middle" font-family="'Hiragino Kaku Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif" font-size="80" font-weight="900" fill="#111111">推</text></g><polygon points="38,98 98,98 90,108 30,108" fill="#111111"/></svg><span>オシバズ</span></div>
+    <p class="f-about">ムスビデザイン工房は、メニュー表・名刺・チラシなど紙もののデザインを制作する工房です。ご注文はココナラで承っています。</p>
+    <div class="f-links"><a href="../">オシバズ トップ</a><a href="../#sites">ジャンル別くらべマガジン</a></div>
+    <p class="f-legal">このページに掲載している作例は、すべてムスビデザイン工房が制作したサンプルです。実績の表記は、ココナラでの取引にもとづく事実のみを記載しています。</p>
+  </div>
+</footer>
+</body>
+</html>
