@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 430" role="img" aria-label="L.L.Bean日本事業終了までの主な期限の図解">
+  <rect x="6" y="6" width="1068" height="418" rx="18" fill="#fbf7ec"/>
+  <rect x="22" y="22" width="1036" height="386" rx="12" fill="none" stroke="#b3541e" stroke-width="3" stroke-dasharray="14 9"/>
+  <text x="540" y="86" text-anchor="middle" font-family="Hiragino Mincho ProN, Yu Mincho, serif" font-size="40" font-weight="700" fill="#1e3a5f">日本事業の終了まで、あと少し</text>
+  <text x="540" y="128" text-anchor="middle" font-family="Hiragino Kaku Gothic ProN, sans-serif" font-size="24" fill="#5c5546">公式発表で確認できた主な期限（2026年12月〜2027年2月）</text>
+  <line x1="90" y1="245" x2="990" y2="245" stroke="#1e3a5f" stroke-width="6" stroke-linecap="round"/>
+  <g font-family="Hiragino Kaku Gothic ProN, sans-serif" text-anchor="middle">
+    <circle cx="130" cy="245" r="17" fill="#b3541e"/>
+    <text x="130" y="205" font-size="27" font-weight="700" fill="#b3541e">12/4</text>
+    <text x="130" y="305" font-size="23" fill="#2b2622">閉店セール</text>
+    <text x="130" y="338" font-size="23" fill="#2b2622">開始</text>
+    <circle cx="345" cy="245" r="17" fill="#1e3a5f"/>
+    <text x="345" y="205" font-size="27" font-weight="700" fill="#1e3a5f">12/28</text>
+    <text x="345" y="305" font-size="23" fill="#2b2622">楽天市場店</text>
+    <text x="345" y="338" font-size="23" fill="#2b2622">終了</text>
+    <circle cx="560" cy="245" r="17" fill="#1e3a5f"/>
+    <text x="560" y="205" font-size="27" font-weight="700" fill="#1e3a5f">1/25</text>
+    <text x="560" y="305" font-size="23" fill="#2b2622">公式オンライン</text>
+    <text x="560" y="338" font-size="23" fill="#2b2622">注文受付終了</text>
+    <circle cx="775" cy="245" r="17" fill="#b3541e"/>
+    <text x="775" y="205" font-size="27" font-weight="700" fill="#b3541e">2/21</text>
+    <text x="775" y="305" font-size="23" fill="#2b2622">ポイント</text>
+    <text x="775" y="338" font-size="23" fill="#2b2622">失効</text>
+    <circle cx="950" cy="245" r="17" fill="#7a1f1f"/>
+    <text x="950" y="205" font-size="27" font-weight="700" fill="#7a1f1f">2月末</text>
+    <text x="950" y="305" font-size="23" fill="#2b2622">全事業</text>
+    <text x="950" y="338" font-size="23" fill="#2b2622">終了</text>
+  </g>
+  <text x="540" y="392" text-anchor="middle" font-family="Hiragino Kaku Gothic ProN, sans-serif" font-size="21" fill="#5c5546">※日付はエル・エル・ビーン日本支社の公式発表・公式お知らせに基づきます</text>
+</svg>
