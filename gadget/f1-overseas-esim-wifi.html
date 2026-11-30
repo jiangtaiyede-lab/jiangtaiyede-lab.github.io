@@ -159,6 +159,13 @@ footer.site .profcard{color:var(--ink);max-width:560px;margin:0 auto 22px}
 .official ul{margin:0 0 8px;padding-left:1.4em}
 .official li{margin:4px 0;font-weight:700}
 .official .tel{margin:0}
+
+.pcard{position:relative}
+.pcard .pimg a::after,.pcard .pname a::after{content:"";position:absolute;inset:0}
+.ahero a{display:block}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#222428;padding:8px 12px;box-shadow:0 -2px 8px rgba(0,0,0,.3)}
+.stickybar a{display:block;background:linear-gradient(to bottom,#f56d64 0%,#e53935 100%);color:#fff;text-decoration:none;text-align:center;font-weight:700;font-size:15px;line-height:1.4;padding:11px 8px;border-radius:5px}
+body.hasbar{padding-bottom:100px}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -169,13 +176,13 @@ gtag('js', new Date());
 gtag('config', 'G-FXZPJWXX71');
 </script>
 </head>
-<body>
+<body class="hasbar">
 <div id="wrap">
 <header class="site">
 <div class="navrow"><a class="navbtn" href="./#menu" aria-label="検索"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16 L22 22"/></svg></a><a class="navbtn menuwrap" href="./#menu" aria-label="メニュー"><span><span class="bars"><i></i><i></i><i></i></span><span class="mtxt">MENU</span></span></a></div>
 <div class="logobox"><a class="logo" href="./">ガジェット判定</a><span class="catch">ガジェットと通信費を数字で判定するマガジン【随時更新】</span></div>
 </header>
-<figure class="ahero"><img src="img/official/globalwifi_device.svg" alt="レンタルWi-Fiルーターの実物写真（グローバルWiFi公式の製品画像）"><figcaption>写真：レンタルWi-Fiルーター（グローバルWiFi公式の製品画像）</figcaption></figure>
+<figure class="ahero"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener"><img src="img/official/globalwifi_device.svg" alt="レンタルWi-Fiルーターの実物写真（グローバルWiFi公式の製品画像）"></a><figcaption>写真：レンタルWi-Fiルーター（グローバルWiFi公式の製品画像）</figcaption></figure>
 <nav class="tiles">
 <a href="./#latest"><img src="img/official/docomo_hr03.svg" alt="">通信回線</a><a href="./#latest"><img src="img/official/rakuten_iphone17.svg" alt="">スマホ</a><a href="./#latest"><img src="img/official/earfun_air_pro_4.svg" alt="">ガジェット</a><a href="./#latest"><img src="img/official/anker_powercore_a1263.svg" alt="">お得情報</a><a href="about.html"><img src="img/chara_giako.svg" alt="">判定キャスト</a><a href="about.html"><img src="img/chara_jajji.svg" alt="">運営者情報</a>
 </nav>
@@ -228,7 +235,7 @@ gtag('config', 'G-FXZPJWXX71');
 <p style="margin:0 0 4px">形式：eSIM</p><p style="margin:0 0 4px">対応エリア：200以上の国と地域</p><p style="margin:0 0 4px">テレコムスクエア運営。24時間有人チャット、空港カウンターでのサポートあり</p>
 <p class="pnote">向いている人：初めてのeSIMで、設定の不安を潰したい人</p>
 </div></div>
-<div class="pcard"><div class="pimg"><img src="img/prod_f1_globalwifi.svg" alt="グローバルWiFiのレンタル端末の実物写真（グローバルWiFi公式の画像）" style="object-fit:contain"></div><div>
+<div class="pcard"><div class="pimg"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener"><img src="img/prod_f1_globalwifi.svg" alt="グローバルWiFiのレンタル端末の実物写真（グローバルWiFi公式の画像）" style="object-fit:contain"></a></div><div>
 <p class="pname"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener">グローバルWiFi</a></p>
 <p class="pprice">870円〜／日（韓国・台湾などの容量プラン）</p>
 <p style="margin:0 0 4px">形式：WiFiレンタル</p><p style="margin:0 0 4px">対応エリア：200以上の国と地域</p><p style="margin:0 0 4px">1台を最大5台でシェア。国内20空港39拠点で受取・返却</p>
@@ -238,7 +245,7 @@ gtag('config', 'G-FXZPJWXX71');
 <h2 id="compare">6社の公式条件を並べる</h2>
 <img class="fig" src="img/fig_f1_01.svg" alt="eSIMは490円から">
 <p>ここでは、6社の料金の形がどう違うかを見ます。入口価格の安さだけで選ぶと、容量と日数の条件で実際の支払額が変わる。</p>
-<p><img src="img/prod_f1_travesim.svg" alt="TRAVeSIMの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_trifa.svg" alt="trifaの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_tora.svg" alt="TORA SIMの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_jpglobal.svg" alt="JAPAN&GLOBAL eSIMの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_esimsquare.svg" alt="eSIM squareの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_globalwifi.svg" alt="グローバルWiFiのレンタル端末の実物写真（グローバルWiFi公式の画像）" style="width:15%;height:auto"></p>
+<p><img src="img/prod_f1_travesim.svg" alt="TRAVeSIMの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_trifa.svg" alt="trifaの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_tora.svg" alt="TORA SIMの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_jpglobal.svg" alt="JAPAN&GLOBAL eSIMの公式ロゴ" style="width:15%;height:auto"> <img src="img/prod_f1_esimsquare.svg" alt="eSIM squareの公式ロゴ" style="width:15%;height:auto"> <a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener"><img src="img/prod_f1_globalwifi.svg" alt="グローバルWiFiのレンタル端末の実物写真（グローバルWiFi公式の画像）" style="width:15%;height:auto"></a></p>
 <p>写真・ロゴ：この節で並べる6社の公式素材。eSIMの5社は実物の端末がないサービスのため各社の公式ロゴで、WiFiレンタルのグローバルWiFiはレンタル端末の実物写真で示す（いずれも各社の公式サイトから取得）。</p>
 <p>eSIM側の入口価格は、<a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+89P0IA+58IY+60H7M" target="_blank" rel="nofollow sponsored noopener">TRAVeSIM</a>の単国プラン490円〜と、JAPAN&GLOBAL eSIMの250円〜が並ぶ。ただしこれは「1週間・小容量」の入口の数字で、実際の支払額は渡航先と容量で決まる。trifaは価格がアプリ内で表示される形で、1GBから無制限までの幅で選ぶ。TORA eSIMは海外専用ではなく、国内4キャリアの回線を使うプリペイド型で、短期利用やサブ回線にも使える位置づけだ。eSIM squareは価格の安さよりも、運営のテレコムスクエアによる24時間有人チャットと空港カウンターでのサポートという、初めてのeSIMで効く体制が特徴になる。</p>
 <div class="kaiwa"><div class="face"><img src="img/chara_giako_warn.svg" alt="キャラクター「ギアコ（案内係）」"></div><div class="huki"><div class="who">ギアコ（案内係）</div><p>eSIMは対応機種が限られます。iPhoneやGalaxyなどのeSIM対応モデルかどうかを、出発前に必ず確認してください。対応していない機種では、WiFiレンタルがそのまま受け皿になります。</p></div></div>
@@ -246,23 +253,29 @@ gtag('config', 'G-FXZPJWXX71');
 <h2 id="diff">eSIMとWiFiレンタルの違い</h2>
 <img class="fig" src="img/fig_f1_02.svg" alt="eSIMとWiFiレンタルの違い">
 <p>形式の違いは「荷物」と「分け方」に集約される。eSIMはスマホの中に回線を書き込むため、機器の受取・返却がなく、荷物も増えない。代わりに、回線は契約したスマホ1台分だけだ。WiFiレンタルは機器を持ち歩く代わりに、<a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener">グローバルWiFi</a>のように1台へ最大5台まで同時接続でき、家族やグループで容量を分け合える。</p>
-<p><img src="img/official/rakuten_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式）" style="width:40%;height:auto"> <img src="img/official/globalwifi_device.svg" alt="グローバルWiFiのレンタル端末の実物写真（グローバルWiFi公式の製品画像）" style="width:40%;height:auto"></p>
+<p><img src="img/official/rakuten_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式）" style="width:40%;height:auto"> <a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener"><img src="img/official/globalwifi_device.svg" alt="グローバルWiFiのレンタル端末の実物写真（グローバルWiFi公式の製品画像）" style="width:40%;height:auto"></a></p>
 <p>写真：左はeSIMを書き込む先のスマホ（iPhone 17、楽天モバイル公式の製品画像）、右はWiFiレンタルの端末（グローバルWiFi公式の製品画像）。eSIMは「スマホの中」で完結し、レンタルは「この端末を持ち歩く」形になる。</p>
 <img class="fig" src="img/fig_f1_04.svg" alt="eSIMの利用手順">
 <p>もう1つの違いは「分けられない通信」の扱いだ。eSIMはテザリングで分けられる場合もあるが、基本は1人1回線で設計されている。複数人で常に一緒に行動する旅行ならレンタルの方が単純で、別行動が多い旅行なら各自のeSIMの方が連絡が途切れない。</p>
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+89P0IA+58IY+60H7M" target="_blank" rel="nofollow sponsored noopener">TRAVeSIM公式で渡航先のプランを確認する</a></p>
 <h2 id="price">料金の読み方：ローミングとの差</h2>
 <p>料金差が一番大きく出るのは、キャリアの国際ローミングと比べたときだ。TRAVeSIM公式が公表している比較例（5GBを5日間使う想定）では、次のとおりになる。</p>
-<div class="tscroll"><table class="spec"><thead><tr><th colspan="2">5GB・5日間利用時の料金（TRAVeSIM公式の比較例）</th></tr></thead><tbody><tr><td>国際ローミング</td><td class="num">14,900円</td></tr><tr><td>WiFiレンタル</td><td class="num">1,980円</td></tr><tr><td>TRAVeSIM</td><td class="num">1,980円</td></tr><tr><td>差（ローミング − TRAVeSIM）</td><td class="hl">12,920円</td></tr></tbody></table></div>
+<div class="tscroll"><table class="spec"><thead><tr><th colspan="2">5GB・5日間利用時の料金（TRAVeSIM公式の比較例）</th></tr></thead><tbody><tr><td>国際ローミング</td><td class="num">14,900円</td></tr><tr><td>WiFiレンタル</td><td class="num">1,980円</td></tr><tr><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+89P0IA+58IY+60H7M" target="_blank" rel="nofollow sponsored noopener">TRAVeSIM</a></td><td class="num">1,980円</td></tr><tr><td>差（ローミング − TRAVeSIM）</td><td class="hl">12,920円</td></tr></tbody></table></div>
 <img class="fig" src="img/fig_f1_03.svg" alt="5GB・5日間の料金比較">
-<p><img src="img/prod_f1_globalwifi.svg" alt="グローバルWiFiのレンタル端末の実物写真" style="width:40%;height:auto"></p>
+<p><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener"><img src="img/prod_f1_globalwifi.svg" alt="グローバルWiFiのレンタル端末の実物写真" style="width:40%;height:auto"></a></p>
 <p>写真：グローバルWiFiのレンタル端末（グローバルWiFi公式の実物写真）。上の表の「WiFiレンタル 1,980円」は、この端末を借りて使う形の料金。</p>
 <p>この例では、eSIMとWiFiレンタルは同じ1,980円に並ぶ。つまり1人分の通信なら、料金ではなく「荷物の有無」と「シェアの要否」で選ぶ話になる。逆に4人家族で全員がローミングを使うと差は4倍に広がるため、人数が多いほど「1台をシェアするレンタル」か「各自eSIM」の設計が効いてくる。</p>
 <div class="kaiwa rev"><div class="face"><img src="img/chara_jajji.svg" alt="キャラクター「ジャッジ（判定役）」"></div><div class="huki"><div class="who">ジャッジ（判定役）</div><p>判定。ローミングは『何も準備しない』ことへの対価だ。出発前に10分だけ使えば、同じ通信が数分の一の料金で手に入る。準備しない理由は、もう料金の面では存在しない。</p></div></div>
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+89P0IA+58IY+60H7M" target="_blank" rel="nofollow sponsored noopener">TRAVeSIM公式で渡航先のプランを確認する</a></p>
+<div class="pcard"><div class="pimg"><img src="img/prod_f1_travesim.svg" alt="TRAVeSIMの公式ロゴ" style="object-fit:contain"></div><div>
+<p class="pname"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+89P0IA+58IY+60H7M" target="_blank" rel="nofollow sponsored noopener">TRAVeSIM</a></p>
+<p class="pprice">単国プラン1週間490円〜</p>
+<p style="margin:0 0 4px">形式：eSIM</p><p style="margin:0 0 4px">対応エリア：140か国</p><p style="margin:0 0 4px">24時間365日・多言語サポート。複数国を回る周遊プランあり</p>
+<p class="pnote">向いている人：料金の入口が読みやすく、周遊プランも要る人</p>
+</div></div>
 <h2 id="conclusion">代わりにこれを選べ</h2>
 <p>旅行の形で結論を分ける。<span class="marker">1人旅・身軽さ優先ならeSIM、家族やグループで一緒に動くならWiFiレンタル</span>だ。</p>
-<p><img src="img/prod_f1_globalwifi.svg" alt="グローバルWiFiのレンタル端末の実物写真" style="width:40%;height:auto"></p>
+<p><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener"><img src="img/prod_f1_globalwifi.svg" alt="グローバルWiFiのレンタル端末の実物写真" style="width:40%;height:auto"></a></p>
 <p>グローバルWiFiのレンタル端末（グローバルWiFi公式の実物写真）。WiFiレンタルは、この端末を持ち歩く代わりに1台を最大5台で分け合える。eSIMにはこの「持ち歩く機器」がない代わり、受取・返却もない。</p>
 <p>eSIMの中では、料金の入口が読みやすいのは<a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+89P0IA+58IY+60H7M" target="_blank" rel="nofollow sponsored noopener">TRAVeSIM</a>（単国プラン490円〜・周遊プランあり）と<a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+9DL21E+5HZI+5YJRM" target="_blank" rel="nofollow sponsored noopener">JAPAN&GLOBAL eSIM</a>（250円〜・会員登録不要）だ。アプリで購入から開通まで済ませたい人は<a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8CO6J6+5UDW+5YRHE" target="_blank" rel="nofollow sponsored noopener">trifa</a>、国内の短期利用やサブ回線も視野に入れる人は<a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+99F0SY+5NG6+5YJRM" target="_blank" rel="nofollow sponsored noopener">TORA eSIM</a>、初めてのeSIMで設定の不安を潰したい人は24時間有人サポートの<a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+893KWI+5460+C164Y" target="_blank" rel="nofollow sponsored noopener">eSIM square</a>が候補になる。</p>
 <p>複数人で1台を分けるなら<a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8VQ1W2+2JMM+64C3M" target="_blank" rel="nofollow sponsored noopener">グローバルWiFi</a>だ。無制限プランもあり、空港で受け取って空港で返せる。eSIM非対応の機種が混ざるグループでも、この形なら全員がつながる。</p>
@@ -327,5 +340,6 @@ gtag('config', 'G-FXZPJWXX71');
 </footer>
 </div>
 <a id="tocbtn" href="#toc">目次へ戻る</a>
+<div class="stickybar"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+89P0IA+58IY+60H7M" target="_blank" rel="nofollow sponsored noopener">TRAVeSIM公式で料金を確認する</a></div>
 </body>
 </html>

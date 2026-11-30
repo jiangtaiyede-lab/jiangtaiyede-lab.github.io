@@ -159,6 +159,13 @@ footer.site .profcard{color:var(--ink);max-width:560px;margin:0 auto 22px}
 .official ul{margin:0 0 8px;padding-left:1.4em}
 .official li{margin:4px 0;font-weight:700}
 .official .tel{margin:0}
+
+.pcard{position:relative}
+.pcard .pimg a::after,.pcard .pname a::after{content:"";position:absolute;inset:0}
+.ahero a{display:block}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#222428;padding:8px 12px;box-shadow:0 -2px 8px rgba(0,0,0,.3)}
+.stickybar a{display:block;background:linear-gradient(to bottom,#f56d64 0%,#e53935 100%);color:#fff;text-decoration:none;text-align:center;font-weight:700;font-size:15px;line-height:1.4;padding:11px 8px;border-radius:5px}
+body.hasbar{padding-bottom:100px}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -169,13 +176,13 @@ gtag('js', new Date());
 gtag('config', 'G-FXZPJWXX71');
 </script>
 </head>
-<body>
+<body class="hasbar">
 <div id="wrap">
 <header class="site">
 <div class="navrow"><a class="navbtn" href="./#menu" aria-label="検索"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16 L22 22"/></svg></a><a class="navbtn menuwrap" href="./#menu" aria-label="メニュー"><span><span class="bars"><i></i><i></i><i></i></span><span class="mtxt">MENU</span></span></a></div>
 <div class="logobox"><a class="logo" href="./">ガジェット判定</a><span class="catch">ガジェットと通信費を数字で判定するマガジン【随時更新】</span></div>
 </header>
-<figure class="ahero"><img src="img/official/rakuten_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）"><figcaption>写真：iPhone 17（楽天モバイル公式 楽天市場店の商品画像）</figcaption></figure>
+<figure class="ahero"><a href="https://hb.afl.rakuten.co.jp/ichiba/59fc200a.cacfa5e2.59fc200b.7e12d26d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fiphone-17%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><img src="img/official/rakuten_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）"></a><figcaption>写真：iPhone 17（楽天モバイル公式 楽天市場店の商品画像）</figcaption></figure>
 <nav class="tiles">
 <a href="./#latest"><img src="img/official/docomo_hr03.svg" alt="">通信回線</a><a href="./#latest"><img src="img/official/rakuten_iphone17.svg" alt="">スマホ</a><a href="./#latest"><img src="img/official/earfun_air_pro_4.svg" alt="">ガジェット</a><a href="./#latest"><img src="img/official/anker_powercore_a1263.svg" alt="">お得情報</a><a href="about.html"><img src="img/chara_giako.svg" alt="">判定キャスト</a><a href="about.html"><img src="img/chara_jajji.svg" alt="">運営者情報</a>
 </nav>
@@ -206,7 +213,7 @@ gtag('config', 'G-FXZPJWXX71');
 <p class="pnote">向いている人：各種割引を適用でき、ドコモ回線にこだわる人</p>
 </div></div>
 <div class="pcard"><div class="pimg"><img src="img/prod_logo_rakuten.svg" alt="楽天モバイル公式ロゴ" style="object-fit:contain"></div><div>
-<p class="pname">楽天モバイル（Rakuten最強プラン）</p>
+<p class="pname"><a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル（Rakuten最強プラン）</a></p>
 <p class="pprice">月額1,078円〜（〜3GB）</p>
 <p style="margin:0 0 4px">〜20GB 2,178円／20GB超でも3,278円が上限</p><p style="margin:0 0 4px">最安段階で使える量はeximoの3倍</p>
 <p class="pnote">向いている人：月に1〜3GBの人。eximoから乗り換えると年41,844円安くなる</p>
@@ -220,14 +227,14 @@ gtag('config', 'G-FXZPJWXX71');
 <p>見るべき点は2つある。第一に、eximoの最安段階は「〜1GB」で4,565円であり、<strong>ほとんど使わない人ほど割高になる</strong>設計だということ。第二に、<a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル</a>は3GBまで1,078円で、eximoの最安段階よりデータ量の上限が3倍あるということ。つまり「1GBしか使わない人」は、eximoでは最高単価の段階に固定される。</p>
 <img class="fig" src="img/fig_a1_02.svg" alt="段階制の中身の違い">
 <div class="kaiwa rev"><div class="face"><img src="img/chara_jajji.svg" alt="キャラクター「ジャッジ（判定役）」"></div><div class="huki"><div class="who">ジャッジ（判定役）</div><p>判定。段階制の名乗りは同じでも、eximoの階段は「下の段」が存在しない。使わない月がある人にとって、これは段階制の看板だけ借りた固定料金だ。</p></div></div>
-<p><img src="img/prod_b2_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:49%;height:auto"></p>
+<p><a href="https://hb.afl.rakuten.co.jp/ichiba/59fc200a.cacfa5e2.59fc200b.7e12d26d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fiphone-17%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><img src="img/prod_b2_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:49%;height:auto"></a></p>
 <p>乗り換えと同時に端末も替えるなら、端末価格も公式価格で比べておきたい。写真はiPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）で、同店での販売価格は記事の最後で触れる。</p>
 <p class="seclink"><a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル公式で料金を確認する</a></p>
 <h2 id="year">年額に直すと41,844円の差</h2>
 <img class="fig" src="img/fig_a1_04.svg" alt="年額差41,844円">
 <p>月額の差は小さく見える。年額に直すと印象が変わる。計算過程をそのまま置く。</p>
-<div class="tscroll"><table class="spec"><thead><tr><th colspan="2">年額の比較計算（〜1GB利用のケース）</th></tr></thead><tbody><tr><td>eximo：4,565円 × 12か月</td><td class="num">54,780円</td></tr><tr><td>楽天モバイル：1,078円 × 12か月</td><td class="num">12,936円</td></tr><tr><td>月額差：4,565円 − 1,078円</td><td class="num">3,487円</td></tr><tr><td>年額差：3,487円 × 12か月</td><td class="hl">41,844円</td></tr></tbody></table></div>
-<p><img src="img/prod_b2_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:40%;height:auto"></p>
+<div class="tscroll"><table class="spec"><thead><tr><th colspan="2">年額の比較計算（〜1GB利用のケース）</th></tr></thead><tbody><tr><td>eximo：4,565円 × 12か月</td><td class="num">54,780円</td></tr><tr><td><a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル：1,078円 × 12か月</a></td><td class="num">12,936円</td></tr><tr><td>月額差：4,565円 − 1,078円</td><td class="num">3,487円</td></tr><tr><td>年額差：3,487円 × 12か月</td><td class="hl">41,844円</td></tr></tbody></table></div>
+<p><a href="https://hb.afl.rakuten.co.jp/ichiba/59fc200a.cacfa5e2.59fc200b.7e12d26d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fiphone-17%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><img src="img/prod_b2_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:40%;height:auto"></a></p>
 <p>写真：年額で41,844円の差がつく使い方で使う端末の例、iPhone 17（楽天モバイル公式 楽天市場店の商品画像）。浮いた差額は、端末の買い替えにも回せる規模だ。</p>
 <p>eximoの年額54,780円のうち、<a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル</a>と同等の使い方で済む分は12,936円しかない。残りの41,844円、割合にして<strong class="red">76.4%</strong>が「差額」として消えていく。</p>
 <img class="fig" src="img/fig_a1_03.svg" alt="eximo年額の内訳">
@@ -240,20 +247,20 @@ gtag('config', 'G-FXZPJWXX71');
 <p><a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル</a>の階段は、3GBまで1,078円、20GBまで2,178円、それを超えても3,278円が上限だ。年額に直すと、使用量が多くても少なくても差は開いたままになる。</p>
 <img class="fig" src="img/fig_a1_07.svg" alt="使用量別の年額比較">
 <div class="tscroll"><table class="spec"><thead><tr><th colspan="2">使用量別の年額差（当編集部の計算）</th></tr></thead><tbody><tr><td>〜1GB利用：eximo 54,780円 − 楽天 12,936円</td><td class="num">41,844円</td></tr><tr><td>〜20GB利用：eximo 87,780円（無制限） − 楽天 26,136円</td><td class="num">61,644円</td></tr><tr><td>20GB超：eximo 87,780円 − 楽天 39,336円</td><td class="hl">48,444円</td></tr></tbody></table></div>
-<p><img src="img/official/rakuten_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:40%;height:auto"></p>
+<p><a href="https://hb.afl.rakuten.co.jp/ichiba/59fc200a.cacfa5e2.59fc200b.7e12d26d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fiphone-17%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><img src="img/official/rakuten_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:40%;height:auto"></a></p>
 <p>写真：使用量が多くても少なくても差が開いたままになる、楽天モバイル側で使う端末の例、iPhone 17（楽天モバイル公式 楽天市場店の商品画像）。</p>
 <p class="seclink"><a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル公式で料金を確認する</a></p>
 <h2 id="why">なぜ大手の段階制は高いのか</h2>
 <img class="fig" src="img/fig_a1_08.svg" alt="割引前提の料金構造">
 <p>ここからは数字ではなく読みの話として区別して書く。eximoの料金は、各種割引の適用を前提に組み立てられた基本料金であり、割引が効かない使い方では基本料金の高さがそのまま請求に残る。店舗網とサポート体制を抱える大手キャリアの価格には、その固定費が乗っている。段階制という形式だけを借りても、価格の出発点が違えば「使った分だけ」の意味は変わる。</p>
 <p>逆に楽天モバイルは、段階の刻み自体を「3GBまで1,078円」という安い出発点に置いている。段階制で得をするかどうかは、形式ではなく<strong>最安段階の価格と幅</strong>で決まる。これが今回の判定の核心だ。</p>
-<p><img src="img/prod_b2_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:40%;height:auto"></p>
+<p><a href="https://hb.afl.rakuten.co.jp/ichiba/59fc200a.cacfa5e2.59fc200b.7e12d26d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fiphone-17%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><img src="img/prod_b2_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:40%;height:auto"></a></p>
 <p>写真：段階の刻みを安い出発点に置く楽天モバイルで使う端末の例、iPhone 17（楽天モバイル公式 楽天市場店の商品画像）。段階制で得をするかは、最安段階の価格と幅で決まる。</p>
 <div class="kaiwa rev"><div class="face"><img src="img/chara_jajji_warn.svg" alt="キャラクター「ジャッジ（判定役）」"></div><div class="huki"><div class="who">ジャッジ（判定役）</div><p>「段階制」という言葉に判定はしない。見るのは最安段階の金額と、その段階で使える量。この2点だけで十分に判定できる。</p></div></div>
 <p class="seclink"><a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル公式で料金を確認する</a></p>
 <h2 id="note">楽天モバイル側の注意点</h2>
 <p>公平のために、楽天モバイル側の条件も書いておく。<a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル</a>は自社回線エリアとパートナー回線エリアで提供されており、建物内や地下ではつながり方が変わる場合がある。また「Rakuten最強プラン」の金額は、データ利用量に応じた段階制で、通話は専用アプリ利用時の条件が別にある。料金の安さだけで決めず、公式ページのエリアと条件を確認してから申し込むべきだ。</p>
-<p><img src="img/official/rakuten_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:40%;height:auto"></p>
+<p><a href="https://hb.afl.rakuten.co.jp/ichiba/59fc200a.cacfa5e2.59fc200b.7e12d26d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fiphone-17%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><img src="img/official/rakuten_iphone17.svg" alt="iPhone 17の実物写真（楽天モバイル公式 楽天市場店の商品画像）" style="width:40%;height:auto"></a></p>
 <p>写真：エリアと条件を確認したうえで申し込む、楽天モバイルで使う端末の例、iPhone 17（楽天モバイル公式 楽天市場店の商品画像）。料金の安さだけで決めないことが前提だ。</p>
 <p>それでもなお、月に1〜3GBしか使わない使い方では、料金表の差が41,844円あるという事実は変わらない。エリアが問題ない場所で使うなら、払い過ぎを止める効果は数字どおりに出る。</p>
 <p class="seclink"><a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル公式で料金を確認する</a></p>
@@ -267,7 +274,7 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="kaiwa"><div class="face"><img src="img/chara_giako_point.svg" alt="キャラクター「ギアコ（案内係）」"></div><div class="huki"><div class="who">ギアコ（案内係）</div><p>使用量が月によって変わる人は、まず先月の使用量をキャリアのアプリで確認してみてください。3GB以内なら、この記事の計算がそのまま当てはまります。</p></div></div>
 <p>乗り換えと同時に端末も新しくするなら、端末価格も公式価格で比べておきたい。楽天モバイル公式の楽天市場店では、iPhone 17が176,800円～で販売されている（2026年11月26日時点）。</p>
 <div class="pcard"><div class="pimg"><a href="https://hb.afl.rakuten.co.jp/ichiba/59fc200a.cacfa5e2.59fc200b.7e12d26d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fiphone-17%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/59fc200a.cacfa5e2.59fc200b.7e12d26d/?me_id=1384677&item_id=10001785&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Frakutenmobile-store%2Fcabinet%2Fproduct%2Fiphone-17%2Fpc%2F17-d-m.jpg%3F_ex%3D240x240&s=240x240&t=pict" border="0" style="margin:2px" alt="" title=""></a></div><div>
-<p class="pname">Apple iPhone 17（楽天モバイル公式 楽天市場店）</p>
+<p class="pname"><a href="https://hb.afl.rakuten.co.jp/ichiba/59fc200a.cacfa5e2.59fc200b.7e12d26d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fiphone-17%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">Apple iPhone 17（楽天モバイル公式 楽天市場店）</a></p>
 <p class="pnote">端末本体・SIMフリー（楽天市場）</p>
 <p class="pprice">¥176,800～</p>
 <p class="pdate">2026年11月26日時点の楽天市場の表示価格</p>
@@ -328,5 +335,6 @@ gtag('config', 'G-FXZPJWXX71');
 </footer>
 </div>
 <a id="tocbtn" href="#toc">目次へ戻る</a>
+<div class="stickybar"><a href="https://hb.afl.rakuten.co.jp/hsc/59e80148.07d82eda.59e80149.1cd7e4d8/?link_type=hybrid_url&rafst=rmn&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOjEsImJhbiI6MjM3Nzg5NSwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener">楽天モバイル公式で料金を確認する</a></div>
 </body>
 </html>
