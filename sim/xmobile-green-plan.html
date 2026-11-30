@@ -71,7 +71,12 @@ table{font-size:15px}.note{font-size:13.5px}.notes{font-size:14px}.src{font-size
 .talk .who{font-weight:900;color:var(--acc);font-size:13.5px}
 .talk p{margin:2px 0}
 @media (max-width:640px){.talk img{width:58px;height:58px}.talk .bubble{padding:8px 12px}}
-.seclink{margin:12px 0;text-align:right;font-weight:700}.seclink a{color:var(--acc)}</style>
+.seclink{margin:12px 0;text-align:right;font-weight:700}.seclink a{color:var(--acc)}
+/* linkify 2026-11-30 */
+td a.cell,th a.cell{font-weight:700}
+.stickybar{display:none}
+@media (max-width:768px){.stickybar{display:flex;align-items:center;position:fixed;left:0;right:0;bottom:0;height:62px;z-index:60;background:#fff;border-top:2px solid var(--acc);box-shadow:0 -2px 10px rgba(0,0,0,.14);padding:6px 12px calc(6px + env(safe-area-inset-bottom))}.stickybar a{display:flex;align-items:center;justify-content:center;width:100%;max-width:1080px;margin:0 auto;min-height:46px;border-radius:999px;background:linear-gradient(180deg,#00bcc6,#0098a2);color:#fff!important;font-weight:800;text-decoration:none;padding:6px 16px;text-align:center}body{padding-bottom:62px}}
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
 <script>
@@ -114,6 +119,7 @@ table{font-size:15px}.note{font-size:13.5px}.notes{font-size:14px}.src{font-size
 <div class="talk"><img src="img/chara_tsunagu_warn.svg" alt="案内キャラクター「ツナグ」"><div class="bubble"><div class="who">ツナグ（案内係）</div><p>キャンペーンには期限があります。申し込む前に、公式サイトで当日の条件を確かめてください。</p></div></div>
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGS15+D7458I+5XZ2+5YJRM" rel="nofollow sponsored noopener" target="_blank">X-mobile グリーンプラン 公式サイトで最新の料金を確認する</a></p>
 <h2>キャンペーン期限：2026年11月30日まで（あと6日）</h2><p>割引は期間中の申し込みが条件です。終了後は通常料金（3GB 968円／20GB 2,178円／100GB 9,328円）に戻る前提で判断してください。</p></div>
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGS15+D7458I+5XZ2+5YJRM" rel="nofollow sponsored noopener" target="_blank">X-mobile グリーンプラン 公式サイトで最新の料金を確認する</a></p>
 <h2>11月のキャンペーン（ギガ得ブラックFRIDAY）</h2>
 <img class="logoimg" src="img/logo_xm_wide.svg" alt="X-mobileのロゴ">
 <p>2026年11月1日〜11月30日の申し込みが対象の割引です。割引が終わったあとの通常料金まで含めて判断してください。</p>
@@ -122,6 +128,7 @@ table{font-size:15px}.note{font-size:13.5px}.notes{font-size:14px}.src{font-size
 <li>3GBの1年総額はキャンペーン適用で約7,986円（363円×6＋968円×6）</li>
 <li>100GBは最初の2か月の安さが目立つが、3か月目から4,730円、13か月目から9,328円に戻る</li>
 </ul>
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGS15+D7458I+5XZ2+5YJRM" rel="nofollow sponsored noopener" target="_blank">X-mobile グリーンプラン 公式サイトで最新の料金を確認する</a></p>
 <h2>通話オプション（音声はここで追加）</h2>
 <img class="logoimg" src="img/logo_xmobile.svg" alt="X-mobileのロゴ">
 <table class="tbl"><tr><th>オプション</th><th>内容</th><th>月額（税込）</th></tr><tr><td>かけ放題ミニ</td><td>5分以内の国内通話がかけ放題</td><td>+550円</td></tr><tr><td>かけ放題ライト</td><td>10分以内の国内通話がかけ放題</td><td>+935円</td></tr><tr><td>かけ放題フル</td><td>国内通話が無制限</td><td>+1,650円</td></tr></table>
@@ -145,8 +152,9 @@ table{font-size:15px}.note{font-size:13.5px}.notes{font-size:14px}.src{font-size
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGS15+D7458I+5XZ2+5YJRM" rel="nofollow sponsored noopener" target="_blank">X-mobile グリーンプラン 公式サイトで最新の料金を確認する</a></p>
 <h2>名前が似ているサービスとの違い</h2>
 <p style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0"><img class="rkimg" style="height:34px" src="img/logo_xmobile.svg" alt="X-mobileのロゴ"><img class="rkimg" style="height:26px" src="img/logo_horie.svg" alt="HORIE MOBILEのロゴ"></p>
-<table class="tbl"><tr><th>サービス</th><th>運営・内容</th></tr><tr><td>X-mobile（エックスモバイル）</td><td>エックスモバイル株式会社の格安SIM。本記事のグリーンプランはこちら</td></tr><tr><td>HORIE MOBILE</td><td>堀江貴文氏が関わる別ブランドのモバイルサービス。X-mobileとは別物</td></tr></table>
+<table class="tbl"><tr><th>サービス</th><th>運営・内容</th></tr><tr><td><a class="cell" href="https://px.a8.net/svt/ejp?a8mat=4BGS15+D7458I+5XZ2+5YJRM" rel="nofollow sponsored noopener" target="_blank">X-mobile（エックスモバイル）</a></td><td>エックスモバイル株式会社の格安SIM。本記事のグリーンプランはこちら</td></tr><tr><td>HORIE MOBILE</td><td>堀江貴文氏が関わる別ブランドのモバイルサービス。X-mobileとは別物</td></tr></table>
 <div class="talk"><img src="img/chara_hikari_point.svg" alt="案内キャラクター「ヒカリ」"><div class="bubble"><div class="who">ヒカリ（料金・節約係）</div><p>申し込む前に、キャンペーンの期限と通常料金の両方を確認しておくと、割引が終わった後も慌てません。</p></div></div>
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGS15+D7458I+5XZ2+5YJRM" rel="nofollow sponsored noopener" target="_blank">X-mobile グリーンプラン 公式サイトで最新の料金を確認する</a></p>
 <h2>申し込みの流れ</h2>
 <img class="logoimg" src="img/logo_xm_wide.svg" alt="X-mobileのロゴ">
 <ol>
@@ -187,5 +195,6 @@ table{font-size:15px}.note{font-size:13.5px}.notes{font-size:14px}.src{font-size
 <div class="talk"><img src="img/chara_hikari_ok.svg" alt="案内キャラクター「ヒカリ」"><div class="bubble"><div class="who">ヒカリ（料金・節約係）</div><p>まとめです。料金は標準的で、選ぶ理由は店舗で相談できることです。近くに店舗があるかどうかも含めて比べてくださいね。</p></div></div>
 <a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGS15+D7458I+5XZ2+5YJRM" rel="nofollow sponsored noopener" target="_blank">X-mobile グリーンプラン 公式サイトを見る</a>
 <p class="disc">※このページにはアフィリエイト広告が含まれます。リンク経由で申し込みがあると紹介料が発生しますが、順位と点数は料金・条件の比較基準だけで付けています。</p><p class="src"><a href="index.html">格安SIMおすすめ比較ランキング（トップ）</a>｜<a href="about.html">運営者情報</a></p></main>
+<div class="stickybar"><a href="https://px.a8.net/svt/ejp?a8mat=4BGS15+D7458I+5XZ2+5YJRM" rel="nofollow sponsored noopener" target="_blank">X-mobile グリーンプラン 公式サイトを見る</a></div>
 </body>
 </html>
