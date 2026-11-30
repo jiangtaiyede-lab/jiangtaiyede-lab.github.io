@@ -145,6 +145,12 @@
 .bf-banner { margin:2px 0 20px; text-align:center; }
 .bf-banner img { width:300px; max-width:100%; height:auto; border-radius:10px; }
 .bf-banner .bf-cap { font-size:12px; color:#555; margin-top:6px; }
+
+  /* linkify 2026-11-30: カード全面リンク（p-btnの押下領域をカード全体へ拡張／p-reelは個別リンクとして上層に残す） */
+  .p-card { position:relative; }
+  .p-card .p-btn::after { content:""; position:absolute; inset:0; z-index:1; }
+  .p-card .p-reel { position:relative; z-index:2; }
+  .cat-head > a { flex:none; line-height:0; }
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -210,7 +216,7 @@
   <div class="grid-head"><h2 id="grid">商品一覧</h2><span class="pr-note">カテゴリー別・各カテゴリー内は安い順／PRを含みます</span></div>
   <div id="productGrid">
   <div class="talk"><img src="img/chara_oshio_point.svg" alt="案内キャラクター「オシオ」"><div class="bubble"><div class="who">オシオ（安全案内係）</div><p>ポイントは並び方です。商品はカテゴリー別に、各カテゴリーの中では安い順に並んでいます。価格を見比べながら選んでみてください。</p></div></div>
-  <section class="cat-sec" data-sec="家電"><h3 class="cat-head"><img class="cat-thumb" src="img/switchbot_hub3.svg" alt="SwitchBot ハブ3（公式商品画像）">家電</h3>
+  <section class="cat-sec" data-sec="家電"><h3 class="cat-head"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOM1KI+4W9U+BW0YB&a8ejpredirect=https://www.switchbot.jp/products/switchbot-hub3" target="_blank" rel="nofollow sponsored noopener"><img class="cat-thumb" src="img/switchbot_hub3.svg" alt="SwitchBot ハブ3（公式商品画像）"></a>家電</h3>
   <div class="grid">
     <div class="p-card" data-name="SwitchBot ハブ3" data-cat="家電" data-price="16980">
       <a class="p-stage" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOM1KI+4W9U+BW0YB&a8ejpredirect=https://www.switchbot.jp/products/switchbot-hub3" target="_blank" rel="nofollow sponsored noopener"><img src="img/switchbot_hub3.svg" alt="SwitchBot ハブ3"></a>
@@ -225,7 +231,7 @@
   </div><p class="seclink">SwitchBot ハブ3：<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOM1KI+4W9U+BW0YB&a8ejpredirect=https://www.switchbot.jp/products/switchbot-hub3" target="_blank" rel="nofollow sponsored noopener">商品を見る</a></p>
 </section>
   <div class="bf-banner"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOM1KI+4W9U+61JSH" target="_blank" rel="nofollow sponsored noopener"><img src="img/switchbot_bf_300x250.svg" alt="SwitchBot ブラックフライデー2026（12月7日まで開催中）" width="300" height="250"></a><p class="bf-cap">SwitchBot公式 ブラックフライデー2026｜11月27日〜12月7日 開催中</p></div>
-  <section class="cat-sec" data-sec="キッチン"><h3 class="cat-head"><img class="cat-thumb" src="img/bakery.svg" alt="foodable コンパクトベーカリー（公式商品画像）">キッチン</h3>
+  <section class="cat-sec" data-sec="キッチン"><h3 class="cat-head"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+D2CGOI+5DQQ+25DPHV" target="_blank" rel="nofollow sponsored noopener"><img class="cat-thumb" src="img/bakery.svg" alt="foodable コンパクトベーカリー（公式商品画像）"></a>キッチン</h3>
   <div class="grid">
     <div class="p-card" data-name="foodable コンパクトベーカリー" data-cat="キッチン" data-price="1980">
       <a class="p-stage" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+D2CGOI+5DQQ+25DPHV" target="_blank" rel="nofollow sponsored noopener"><img src="img/bakery.svg" alt="foodable コンパクトベーカリー"></a>
@@ -277,7 +283,7 @@
     </div>
   </div><p class="seclink">foodable コンパクトベーカリー：<a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+D2CGOI+5DQQ+25DPHV" target="_blank" rel="nofollow sponsored noopener">商品を見る</a></p>
 </section>
-  <section class="cat-sec" data-sec="食品・雑貨"><h3 class="cat-head"><img class="cat-thumb" src="img/oisix.svg" alt="Oisixの食材宅配セット（公式商品画像）">食品・雑貨</h3>
+  <section class="cat-sec" data-sec="食品・雑貨"><h3 class="cat-head"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+ASS2SY+3RK+2T8JPE" target="_blank" rel="nofollow sponsored noopener"><img class="cat-thumb" src="img/oisix.svg" alt="Oisixの食材宅配セット（公式商品画像）"></a>食品・雑貨</h3>
   <div class="grid">
     <div class="p-card" data-name="ニシダや 京つけもの" data-cat="食品・雑貨" data-price="486">
       <a class="p-stage" href="https://px.a8.net/svt/ejp?a8mat=4BGPOR+912P2Q+4O0M+5YJRM" target="_blank" rel="nofollow sponsored noopener"><img src="https://nishidaya.itembox.cloud/item/img/common/ogimage.jpg" alt="ニシダや 京つけもの"></a>
@@ -345,7 +351,7 @@
     </div>
   </div><p class="seclink">ニシダや 京つけもの：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOR+912P2Q+4O0M+5YJRM" target="_blank" rel="nofollow sponsored noopener">商品を見る</a></p>
 </section>
-  <section class="cat-sec" data-sec="日用品"><h3 class="cat-head"><img class="cat-thumb" src="https://sodaterutowel.com/cdn/shop/files/og_image_2_56cb094d-a5c4-4cfa-80ca-91651d483cbf.jpg?v=1632095325" alt="育てるタオル（公式商品画像）">日用品</h3>
+  <section class="cat-sec" data-sec="日用品"><h3 class="cat-head"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOR+9FYJ76+53GG+5YJRM" target="_blank" rel="nofollow sponsored noopener"><img class="cat-thumb" src="https://sodaterutowel.com/cdn/shop/files/og_image_2_56cb094d-a5c4-4cfa-80ca-91651d483cbf.jpg?v=1632095325" alt="育てるタオル（公式商品画像）"></a>日用品</h3>
   <div class="grid">
     <div class="p-card" data-name="育てるタオル プチハンドタオル" data-cat="日用品" data-price="1320">
       <a class="p-stage" href="https://px.a8.net/svt/ejp?a8mat=4BGPOR+9FYJ76+53GG+5YJRM" target="_blank" rel="nofollow sponsored noopener"><img src="https://sodaterutowel.com/cdn/shop/files/og_image_2_56cb094d-a5c4-4cfa-80ca-91651d483cbf.jpg?v=1632095325" alt="育てるタオル プチハンドタオル"></a>
