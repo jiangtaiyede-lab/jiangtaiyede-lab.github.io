@@ -64,6 +64,18 @@ td.hl{background:var(--acc2);font-weight:800}
 .nexts a{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-left:8px solid var(--acc);border-radius:10px;padding:12px 16px;text-decoration:none;color:var(--ink);font-weight:700}
 .nexts img{width:88px;height:auto;border-radius:8px;flex:0 0 auto}
 .pimg{width:210px;max-width:62%;height:auto;border-radius:12px;border:1px solid var(--line);display:block;margin:2px 0 10px;background:#fff}
+.pcard{position:relative}
+.pcard a.pimg,.pcard .pname a{position:relative;z-index:1}
+.pcard .cta::after{content:"";position:absolute;inset:0}
+a.imglink{display:block;text-decoration:none;line-height:0}
+.nexts .nitem{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-left:8px solid var(--acc);border-radius:10px;padding:12px 16px}
+.nexts .nitem a.nimg{flex:0 0 auto;line-height:0}
+.nexts .nitem a.nimg img{width:88px;height:auto;border-radius:8px;display:block}
+.nexts .nitem a.ntxt{flex:1 1 auto;text-decoration:none;color:var(--ink);font-weight:700}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;background:var(--acc);color:#fff;text-decoration:none;padding:10px 14px;align-items:center;gap:10px;box-shadow:0 -2px 10px rgba(0,0,0,.18)}
+.stickybar .sb-name{font-weight:800;font-size:14.5px;line-height:1.4;flex:1 1 auto}
+.stickybar .sb-btn{flex:0 0 auto;background:#fff;color:var(--acc);font-weight:900;border-radius:8px;padding:8px 14px;font-size:14.5px}
+@media (max-width:768px){.stickybar{display:flex}body{padding-bottom:62px}}
 footer.site{border-top:1px solid var(--line);background:#fff;padding:24px 16px;font-size:13px;color:var(--mut)}
 footer.site .in{max-width:1080px;margin:0 auto}
 @media (max-width:640px){nav.g{display:none}table{font-size:13.5px}.stat .num{font-size:26px}}
@@ -212,5 +224,6 @@ footer.site .in{max-width:1080px;margin:0 auto}
 
 </main>
 <footer class="site"><div class="in">モバイルバッテリー安全くらべマガジン｜事実は消費者庁・メーカー各社の公式情報に基づきます。手続きや購入の前には、最新の公式案内を確認してください。<br><a href="./">リコール確認</a>｜<a href="disposal.html">対応と処分</a>｜<a href="choose.html">安全な選び方</a>｜<a href="compare.html">買い替え比較</a>｜<a href="about.html">運営者情報</a></div></footer>
+<a class="stickybar" href="https://hb.afl.rakuten.co.jp/ichiba/59f46c04.ec627446.59f46c05.9fb1fd5e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmachinoomise%2Fcio-mb35w2c1a-10000-s%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank"><span class="sb-name">CIO SMARTCOBY Pro SLIM｜¥3,613（2026/11/25時点）</span><span class="sb-btn">楽天市場で見る</span></a>
 </body>
 </html>
