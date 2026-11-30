@@ -78,6 +78,14 @@ footer.site .in{max-width:1080px;margin:0 auto}
 .seclink{margin:12px 0;text-align:right;font-weight:700}.seclink a{color:var(--acc)}
 .thumb{width:76px;height:76px;border-radius:10px;border:1px solid var(--line);display:block;background:#fff}
 .pimg{width:210px;max-width:62%;height:auto;border-radius:12px;border:1px solid var(--line);display:block;margin:2px 0 10px;background:#fff}
+/* linkify 2026-11-30 */
+.prod{position:relative}
+.prod a.cta::after{content:"";position:absolute;inset:0;z-index:2}
+a.rowlink{color:inherit;text-decoration:underline}
+th a.rowlink{color:#fff}
+.stickybar{display:none}
+@media (max-width:768px){body.hasbar{padding-bottom:62px}.stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;height:62px;background:#fff;border-top:1px solid var(--line);z-index:50;align-items:center;justify-content:center;padding:8px 12px;box-sizing:border-box}.stickybar a{display:block;width:100%;max-width:520px;text-align:center;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:10px 14px;font-size:15px;line-height:1.3;box-sizing:border-box}}
+
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -108,7 +116,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>4機種の違いを、購入判断に必要な項目だけで</h2>
 <div class="tscroll"><table>
-<tr><th>項目</th><th>ハブミニ（旧）</th><th>ハブミニ（Matter対応）</th><th>ハブ2</th><th>ハブ3</th></tr>
+<tr><th>項目</th><th>ハブミニ（旧）</th><th><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">ハブミニ（Matter対応）</a></th><th><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">ハブ2</a></th><th><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">ハブ3</a></th></tr>
 <tr><td class="hl">赤外線リモコン機能</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
 <tr><td class="hl">温湿度センサー</td><td class="no">―</td><td class="no">―</td><td>○</td><td>○</td></tr>
 <tr><td class="hl">照度センサー</td><td class="no">―</td><td class="no">―</td><td>○</td><td>○</td></tr>
@@ -118,7 +126,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
 <tr><td class="hl">公式価格</td><td>公式ページで確認</td><td>¥5,980</td><td>¥9,980</td><td>¥16,980</td></tr>
 <tr><td colspan="5">価格・在庫の確認先：<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></td></tr></table></div>
 <p class="src">対応可否はSwitchBot公式の比較情報に基づく整理（確認日：2026年11月26日）。価格は公式価格で、変動します。</p>
-<div style="display:flex;gap:10px;margin:12px 0"><img class="thumb" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニ（Matter対応）の公式製品写真"><img class="thumb" src="img/photo_hub2.svg" alt="SwitchBot ハブ2の公式製品写真"><img class="thumb" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真"></div>
+<div style="display:flex;gap:10px;margin:12px 0"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニ（Matter対応）の公式製品写真"></a><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_hub2.svg" alt="SwitchBot ハブ2の公式製品写真"></a><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真"></a></div>
 <p class="src">写真：比較対象の現行3機種（左からハブミニ（Matter対応）／ハブ2／ハブ3、いずれもSwitchBot公式）。</p>
 <img class="fig" src="img/fig_hubs.svg" alt="SwitchBotハブ3機種（ハブミニ・ハブ2・ハブ3）の公式写真と違い">
 <p class="src">図：ハブ3機種の違いの要点（センサーの有無と本体操作の可否）。</p>
@@ -126,21 +134,21 @@ footer.site .in{max-width:1080px;margin:0 auto}
 
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>ハブミニ（Matter対応）｜まずは安く始めたい人向け</h2>
-<div class="prod"><img class="pimg" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニの公式製品写真"><p>エアコン・テレビ・照明・扇風機など、赤外線リモコンで操作する家電をスマホへまとめたい人に向いています。Matterにも対応しているため、旧ハブミニより今後の連携を考えやすいモデルです。本体に温湿度センサーや照度センサーはないため、室温や湿度による自動化まで行いたい場合は、別のセンサーとの組み合わせが必要です。</p>
+<div class="prod"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="pimg" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニの公式製品写真"></a><p>エアコン・テレビ・照明・扇風機など、赤外線リモコンで操作する家電をスマホへまとめたい人に向いています。Matterにも対応しているため、旧ハブミニより今後の連携を考えやすいモデルです。本体に温湿度センサーや照度センサーはないため、室温や湿度による自動化まで行いたい場合は、別のセンサーとの組み合わせが必要です。</p>
 <p class="price">公式価格：<strong>¥5,980</strong>（2026年11月28日に公式ストアで確認）</p>
 <p><strong>向いている人：</strong>帰宅前にエアコンをつけたい／テレビや照明のリモコンをまとめたい／まずは最小の出費で試したい</p>
 <a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">公式でハブミニの価格を確認する</a></div>
 
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>ハブ2｜温湿度による自動化を始めたい人向け</h2>
-<div class="prod"><img class="pimg" src="img/photo_hub2.svg" alt="SwitchBot ハブ2の公式製品写真"><p>赤外線リモコン機能に加えて、温湿度センサーと照度センサーを備えています。「室温が28℃を超えたら自動でエアコンをオン」のような、環境に連動した自動化がハブ単体で組めるのがハブミニとの決定的な違いです。</p>
+<div class="prod"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="pimg" src="img/photo_hub2.svg" alt="SwitchBot ハブ2の公式製品写真"></a><p>赤外線リモコン機能に加えて、温湿度センサーと照度センサーを備えています。「室温が28℃を超えたら自動でエアコンをオン」のような、環境に連動した自動化がハブ単体で組めるのがハブミニとの決定的な違いです。</p>
 <p class="price">公式価格：<strong>¥9,980</strong>（2026年11月25日確認）</p>
 <p><strong>向いている人：</strong>エアコンのつけ忘れ・消し忘れを自動化したい／留守中のペットの室温管理をしたい／センサーを別に買わずに始めたい</p>
 <a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">公式でハブ2の価格を確認する</a></div>
 
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>ハブ3｜家族も本体から操作したい人向け</h2>
-<div class="prod"><img class="pimg" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真"><p>温湿度・照度センサー、Matter、本体からのシーン操作に対応し、ダイヤルと画面で本体からも操作できるモデルです。赤外線リモコンのデータベースは101,000件以上（公式表記）で、天気や室温の表示、Matter経由で最大30台の連携に対応します。設定した本人以外も使えるかどうかは、家族で使う場合の見落としやすい分かれ目です。</p>
+<div class="prod"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="pimg" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真"></a><p>温湿度・照度センサー、Matter、本体からのシーン操作に対応し、ダイヤルと画面で本体からも操作できるモデルです。赤外線リモコンのデータベースは101,000件以上（公式表記）で、天気や室温の表示、Matter経由で最大30台の連携に対応します。設定した本人以外も使えるかどうかは、家族で使う場合の見落としやすい分かれ目です。</p>
 <p class="price">公式価格：<strong>¥16,980</strong>（2026年11月26日に公式製品ページで確認）</p>
 <p><strong>向いている人：</strong>家族もスマホなしで操作したい／SwitchBot製品をこれから増やす予定がある／室温や天気を本体の画面で見たい</p>
 <a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">公式でハブ3の価格を確認する</a></div>

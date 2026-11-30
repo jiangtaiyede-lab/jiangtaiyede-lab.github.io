@@ -76,6 +76,14 @@ footer.site .in{max-width:1080px;margin:0 auto}
 .seclink{margin:12px 0;text-align:right;font-weight:700}.seclink a{color:var(--acc)}
 .thumb{width:76px;height:76px;border-radius:10px;border:1px solid var(--line);display:block;background:#fff}
 .pimg{width:210px;max-width:62%;height:auto;border-radius:12px;border:1px solid var(--line);display:block;margin:2px 0 10px;background:#fff}
+/* linkify 2026-11-30 */
+.prod{position:relative}
+.prod a.cta::after{content:"";position:absolute;inset:0;z-index:2}
+a.rowlink{color:inherit;text-decoration:underline}
+th a.rowlink{color:#fff}
+.stickybar{display:none}
+@media (max-width:768px){body.hasbar{padding-bottom:62px}.stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;height:62px;background:#fff;border-top:1px solid var(--line);z-index:50;align-items:center;justify-content:center;padding:8px 12px;box-sizing:border-box}.stickybar a{display:block;width:100%;max-width:520px;text-align:center;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:10px 14px;font-size:15px;line-height:1.3;box-sizing:border-box}}
+
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -86,7 +94,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
   gtag('config', 'G-FXZPJWXX71');
 </script>
 </head>
-<body>
+<body class="hasbar">
 <header class="site"><div class="in">
 <a class="logo" href="./">スマートホーム<span>くらべ</span>マガジン</a>
 <nav class="g"><a href="./">入門ガイド</a><a href="hub.html">ハブ比較</a><a href="devices.html">カテゴリ別おすすめ</a><a href="remote.html">リモコン活用入門</a><a href="starter.html">スターターセット</a><a href="about.html">運営者情報</a></nav>
@@ -95,7 +103,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
 
 <h1>スマートホームの始め方｜初心者はまず「ハブ＋プラグ」の2点から</h1>
 <div class="meta"><span>↻ 2026年11月26日</span><span class="who">執筆・編集　スマートホームくらべマガジン編集部</span></div>
-<img class="hero" src="img/hero_photo_hub3.svg" alt="SwitchBot ハブ3の公式製品写真">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="hero" src="img/hero_photo_hub3.svg" alt="SwitchBot ハブ3の公式製品写真"></a>
 <div class="talk"><img src="img/chara_rumina.svg" alt="案内キャラクター「ルミナ」"><div class="bubble"><div class="who">ルミナ（照明・電気代係）</div><p>こんにちは、ルミナです。スマートホームは「全部を一気に」ではなく、今の暮らしに少し足すのが失敗しない始め方です。</p></div></div>
 <div class="talk"><img src="img/chara_sumaru_point.svg" alt="案内キャラクター「スマル」"><div class="bubble"><div class="who">スマル（連携・案内係）</div><p>判定：最初の一歩は、スマートリモコン（ハブ）とスマートプラグの2点です。理由はこのページで順に説明します。</p></div></div>
 <div class="concl"><div class="ttl">結論</div>
@@ -107,7 +115,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>最初に決めるのは「プラットフォーム」</h2>
 <p>スマートホームの土台になるのが、家中のデバイスをまとめて管理するプラットフォームです。普段使っているスマホやスピーカーに合わせると失敗しにくくなります。</p>
-<img class="pimg" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="pimg" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真"></a>
 <p class="src">写真：SwitchBot ハブ3（SwitchBot公式）。デバイスをプラットフォームにまとめる土台（ハブ）の例です。</p>
 <div class="tscroll"><table>
 <tr><th>プラットフォーム</th><th>特徴</th></tr>
@@ -129,7 +137,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
 <tr><td class="hl">Matter</td><td>主要各社が推進する共通規格。ブランドをまたいで使えることを目指す</td><td>コンセントの形を世界で統一するようなもの</td></tr>
 </table></div>
 <p>初心者は、規格を全部覚える必要はありません。新しく買う製品では<span class="marker">Matter対応かどうか</span>を確認しておくと、後から土台（プラットフォーム）を変えても使い回しやすくなります。</p>
-<img class="pimg" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニ（Matter対応）の公式製品写真">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="pimg" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニ（Matter対応）の公式製品写真"></a>
 <p class="src">写真：SwitchBot ハブミニ（Matter対応）（SwitchBot公式）。Matter対応機種の例です。</p>
 
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
@@ -137,13 +145,13 @@ footer.site .in{max-width:1080px;margin:0 auto}
 <img class="fig" src="img/fig_devices.svg" alt="スマートホームのデバイスカテゴリ一覧と代表製品の公式写真">
 <div class="tscroll"><table>
 <tr><th>写真</th><th>カテゴリ</th><th>できること</th><th>代表的な製品（SwitchBot）</th></tr>
-<tr><td><img class="thumb" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニの公式製品写真"></td><td class="hl">スマートリモコン（ハブ）</td><td>赤外線リモコン家電をスマホ・音声にまとめる</td><td>ハブ3／ハブ2／ハブミニ</td></tr>
-<tr><td><img class="thumb" src="img/photo_plug.svg" alt="SwitchBot プラグミニの公式製品写真"></td><td class="hl">スマートプラグ</td><td>リモコンのない家電の電源をオン・オフ</td><td>プラグミニ（JP）</td></tr>
-<tr><td><img class="thumb" src="img/photo_bot.svg" alt="SwitchBot ボットの公式製品写真"></td><td class="hl">ボット</td><td>壁スイッチなど物理ボタンを押す</td><td>ボット</td></tr>
-<tr><td><img class="thumb" src="img/photo_curtain.svg" alt="SwitchBot カーテン3の公式製品写真"></td><td class="hl">カーテン</td><td>今あるカーテンを自動開閉</td><td>カーテン3</td></tr>
-<tr><td><img class="thumb" src="img/photo_bulb.svg" alt="SwitchBot スマート電球の公式製品写真"></td><td class="hl">照明</td><td>調光・調色、消し忘れ防止</td><td>スマート電球 E26</td></tr>
-<tr><td><img class="thumb" src="img/photo_sensor_open.svg" alt="SwitchBot 開閉センサーの公式製品写真"></td><td class="hl">センサー</td><td>開閉・温湿度を検知して通知と自動化</td><td>開閉センサー／CO2センサー（温湿度計）</td></tr>
-<tr><td><img class="thumb" src="img/photo_lock.svg" alt="SwitchBot ロックの公式製品写真"></td><td class="hl">ロック</td><td>後付けで鍵をスマホ・暗証番号で解錠</td><td>ロックシリーズ</td></tr>
+<tr><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニの公式製品写真"></a></td><td class="hl">スマートリモコン（ハブ）</td><td>赤外線リモコン家電をスマホ・音声にまとめる</td><td><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">ハブ3／ハブ2／ハブミニ</a></td></tr>
+<tr><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_plug.svg" alt="SwitchBot プラグミニの公式製品写真"></a></td><td class="hl">スマートプラグ</td><td>リモコンのない家電の電源をオン・オフ</td><td><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">プラグミニ（JP）</a></td></tr>
+<tr><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_bot.svg" alt="SwitchBot ボットの公式製品写真"></a></td><td class="hl">ボット</td><td>壁スイッチなど物理ボタンを押す</td><td><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">ボット</a></td></tr>
+<tr><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_curtain.svg" alt="SwitchBot カーテン3の公式製品写真"></a></td><td class="hl">カーテン</td><td>今あるカーテンを自動開閉</td><td><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">カーテン3</a></td></tr>
+<tr><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_bulb.svg" alt="SwitchBot スマート電球の公式製品写真"></a></td><td class="hl">照明</td><td>調光・調色、消し忘れ防止</td><td><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">スマート電球 E26</a></td></tr>
+<tr><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_sensor_open.svg" alt="SwitchBot 開閉センサーの公式製品写真"></a></td><td class="hl">センサー</td><td>開閉・温湿度を検知して通知と自動化</td><td><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">開閉センサー／CO2センサー（温湿度計）</a></td></tr>
+<tr><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_lock.svg" alt="SwitchBot ロックの公式製品写真"></a></td><td class="hl">ロック</td><td>後付けで鍵をスマホ・暗証番号で解錠</td><td><a class="rowlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">ロックシリーズ</a></td></tr>
 <tr><td colspan="4">価格・在庫の確認先：<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></td></tr></table></div>
 <p>カテゴリごとの価格と「こんな人に」は「<a href="devices.html">カテゴリ別おすすめ</a>」に、ハブ3機種の違いは「<a href="hub.html">ハブ比較</a>」にまとめました。どれも工事不要で後付けできる製品が中心なので、賃貸でも導入しやすい分野です。</p>
 
@@ -156,7 +164,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
 <div class="stat"><div class="num">¥25,960</div><div class="lbl">朝が変わる構成：ハブ3（¥16,980）＋カーテン3（¥8,980）</div></div>
 <div class="stat"><div class="num">¥21,440</div><div class="lbl">見守り構成：ハブ2（¥9,980）＋開閉センサー（¥3,480）＋CO2センサー（¥7,980）</div></div>
 </div>
-<div style="display:flex;gap:10px;margin:12px 0"><img class="thumb" src="img/photo_hub2.svg" alt="SwitchBot ハブ2の公式製品写真"><img class="thumb" src="img/photo_curtain.svg" alt="SwitchBot カーテン3の公式製品写真"><img class="thumb" src="img/photo_sensor_co2.svg" alt="SwitchBot CO2センサー（温湿度計）の公式製品写真"></div>
+<div style="display:flex;gap:10px;margin:12px 0"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_hub2.svg" alt="SwitchBot ハブ2の公式製品写真"></a><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_curtain.svg" alt="SwitchBot カーテン3の公式製品写真"></a><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="thumb" src="img/photo_sensor_co2.svg" alt="SwitchBot CO2センサー（温湿度計）の公式製品写真"></a></div>
 <p class="src">写真：各セットの中心になる製品（左からハブ2／カーテン3／CO2センサー（温湿度計）、いずれもSwitchBot公式）。</p>
 <a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">SwitchBot公式で価格と在庫を見る</a>
 
@@ -188,5 +196,6 @@ footer.site .in{max-width:1080px;margin:0 auto}
 
 </main>
 <footer class="site"><div class="in">スマートホームくらべマガジン｜製品の仕様・価格はメーカー公式の公表に基づきます。購入の前には、最新の公式ページで価格と条件を確認してください。<br><a href="./">入門ガイド</a>｜<a href="hub.html">ハブ比較</a>｜<a href="devices.html">カテゴリ別おすすめ</a>｜<a href="remote.html">リモコン活用入門</a>｜<a href="starter.html">スターターセット</a>｜<a href="about.html">運営者情報</a></div></footer>
+<div class="stickybar"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">SwitchBot公式でハブとプラグの価格を見る</a></div>
 </body>
 </html>

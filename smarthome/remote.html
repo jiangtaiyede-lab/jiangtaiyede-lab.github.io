@@ -76,6 +76,14 @@ footer.site .in{max-width:1080px;margin:0 auto}
 .seclink{margin:12px 0;text-align:right;font-weight:700}.seclink a{color:var(--acc)}
 .thumb{width:76px;height:76px;border-radius:10px;border:1px solid var(--line);display:block;background:#fff}
 .pimg{width:210px;max-width:62%;height:auto;border-radius:12px;border:1px solid var(--line);display:block;margin:2px 0 10px;background:#fff}
+/* linkify 2026-11-30 */
+.prod{position:relative}
+.prod a.cta::after{content:"";position:absolute;inset:0;z-index:2}
+a.rowlink{color:inherit;text-decoration:underline}
+th a.rowlink{color:#fff}
+.stickybar{display:none}
+@media (max-width:768px){body.hasbar{padding-bottom:62px}.stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;height:62px;background:#fff;border-top:1px solid var(--line);z-index:50;align-items:center;justify-content:center;padding:8px 12px;box-sizing:border-box}.stickybar a{display:block;width:100%;max-width:520px;text-align:center;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:10px 14px;font-size:15px;line-height:1.3;box-sizing:border-box}}
+
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -86,7 +94,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
   gtag('config', 'G-FXZPJWXX71');
 </script>
 </head>
-<body>
+<body class="hasbar">
 <header class="site"><div class="in">
 <a class="logo" href="./">スマートホーム<span>くらべ</span>マガジン</a>
 <nav class="g"><a href="./">入門ガイド</a><a href="hub.html">ハブ比較</a><a href="devices.html">カテゴリ別おすすめ</a><a href="remote.html">リモコン活用入門</a><a href="starter.html">スターターセット</a><a href="about.html">運営者情報</a></nav>
@@ -95,7 +103,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
 
 <h1>一人暮らしのリモコン問題を解く5つの方法｜ハブミニ¥5,980から始めるスマートリモコン活用入門</h1>
 <div class="meta"><span>↻ 2026年11月28日</span><span class="who">執筆・編集　スマートホームくらべマガジン編集部</span></div>
-<img class="hero" src="img/hero_photo_hub3.svg" alt="SwitchBot ハブ3の公式製品写真">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="hero" src="img/hero_photo_hub3.svg" alt="SwitchBot ハブ3の公式製品写真"></a>
 <div class="talk"><img src="img/chara_sumaru.svg" alt="案内キャラクター「スマル」"><div class="bubble"><div class="who">スマル（連携・案内係）</div><p>こんにちは、スマルです。テレビ、エアコン、照明と、家電が増えるたびにリモコンも増えていきます。置き場所が決まっていないと、使いたいときに探す時間がかかります。この問題は、順番を決めて片付けるのが近道です。</p></div></div>
 <div class="concl"><div class="ttl">結論</div>
 <p>リモコンの困りごとは、<span class="marker">置き場所を1か所に決める → 使う頻度で分ける → 操作をスマホに寄せる → 場面でまとめる</span>の順で解けます。最初の2つは今日から費用なしでできます。スマホに寄せる中心になる道具が、赤外線リモコンをまとめるスマートリモコン（ハブ）です。</p>
@@ -121,25 +129,25 @@ footer.site .in{max-width:1080px;margin:0 auto}
 <div class="step"><div class="no">2</div><div><h3>使う頻度で分ける</h3><p>よく使うものだけを手の届く場所に残し、あまり使わないものは分けておきます。手元に残る本数が減るほど、使うときの迷いも減ります。</p></div></div>
 </div>
 <div class="talk"><img src="img/chara_rumina_point.svg" alt="案内キャラクター「ルミナ」"><div class="bubble"><div class="who">ルミナ（照明・電気代係）</div><p>この2つだけでも、リモコンを探す時間はかなり減ります。そのうえで「手に取る回数そのもの」を減らすのが、次の方法です。</p></div></div>
-<img class="fig" src="img/hero_photo_hubmini.svg" alt="SwitchBot ハブミニ（Matter対応）の公式製品写真">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="fig" src="img/hero_photo_hubmini.svg" alt="SwitchBot ハブミニ（Matter対応）の公式製品写真"></a>
 <p class="src">写真：SwitchBot ハブミニ（Matter対応）の公式製品写真。置き場所と頻度で整理した先に、リモコンそのものを減らす方法3で使うスマートリモコンです。</p>
 
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>方法3｜操作をスマホに寄せる</h2>
 <p>家電の操作をスマホ側に寄せると、リモコンを1つずつ手に取る手間が減ります。中心になるのがスマートリモコン（ハブ）で、エアコン・テレビ・照明などの赤外線リモコンを登録すると、スマホや音声からまとめて操作できます。機種ごとの違いは「<a href="hub.html">ハブ比較</a>」にまとめました。</p>
-<div class="prod"><h3>SwitchBot ハブ3</h3><img class="pimg" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真"><p>赤外線家電をまとめて操作できるスマートリモコンです。本体に4つのカスタムボタンがあり、「外出」「帰宅」などの場面を登録して、ワンタッチで家電をまとめて動かせます（公式情報）。温湿度・照度センサーとMatterにも対応します。</p>
+<div class="prod"><h3>SwitchBot ハブ3</h3><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="pimg" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真"></a><p>赤外線家電をまとめて操作できるスマートリモコンです。本体に4つのカスタムボタンがあり、「外出」「帰宅」などの場面を登録して、ワンタッチで家電をまとめて動かせます（公式情報）。温湿度・照度センサーとMatterにも対応します。</p>
 <p class="price">公式価格：<strong>¥16,980</strong>（2026年11月26日に公式製品ページで確認）</p>
 <p><strong>こんな人に：</strong>リモコンをスマホに寄せるだけでなく、場面ごとの一括操作まで本体のボタンでしたい人</p>
 <a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">公式でハブ3の価格を確認する</a></div>
 <p>本体のボタンが要らなければ、入口はハブミニ（Matter対応）¥5,980からあります。赤外線リモコンをスマホと音声にまとめる役割は同じです。</p>
 
-<img class="fig" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニの公式製品写真">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="fig" src="img/photo_hubmini.svg" alt="SwitchBot ハブミニの公式製品写真"></a>
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>方法4｜場面でまとめる</h2>
 <p>操作を場面でまとめられると、帰宅した直後に照明とエアコンをそろえる、といった使い方がしやすくなります。ハブ3なら、本体のカスタムボタンに「帰宅」「外出」の場面を登録しておけば、スマホを開かなくてもワンタッチで家電をまとめて動かせます。</p>
 <div class="talk"><img src="img/chara_sumaru_point.svg" alt="案内キャラクター「スマル」"><div class="bubble"><div class="who">スマル（連携・案内係）</div><p>判定：リモコン問題の本丸は「探す手間」と「1つずつ操作する手間」の2つです。前者は置き場所、後者は場面まとめで解けます。</p></div></div>
 
-<img class="fig" src="img/photo_curtain.svg" alt="SwitchBot カーテン3の公式製品写真">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="fig" src="img/photo_curtain.svg" alt="SwitchBot カーテン3の公式製品写真"></a>
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>方法5｜導入前に確認すること</h2>
 <ul>
@@ -149,7 +157,7 @@ footer.site .in{max-width:1080px;margin:0 auto}
 </ul>
 <p>対応の詳細は、購入前に公式ページで確認してください。</p>
 
-<img class="fig" src="img/photo_plug.svg" alt="SwitchBot プラグミニの公式製品写真">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="fig" src="img/photo_plug.svg" alt="SwitchBot プラグミニの公式製品写真"></a>
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
 <h2>よくある質問</h2>
 <dl class="faq">
@@ -167,5 +175,6 @@ footer.site .in{max-width:1080px;margin:0 auto}
 
 </main>
 <footer class="site"><div class="in">スマートホームくらべマガジン｜製品の仕様・価格はメーカー公式の公表に基づきます。購入の前には、最新の公式ページで価格と条件を確認してください。<br><a href="./">入門ガイド</a>｜<a href="hub.html">ハブ比較</a>｜<a href="devices.html">カテゴリ別おすすめ</a>｜<a href="remote.html">リモコン活用入門</a>｜<a href="starter.html">スターターセット</a>｜<a href="about.html">運営者情報</a></div></footer>
+<div class="stickybar"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">SwitchBot公式でスマートリモコンの価格を見る</a></div>
 </body>
 </html>
