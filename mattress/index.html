@@ -58,7 +58,15 @@ footer.site.in{max-width:1080px;margin:0 auto}
 .talk .who{font-weight:900;color:var(--acc);font-size:13.5px}
 .talk p{margin:2px 0}
 @media (max-width:640px){.talk img{width:58px;height:58px}.talk .bubble{padding:8px 12px}}
-.seclink{text-align:right;font-weight:700;font-size:14.5px;margin:10px 0 4px}.seclink a{color:var(--acc)}</style>
+.seclink{text-align:right;font-weight:700;font-size:14.5px;margin:10px 0 4px}.seclink a{color:var(--acc)}
+a.imglink{display:block}
+.detail.stretch{position:relative}
+.detail.stretch a.stretchlink::after{content:"";position:absolute;inset:0;z-index:1}
+.detail.stretch a.imglink{position:relative;z-index:2}
+.detail.stretch a:not(.stretchlink):not(.imglink){position:relative;z-index:2}
+.stickybar{display:none}
+@media (max-width:768px){.stickybar{display:flex;align-items:center;justify-content:space-between;gap:10px;position:fixed;left:0;right:0;bottom:0;height:62px;background:#04384c;color:#fff;text-decoration:none;padding:8px 14px;z-index:60;font-size:14px;line-height:1.4}.stickybar .sb-btn{background:linear-gradient(180deg,#f5a623,#e07b26);color:#fff;font-weight:800;border-radius:999px;padding:8px 14px;white-space:nowrap}body{padding-bottom:62px}}
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
 <script>
@@ -73,7 +81,7 @@ gtag('config', 'G-FXZPJWXX71');
 <a class="logo" href="./">マットレス<span>くらべ</span>マガジン</a>
 <nav class="g"><a href="#rank">ランキング</a><a href="#criteria">選び方</a><a href="#detail">各商品の詳説</a><a href="#purpose">目的別</a><a href="#faq">FAQ</a></nav>
 </div></header>
-<figure style="margin:0"><div style="display:flex;gap:0"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットのマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_nell_main.svg" alt="NELLマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_motton_main.svg" alt="モットンのマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_limne_main.svg" alt="リムネ リッチコイルのマットレスの実物写真"></div><figcaption style="font-size:12.5px;color:#5c676d;margin:4px 16px 0">比較する4商品の実物写真（左から：咲夜レアルフィット／NELL／モットン／リムネ リッチコイル）。写真は各社の公式商品写真です（咲夜レアルフィットは源ベッド正規販売店・楽天市場に掲載されたメーカー公式画像）。</figcaption></figure>
+<figure style="margin:0"><div style="display:flex;gap:0"><a class="imglink" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank" style="width:25%;display:block"><img style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットのマットレスの実物写真"></a><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_nell_main.svg" alt="NELLマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_motton_main.svg" alt="モットンのマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_limne_main.svg" alt="リムネ リッチコイルのマットレスの実物写真"></div><figcaption style="font-size:12.5px;color:#5c676d;margin:4px 16px 0">比較する4商品の実物写真（左から：咲夜レアルフィット／NELL／モットン／リムネ リッチコイル）。写真は各社の公式商品写真です（咲夜レアルフィットは源ベッド正規販売店・楽天市場に掲載されたメーカー公式画像）。</figcaption></figure>
 <div class="talk"><img src="img/chara_nemuri.svg" alt="案内キャラクター「ネムリ」"><div class="bubble"><div class="who">ネムリ（眠り案内係）</div><p>こんにちは、ネムリです。このページでは、マットレス4商品を硬さ・厚さ・価格・試しやすさで比べています。まずはランキングから見ていきましょう。</p></div></div>
 
 <main>
@@ -94,14 +102,14 @@ gtag('config', 'G-FXZPJWXX71');
 </div>
 <div style="background:#eaf2f5;border-radius:12px;padding:16px 20px;margin:14px 0"><p style="font-weight:900;margin:0 0 6px;color:#04384c">この記事で分かること</p><ul style="margin:0;padding-left:20px"><li>マットレス4商品の価格・構造・試しやすさの違い</li><li>硬さ・厚さ・保証で失敗しにくく選ぶ基準</li><li>寝姿勢や目的別に合うマットレスの選び方</li><li>通販で買う前に確認すべき注意点</li></ul></div>
 
-<div class="detail" style="border:2px solid #e07b26">
+<div class="detail stretch" style="border:2px solid #e07b26">
 <img class="logoimg" src="img/logo_minamoto.svg" alt="源ベッド">
 <h3 style="margin-top:8px">総合1位：咲夜レアルフィット（源ベッド）</h3>
 <p>厚さ26cmの日本製ポケットコイルマットレスです。寝心地はフィット・ジャスト・キープの3種類から選べて、価格はどれもシングル49,990円（税込）。コイル数はフィット・ジャストが465個、キープが504個です。圧縮梱包で届くため、搬入経路が狭い住まいでも確認しやすい形態です。</p>
-<figure style="margin:14px 0"><img class="fig" style="margin:0" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットの実物写真（木製フレームに載せた状態）"><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">咲夜レアルフィットの実物。源ベッド正規販売店（楽天市場）の商品ページに掲載されたメーカー公式画像です。</figcaption></figure>
+<figure style="margin:14px 0"><a class="imglink" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank"><img class="fig" style="margin:0" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットの実物写真（木製フレームに載せた状態）"></a><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">咲夜レアルフィットの実物。源ベッド正規販売店（楽天市場）の商品ページに掲載されたメーカー公式画像です。</figcaption></figure>
 
 <p>まずは公式サイトで、サイズと寝心地の在庫状況を確認してみてください。</p>
-<a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィットの公式サイトを見る</a>
+<a class="btn stretchlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィットの公式サイトを見る</a>
 <p class="src" style="margin-bottom:0">価格・仕様は2026年11月25日に源ベッド公式サイトで確認。条件は変わることがあります。</p>
 </div>
 
@@ -123,7 +131,7 @@ gtag('config', 'G-FXZPJWXX71');
 <p>まずは、このページでおすすめする4商品を一覧で比べます。総合的には「寝返りのしやすさ」「硬さの選びやすさ」「失敗したときの保証」を重視しました。安さだけでなく、合わなかったときにどうできるかまで見ておくことが大切です。</p>
 <div class="tscroll"><table>
 <tr><th>順位</th><th>ブランド</th><th>おすすめな人</th><th>特徴</th><th>目安価格（シングル）</th><th>お試し制度</th></tr>
-<tr class="best"><td><strong>1位</strong></td><td><img class="rkimg" src="img/logo_minamoto.svg" alt="源ベッド"><br>咲夜レアルフィット<br><img class="rkimg" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットの実物写真"></td><td>厚さのあるポケットコイルを5万円前後で探す人</td><td>ポケットコイル465個（キープは504個）・厚さ26cm・日本製・圧縮梱包・寝心地3種</td><td>税込49,990円</td><td>なし（5年保証）</td></tr>
+<tr class="best"><td><strong>1位</strong></td><td><img class="rkimg" src="img/logo_minamoto.svg" alt="源ベッド"><br><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィット</a><br><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank"><img class="rkimg" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットの実物写真"></a></td><td>厚さのあるポケットコイルを5万円前後で探す人</td><td>ポケットコイル465個（キープは504個）・厚さ26cm・日本製・圧縮梱包・寝心地3種</td><td>税込49,990円</td><td>なし（5年保証）</td></tr>
 <tr><td><strong>2位</strong></td><td><img class="rkimg" src="img/logo_nell.svg" alt="NELL"><br>NELLマットレス<br><img class="rkimg" src="img/prod/prod_nell_main.svg" alt="NELLマットレスの実物写真"></td><td>自宅で長く試してから決めたい人</td><td>ポケットコイル1,173個・センターハード構造・13層構造</td><td>税込79,900円</td><td>120日間フリートライアル</td></tr>
 <tr><td><strong>3位</strong></td><td><img class="rkimg" src="img/logo_motton.svg" alt="モットン"><br>モットン<br><img class="rkimg" src="img/prod/prod_motton_main.svg" alt="モットンの実物写真"></td><td>体重に合わせて硬さを選びたい人</td><td>高反発ウレタン・硬さ3段階（140N／170N／280N）・厚さ10cm</td><td>税込44,800円</td><td>90日間の返金保証</td></tr>
 <tr><td><strong>4位</strong></td><td><img class="rkimg" src="img/logo_limne.svg" alt="リムネ"><br>リムネ リッチコイル<br><img class="rkimg" src="img/prod/prod_limne_main.svg" alt="リムネ リッチコイルの実物写真"></td><td>二層コイルの厚みを重視する人</td><td>二層ポケットコイル・厚さ25cm・最大1,714個のコイル（キング）</td><td>税込79,900円（セール時59,900円の案内あり）</td><td>120日間の完全返金保証</td></tr>
@@ -135,7 +143,7 @@ gtag('config', 'G-FXZPJWXX71');
 <p>採点は編集部の独自評価です。広告の有無で順位を変えるものではありません。各項目5点満点で、数値の根拠は公式仕様と公開情報に限っています。寝心地そのものは個人差が大きいため、点数は「仕様の比べやすさ」を示す目安として読んでください。</p>
 <div class="tscroll"><table>
 <tr><th>商品</th><th>硬さの選びやすさ</th><th>厚さ・構造</th><th>価格</th><th>試しやすさ</th><th>総合点</th></tr>
-<tr class="best"><td>咲夜レアルフィット</td><td>3.8</td><td>4.8</td><td>4.6</td><td>3.8</td><td class="score">4.4／5.0</td></tr>
+<tr class="best"><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィット</a></td><td>3.8</td><td>4.8</td><td>4.6</td><td>3.8</td><td class="score">4.4／5.0</td></tr>
 <tr><td>NELLマットレス</td><td>3.6</td><td>4.6</td><td>3.4</td><td>4.8</td><td class="score">4.2／5.0</td></tr>
 <tr><td>モットン</td><td>4.8</td><td>3.4</td><td>4.4</td><td>4.0</td><td class="score">4.1／5.0</td></tr>
 <tr><td>リムネ リッチコイル</td><td>3.6</td><td>4.6</td><td>3.2</td><td>4.6</td><td class="score">4.0／5.0</td></tr>
@@ -157,13 +165,13 @@ gtag('config', 'G-FXZPJWXX71');
 <h3>4商品の公式仕様を照合する</h3>
 <div class="tscroll"><table>
 <tr><th>商品</th><th>硬さの公式表記</th><th>厚さ</th><th>素材・構造</th><th>価格（シングル・税込）</th><th>詳しく見る</th></tr>
-<tr class="best"><td>咲夜レアルフィット</td><td>寝心地3種（フィット／ジャスト／キープ）から選択。N値の公開なし</td><td>26cm</td><td>ポケットコイル（465個・キープは504個）</td><td>49,990円</td><td><a href="sakuya-real-fit.html">咲夜レアルフィットの解説</a></td></tr>
+<tr class="best"><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィット</a></td><td>寝心地3種（フィット／ジャスト／キープ）から選択。N値の公開なし</td><td>26cm</td><td>ポケットコイル（465個・キープは504個）</td><td>49,990円</td><td><a href="sakuya-real-fit.html">咲夜レアルフィットの解説</a></td></tr>
 <tr><td>NELLマットレス</td><td>段階選択なし（センターハード構造）</td><td>公式ページに厚さの数値表記なし</td><td>ポケットコイル1,173個・13層構造</td><td>79,900円</td><td><a href="nell-mattress.html">NELLの解説</a></td></tr>
 <tr><td>モットン</td><td>3段階：140N（体重45kg以下）／170N（46〜80kg）／280N（81kg以上）</td><td>10cm</td><td>高反発ウレタン（ナノスリー）</td><td>44,800円</td><td><a href="motton.html">モットンの解説</a></td></tr>
 <tr><td>リムネ リッチコイル</td><td>段階選択なし</td><td>25cm</td><td>二層ポケットコイル（最大1,714個・キング）</td><td>79,900円（セール時59,900円の案内あり）</td><td><a href="limne-rich-coil.html">リムネ リッチコイルの解説</a></td></tr>
 </table></div>
 <p class="src">出典：源ベッド公式サイト、NELL公式サイト、モットン公式ショップ、Limne公式サイト（いずれも2026年11月25日確認）。NELLは公式商品ページに厚さの数値表記が確認できなかったため、この表でも数値を書いていません。重ね使いで寝心地を調整したい場合は<a href="mattress-topper.html">トッパーの選び方</a>もあわせて確認してください。硬さと厚さの決め方から迷っている場合は<a href="mattress-hardness-guide.html">硬さと厚さで失敗しない選び方</a>も参考にしてください。</p>
-<figure style="margin:14px 0"><div style="display:flex;gap:0"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットのマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_nell_main.svg" alt="NELLマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_motton_main.svg" alt="モットンのマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_limne_main.svg" alt="リムネ リッチコイルのマットレスの実物写真"></div><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">照合表の4商品の実物写真（左から：咲夜レアルフィット／NELL／モットン／リムネ リッチコイル）。写真は各社の公式商品写真です（咲夜レアルフィットは源ベッド正規販売店・楽天市場に掲載されたメーカー公式画像）。</figcaption></figure>
+<figure style="margin:14px 0"><div style="display:flex;gap:0"><a class="imglink" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank" style="width:25%;display:block"><img style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットのマットレスの実物写真"></a><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_nell_main.svg" alt="NELLマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_motton_main.svg" alt="モットンのマットレスの実物写真"><img style="width:25%;aspect-ratio:1/1;object-fit:cover;display:block" src="img/prod/prod_limne_main.svg" alt="リムネ リッチコイルのマットレスの実物写真"></div><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">照合表の4商品の実物写真（左から：咲夜レアルフィット／NELL／モットン／リムネ リッチコイル）。写真は各社の公式商品写真です（咲夜レアルフィットは源ベッド正規販売店・楽天市場に掲載されたメーカー公式画像）。</figcaption></figure>
 
 
 <div class="talk"><img src="img/chara_nemuri_point.svg" alt="案内キャラクター「ネムリ」"><div class="bubble"><div class="who">ネムリ（眠り案内係）</div><p>比べる軸は、硬さ・厚さ・価格・試しやすさの4つです。自分の寝姿勢と体重に照らして見てください。</p></div></div>
@@ -189,10 +197,10 @@ gtag('config', 'G-FXZPJWXX71');
 <p>同じマットレスでも、仰向け寝が多い人と横向き寝が多い人では、快適に感じる硬さが変わります。仰向け寝は腰が沈み込みすぎない支えが大切で、横向き寝は肩や骨盤まわりの圧迫感を逃がせるかがポイントです。</p>
 <div class="tscroll"><table>
 <tr><th>寝姿勢</th><th>選び方の目安</th><th>候補にしやすいブランド</th></tr>
-<tr><td>仰向け寝</td><td>腰が沈みすぎず、背中からお尻まで支えられる硬さ</td><td>咲夜レアルフィット、モットン</td></tr>
+<tr><td>仰向け寝</td><td>腰が沈みすぎず、背中からお尻まで支えられる硬さ</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィット</a>、モットン</td></tr>
 <tr><td>横向き寝</td><td>肩や骨盤に圧が集中しにくい厚みと体圧分散</td><td>NELL、リムネ リッチコイル</td></tr>
-<tr><td>うつ伏せ寝</td><td>腰が落ち込みすぎない、ややしっかりめの寝心地</td><td>咲夜レアルフィット（キープ）、モットン</td></tr>
-<tr><td>寝返りが多い</td><td>反発力があり、体を動かしやすい素材</td><td>咲夜レアルフィット、NELL</td></tr>
+<tr><td>うつ伏せ寝</td><td>腰が落ち込みすぎない、ややしっかりめの寝心地</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィット（キープ）</a>、モットン</td></tr>
+<tr><td>寝返りが多い</td><td>反発力があり、体を動かしやすい素材</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィット</a>、NELL</td></tr>
 </table></div>
 <p>寝姿勢だけで決めず、体重と組み合わせて考えると候補を絞りやすくなります。</p>
 <figure style="margin:14px 0"><img class="fig" style="margin:0" src="img/prod/prod_motton_sleep.svg" alt="モットンのマットレスに仰向けで寝た様子の公式写真"><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">仰向けで寝た様子の公式写真（モットン公式サイト）。寝姿勢に合う硬さ・厚さの目安とあわせて確認してください。</figcaption></figure>
@@ -200,10 +208,10 @@ gtag('config', 'G-FXZPJWXX71');
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィットの公式サイトを見る</a></p>
 <h2 id="detail">各商品の詳説</h2>
 
-<div class="detail">
+<div class="detail stretch">
 <img class="logoimg" src="img/logo_minamoto.svg" alt="源ベッド">
 <h3>1位：咲夜レアルフィットは厚さと価格のバランスでおすすめ</h3>
-<figure style="margin:14px 0"><img class="fig" style="margin:0" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットの実物写真"><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">咲夜レアルフィットの実物（メーカー公式画像）。</figcaption></figure>
+<figure style="margin:14px 0"><a class="imglink" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank"><img class="fig" style="margin:0" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットの実物写真"></a><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">咲夜レアルフィットの実物（メーカー公式画像）。</figcaption></figure>
 
 <p>源ベッドの咲夜レアルフィットは、厚さ26cmの日本製ポケットコイルマットレスです。寝心地はフィット・ジャスト・キープの3種類から選べます。フィットとジャストは平行配列でコイル465個、キープは交互配列でコイル504個（いずれもシングル）。価格は3種類ともシングル49,990円（税込）で、寝心地による価格差はありません。</p>
 <div class="tscroll"><table>
@@ -223,7 +231,7 @@ gtag('config', 'G-FXZPJWXX71');
 </ul>
 <p class="good">良い点：厚さ26cmはこの比較の中でも厚い部類で、コイル数やサイズなどの仕様が数字で確認できます。圧縮梱包のため、大きなマットレスの搬入経路が心配な場合でも確認しやすい形態です。</p>
 <p class="care">気になる点：お試し制度はないため、寝心地は購入前に3種類の違いをよく確認する必要があります。モットンのようなN値（ニュートン）での硬さの数値目安は公開されていないため、体重との相性は寝心地の説明文から判断する形になります。シングルでも27〜34kgと重さがあるので、ローテーションのしやすさも確認しておきましょう。</p>
-<a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィットの公式サイトを見る</a>
+<a class="btn stretchlink" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィットの公式サイトを見る</a>
 <p style="margin-bottom:0"><a href="sakuya-real-fit.html">咲夜レアルフィットの詳しい解説はこちら</a></p>
 </div>
 
@@ -308,7 +316,7 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="tscroll"><table>
 <tr><th>目的</th><th>おすすめ</th><th>理由</th></tr>
 <tr><td>腰への負担を考えたい</td><td>モットン</td><td>体重に合わせて硬さを3段階から選べる</td></tr>
-<tr><td>寝返りをしやすくしたい</td><td>咲夜レアルフィット</td><td>厚さ26cmのポケットコイルで反発を得やすい</td></tr>
+<tr><td>寝返りをしやすくしたい</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィット</a></td><td>厚さ26cmのポケットコイルで反発を得やすい</td></tr>
 <tr><td>横向き寝を楽にしたい</td><td>NELL</td><td>コイル数が多く体圧分散を考えやすい</td></tr>
 <tr><td>厚みのある寝心地が欲しい</td><td>リムネ リッチコイル</td><td>二層コイルで厚さ25cm</td></tr>
 <tr><td>試してから決めたい</td><td>NELL／リムネ</td><td>どちらも120日間の保証つき</td></tr>
@@ -347,7 +355,7 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="talk"><img src="img/chara_yumemi_warn.svg" alt="案内キャラクター「ユメミ」"><div class="bubble"><div class="who">ユメミ（比較・寝心地係）</div><p>サイズは、部屋の広さだけでなく搬入経路も含めて確認してください。圧縮梱包かどうかで、運び込みやすさが変わります。</p></div></div>
 <h2 id="size">サイズはシングル・セミダブル・ダブルのどれがいい？</h2>
 <p>一人で寝るならシングル（幅97cm前後）が基本です。寝返りが多い人やゆったり寝たい人はセミダブル（幅120cm前後）、二人で寝るならダブル（幅140cm前後）以上を検討します。ただし、幅が広くなると価格も重量も上がります。部屋の広さだけでなく、搬入経路とフレームのサイズまで確認してください。圧縮梱包の咲夜レアルフィットは、大きなサイズでも搬入の確認がしやすい形態です。</p>
-<figure style="margin:14px 0"><img class="fig" style="margin:0" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットの実物写真"><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">圧縮梱包の咲夜レアルフィットの実物（メーカー公式画像）。サイズが大きい場合でも、搬入形態を確認しやすい商品です。</figcaption></figure>
+<figure style="margin:14px 0"><a class="imglink" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank"><img class="fig" style="margin:0" src="img/prod/prod_sakuya_main.svg" alt="咲夜レアルフィットの実物写真"></a><figcaption style="font-size:12.5px;color:#5c676d;margin-top:4px">圧縮梱包の咲夜レアルフィットの実物（メーカー公式画像）。サイズが大きい場合でも、搬入形態を確認しやすい商品です。</figcaption></figure>
 
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィットの公式サイトを見る</a></p>
 <h2 id="faq">よくある質問</h2>
@@ -384,5 +392,6 @@ gtag('config', 'G-FXZPJWXX71');
 <p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank">咲夜レアルフィットの公式サイトを見る</a></p>
 </main>
 <footer class="site"><div class="in">マットレスくらべマガジン｜価格と条件は各公式サイトの表示が正式な情報です。掲載内容は公開時点の確認情報です。<br><a href="./">ランキングトップ</a>｜<a href="mattress-topper.html">トッパーの選び方</a>｜<a href="about.html">運営者情報</a></div></footer>
+<a class="stickybar" href="https://px.a8.net/svt/ejp?a8mat=4BGINR+DH8FFM+4MRW+5YRHE" rel="nofollow sponsored noopener" target="_blank"><span>咲夜レアルフィット（総合1位）　シングル49,990円（税込）</span><span class="sb-btn">公式サイトを見る</span></a>
 </body>
 </html>
