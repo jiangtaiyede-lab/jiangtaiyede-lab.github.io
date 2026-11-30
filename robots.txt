@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://jiangtaiyede-lab.github.io/sitemap.xml
