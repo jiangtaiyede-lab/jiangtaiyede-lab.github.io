@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans,Noto Sans JP,sans-serif">
-<rect width="800" height="450" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans,Noto Sans JP,sans-serif"><defs>
+<linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7faf7"/><stop offset="1" stop-color="#e8efe8"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc47f"/><stop offset="0.5" stop-color="#43a047"/><stop offset="1" stop-color="#357a38"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4caf50"/><stop offset="0.5" stop-color="#2e7d32"/><stop offset="1" stop-color="#1e5c24"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3c2b4"/><stop offset="0.5" stop-color="#8a9a8b"/><stop offset="1" stop-color="#6d7d6e"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<filter id="bsh" x="-5%" y="-20%" width="110%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1c2b1e" flood-opacity="0.28"/></filter>
+</defs>
+<rect width="800" height="450" fill="url(#gp)"/><rect x="6" y="6" width="788" height="438" rx="18" fill="none" stroke="#c9d6c9" stroke-width="2"/>
 <text x="40" y="48" font-size="25" font-weight="bold" fill="#20262b">1食あたりの単価くらべ（代表プラン・円）</text>
 <g font-size="19" fill="#20262b">
 <text x="40" y="108">ヨシケイ</text>
@@ -10,12 +17,18 @@
 <text x="40" y="383">Oisix Kit（1人あたり）</text>
 </g>
 <g>
-<rect x="250" y="82" width="158" height="34" fill="#43a047"/>
-<rect x="250" y="137" width="315" height="34" fill="#2e7d32"/>
-<rect x="250" y="192" width="357" height="34" fill="#2e7d32"/>
-<rect x="250" y="247" width="366" height="34" fill="#2e7d32"/>
-<rect x="250" y="302" width="472" height="34" fill="#8a9a8b"/>
-<rect x="250" y="357" width="499" height="34" fill="#8a9a8b"/>
+<rect x="250" y="82" width="158" height="34" rx="7" fill="url(#g1)" filter="url(#bsh)"/>
+<rect x="250" y="137" width="315" height="34" rx="7" fill="url(#g2)" filter="url(#bsh)"/>
+<rect x="250" y="192" width="357" height="34" rx="7" fill="url(#g2)" filter="url(#bsh)"/>
+<rect x="250" y="247" width="366" height="34" rx="7" fill="url(#g2)" filter="url(#bsh)"/>
+<rect x="250" y="302" width="472" height="34" rx="7" fill="url(#g3)" filter="url(#bsh)"/>
+<rect x="250" y="357" width="499" height="34" rx="7" fill="url(#g3)" filter="url(#bsh)"/>
+<rect x="250" y="82" width="158" height="15" rx="7" fill="url(#gloss)"/>
+<rect x="250" y="137" width="315" height="15" rx="7" fill="url(#gloss)"/>
+<rect x="250" y="192" width="357" height="15" rx="7" fill="url(#gloss)"/>
+<rect x="250" y="247" width="366" height="15" rx="7" fill="url(#gloss)"/>
+<rect x="250" y="302" width="472" height="15" rx="7" fill="url(#gloss)"/>
+<rect x="250" y="357" width="499" height="15" rx="7" fill="url(#gloss)"/>
 </g>
 <g font-size="21" font-weight="bold">
 <text x="418" y="108" fill="#ff0000">300円</text>
