@@ -197,6 +197,30 @@ table.spec td.rank{font-weight:700;white-space:nowrap}
 .vp-toc{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 6px}
 .vp-toc a{display:inline-flex;align-items:center;justify-content:center;min-height:34px;box-sizing:border-box;background:#34373d;color:#fff;font-weight:700;font-size:11px;line-height:1.35;text-decoration:none;padding:6px 4px;border-left:4px solid var(--link);border-radius:4px;box-shadow:0 2px 4px rgba(0,0,0,.2);white-space:nowrap;flex:none}
 .vp-toc a .vp-ico{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;font-size:16px;line-height:1;margin-right:3px;flex:none}
+/* カテゴリーチップの色分け（2026-12-05 君の指摘「暗い」への対応）：video-products の
+   カテゴリーごとに鮮やかな色面にする。白文字とのコントラスト比は全色4.5以上で選定。
+   href属性セレクタで video-products 専用カテゴリーだけを指すため、防災ページ
+   （カテゴリーキーが別）のチップは従来の #34373d のまま変わらない。左帯は同系の濃色、
+   光沢は .vc-btn と同じ inset ハイライトで付ける。 */
+.vp-toc a[href="#cat-camera"]{background:#1565c0;border-left-color:#0f498a;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-audio"]{background:#7b1fa2;border-left-color:#591675;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-peripherals"]{background:#00838f;border-left-color:#005e67;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-cleaning"]{background:#2e7d32;border-left-color:#215a24;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-smarthome"]{background:#3949ab;border-left-color:#29357b;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-kitchen"]{background:#cd3d11;border-left-color:#942c0c;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-keyboard"]{background:#00695c;border-left-color:#004c42;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-mouse"]{background:#8e24aa;border-left-color:#661a7a;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-webcam"]{background:#0277bd;border-left-color:#015688;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-pentab"]{background:#46742a;border-left-color:#32541e;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-desk"]{background:#c25700;border-left-color:#8c3f00;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-disaster"]{background:#c62828;border-left-color:#8f1d1d;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-beauty"]{background:#c2185b;border-left-color:#8c1142;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-toys-games"]{background:#00796b;border-left-color:#00574d;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-heating"]{background:#bf360c;border-left-color:#8a2709;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-car"]{background:#01579b;border-left-color:#013f70;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-travel"]{background:#007a87;border-left-color:#005861;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-pet"]{background:#6d4c41;border-left-color:#4e372f;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+.vp-toc a[href="#cat-outdoor"]{background:#33691e;border-left-color:#254c16;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
 @media(min-width:760px){.vs-grid{grid-template-columns:repeat(4,1fr)}}
 </style>
 <!-- Google tag (gtag.js) -->
