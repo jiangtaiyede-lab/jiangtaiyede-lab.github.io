@@ -232,6 +232,20 @@ table.spec td.rank{font-weight:700;white-space:nowrap}
 .vp-toc:has(a[href="#cat-camera"]){display:grid;grid-template-columns:repeat(2,1fr);gap:4px}
 .vp-toc:has(a[href="#cat-camera"]) a{width:100%;min-height:40px}
 @media(min-width:760px){.vp-toc:has(a[href="#cat-camera"]){grid-template-columns:repeat(4,1fr)}}
+/* カテゴリーチップのトピックタイル化（2026-12-05 君の形の指定）：YouTube の
+   トピックタイル風に、左に白アイコン＋カテゴリー名、右側にそのカテゴリーを
+   表す実物画像を薄く流し込む。色面は単色ベタではなくグラデーションにし、
+   色が右へ流れて画像へ溶け込む形にする（グラデーションの色指定はカテゴリー
+   ごとの画像 URL とあわせて _vp_topic_tile_css() が生成し、ページ側で本CSSの
+   後ろへ追加する）。均一グリッド（2列／760px以上4列）とカテゴリーごとの
+   色の系統はそのまま維持し、文言・リンク・並びも不変。画像は各カテゴリーの
+   商品カードで既に使っている実物写真だけを使い（_vp_toc_img）、新規の生成
+   画像は使わない。ラベルには影を付けて読みやすさを保つ。対象は :has() で
+   video-products の目次だけに限定する（防災ページの目次はカテゴリーキーが
+   別で一致しないため描画は変わらない）。 */
+.vp-toc:has(a[href="#cat-camera"]) a{position:relative;overflow:hidden;justify-content:flex-start;min-height:48px;padding:6px 8px 6px 10px;border-radius:6px;text-align:left}
+.vp-toc:has(a[href="#cat-camera"]) a .vp-ico{position:relative;z-index:1}
+.vp-toc:has(a[href="#cat-camera"]) a .vp-label{position:relative;z-index:1;text-shadow:0 1px 3px rgba(0,0,0,.5)}
 @media(min-width:760px){.vs-grid{grid-template-columns:repeat(4,1fr)}}
 </style>
 <!-- Google tag (gtag.js) -->
