@@ -221,6 +221,17 @@ table.spec td.rank{font-weight:700;white-space:nowrap}
 .vp-toc a[href="#cat-travel"]{background:#007a87;border-left-color:#005861;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
 .vp-toc a[href="#cat-pet"]{background:#6d4c41;border-left-color:#4e372f;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
 .vp-toc a[href="#cat-outdoor"]{background:#33691e;border-left-color:#254c16;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.2)}
+/* カテゴリーチップの均一グリッド化（2026-12-05 君の追加指示「全チップを同じ大きさに
+   揃える」）：チップ幅が文字数でバラバラだったため、等分グリッドで全チップを
+   同幅・同高に統一する。対象は video-products の目次だけに限定するため、専用
+   カテゴリー（#cat-camera）を含む目次にだけ :has() で当てる（防災ページの目次は
+   カテゴリーキーが別で一致せず、従来の flex のまま変わらない）。色・文言・
+   リンク・並びは不変。最長ラベル「マウス・トラックボール」（11字）は 390px 幅で
+   1セル約178px に対し アイコン19px＋余白＋本文約121px で収まる（フォント11px 据え置き）。
+   高さは min-height:40px で全チップ統一する。 */
+.vp-toc:has(a[href="#cat-camera"]){display:grid;grid-template-columns:repeat(2,1fr);gap:4px}
+.vp-toc:has(a[href="#cat-camera"]) a{width:100%;min-height:40px}
+@media(min-width:760px){.vp-toc:has(a[href="#cat-camera"]){grid-template-columns:repeat(4,1fr)}}
 @media(min-width:760px){.vs-grid{grid-template-columns:repeat(4,1fr)}}
 </style>
 <!-- Google tag (gtag.js) -->
