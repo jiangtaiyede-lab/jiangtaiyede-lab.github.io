@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>動画から探す｜ガジェット判定</title>
-<meta name="description" content="YouTube「ガジェット判定」の動画ごとに、紹介した商品をまとめた一覧。判定No.（動画番号）を入力すると、見た動画で紹介した商品へすぐジャンプできます。">
+<meta name="description" content="YouTube「ガジェット判定」の動画ごとに、紹介した商品をまとめた一覧。見た動画のサムネイルから、その動画で紹介した商品へ進めます。種類から探す場合はカテゴリーからも探せます。">
 <style>
 :root{--ink:#36393f;--head:#222428;--mut:#66707a;--line:#e7e2d9;--link:#b45309;--red:#ce0000;--yel:#ffd900;--kaiwa:#fff7e6}
 *{box-sizing:border-box}
@@ -250,15 +250,8 @@ table.spec td.rank{font-weight:700;white-space:nowrap}
 
 
 .vs-cat-ttl{font-weight:700;font-size:16px;margin:14px 0 8px;color:var(--head)}
-.vs-search{background:#fff;border:2px solid var(--head);border-radius:6px;padding:14px 16px;margin:14px 0 6px}
-.vs-search .vs-search-ttl{font-weight:700;font-size:16px;margin:0 0 8px;color:var(--head)}
-.vs-search form{display:flex;gap:8px}
-.vs-search input{flex:1;min-width:0;font-size:17px;padding:11px 12px;border:1px solid #bbb;border-radius:5px}
-.vs-search button{flex:none;background:linear-gradient(to bottom,#f56d64 0%,#e53935 100%);border:1px solid #e57373;border-radius:5px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 4px rgba(0,0,0,.18);color:#fff;font-weight:700;font-size:16px;padding:11px 22px;cursor:pointer}
-.vs-search .vs-msg{margin:10px 0 0;font-size:14px;color:var(--red);font-weight:700;display:none}
-.vs-search .vs-note{margin:8px 0 0;font-size:12.5px;color:var(--mut)}
+.vs-note{margin:10px 0 0;font-size:12.5px;color:var(--mut)}
 .vsvideo{margin:34px 0 0;scroll-margin-top:12px;border-radius:8px}
-.vsvideo.vs-hit{outline:4px solid var(--yel);outline-offset:4px;transition:outline-color .3s}
 .vsv-head{display:flex;gap:14px;align-items:flex-start;background:linear-gradient(to bottom,#34373d 0%,#222428 100%);border-left:8px solid var(--link);border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.28);padding:12px 14px;margin:0 0 10px}
 .vsv-head a.vsv-thumblink{flex:0 0 45%;max-width:300px;display:block}
 .vsv-head img.vsv-thumb{display:block;width:100%;height:auto;border-radius:3px;background:#000}
@@ -317,14 +310,6 @@ gtag('config', 'G-FXZPJWXX71');
 <main>
 <div class="crumb"><a href="./">HOME</a> ＞ 動画から探す</div>
 <div class="vp-band"><div class="vp-ttlrow"><img class="vp-yt" src="img/youtube_icon.svg" alt="YouTubeロゴ"><h1 class="vp-ttl">動画から探す</h1></div></div>
-<p class="vs-cat-ttl">カテゴリーから探す</p>
-<div class="vp-toc vs-cats"><a href="video-products.html#cat-camera"><span class="vp-ico" aria-hidden="true">📷</span><span class="vp-label">カメラ・撮影</span></a><a href="video-products.html#cat-audio"><span class="vp-ico" aria-hidden="true">🎧</span><span class="vp-label">オーディオ</span></a><a href="video-products.html#cat-peripherals"><span class="vp-ico" aria-hidden="true">📱</span><span class="vp-label">スマホ・周辺機器</span></a><a href="video-products.html#cat-cleaning"><span class="vp-ico" aria-hidden="true">🧹</span><span class="vp-label">掃除・洗濯</span></a><a href="video-products.html#cat-smarthome"><span class="vp-ico" aria-hidden="true">🏠</span><span class="vp-label">スマートホーム</span></a><a href="video-products.html#cat-kitchen"><span class="vp-ico" aria-hidden="true">🍳</span><span class="vp-label">キッチン・生活家電</span></a><a href="video-products.html#cat-keyboard"><span class="vp-ico" aria-hidden="true">⌨️</span><span class="vp-label">キーボード</span></a><a href="video-products.html#cat-mouse"><span class="vp-ico" aria-hidden="true">🖱️</span><span class="vp-label">マウス・トラックボール</span></a><a href="video-products.html#cat-webcam"><span class="vp-ico" aria-hidden="true">📹</span><span class="vp-label">Webカメラ</span></a><a href="video-products.html#cat-pentab"><span class="vp-ico" aria-hidden="true">✒️</span><span class="vp-label">ペンタブレット</span></a><a href="video-products.html#cat-desk"><span class="vp-ico" aria-hidden="true">🪑</span><span class="vp-label">デスク用品</span></a><a href="video-products.html#cat-disaster"><span class="vp-ico" aria-hidden="true">🔋</span><span class="vp-label">防災・アウトドア電源</span></a><a href="video-products.html#cat-beauty"><span class="vp-ico" aria-hidden="true">💄</span><span class="vp-label">美容・健康</span></a><a href="video-products.html#cat-toys-games"><span class="vp-ico" aria-hidden="true">🎮</span><span class="vp-label">おもちゃ・ゲーム</span></a><a href="video-products.html#cat-heating"><span class="vp-ico" aria-hidden="true">🔥</span><span class="vp-label">暖房・季節家電</span></a><a href="video-products.html#cat-car"><span class="vp-ico" aria-hidden="true">🚗</span><span class="vp-label">車載</span></a><a href="video-products.html#cat-travel"><span class="vp-ico" aria-hidden="true">🧳</span><span class="vp-label">旅行</span></a><a href="video-products.html#cat-pet"><span class="vp-ico" aria-hidden="true">🐾</span><span class="vp-label">ペット</span></a><a href="video-products.html#cat-outdoor"><span class="vp-ico" aria-hidden="true">🏕️</span><span class="vp-label">アウトドア</span></a></div>
-<div class="vs-search" id="vs-search">
-<p class="vs-search-ttl">判定No.（動画番号）で探す</p>
-<form id="vs-form"><input id="vs-input" type="text" inputmode="numeric" autocomplete="off" placeholder="例：18（gadget_18）" aria-label="判定No.（動画番号）"><button type="submit">探す</button></form>
-<p class="vs-msg" id="vs-msg"></p>
-<p class="vs-note">動画の概要欄やエンディングで案内している「判定No.」を入力すると、その動画で紹介した商品へ直接ジャンプします。種類から探したい場合は <a href="video-products.html">カテゴリー別の一覧（動画で紹介した商品）</a> へ。</p>
-</div>
 
 <section class="vsvideo" id="video-18">
 <div class="vsv-head"><a class="vsv-thumblink" href="https://www.youtube.com/watch?v=HzIB_p8wi7M" target="_blank" rel="noopener"><img class="vsv-thumb" src="https://i.ytimg.com/vi/HzIB_p8wi7M/hqdefault.jpg" alt="YouTube「ガジェット判定」判定No.18「ペットとの暮らしが捗るチート級の神ガジェットTOP7」のサムネイル" loading="lazy"></a><div class="vsv-meta"><p class="vsv-no">判定No.18</p><h2 class="vsv-title"><a href="https://www.youtube.com/watch?v=HzIB_p8wi7M" target="_blank" rel="noopener">ペットとの暮らしが捗るチート級の神ガジェットTOP7</a></h2><p class="vsv-date">2026年12月3日 23:30公開・紹介した商品7点</p></div></div>
@@ -470,43 +455,12 @@ gtag('config', 'G-FXZPJWXX71');
 <a class="vcard" id="vp-mxmaster3s" href="https://hb.afl.rakuten.co.jp/ichiba/5a1caa26.7f17f8c8.5a1caa27.8fee6ac4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flogicool%2Fmx2300cr%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjAsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener"><img class="vc-photo" src="https://hbb.afl.rakuten.co.jp/hgb/5a1caa26.7f17f8c8.5a1caa27.8fee6ac4/?me_id=1386625&item_id=10000778&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flogicool%2Fcabinet%2Fprd%2Fmice%2Fmx2300cr%2Fmx2300cr_n.jpg%3F_ex%3D240x240&s=240x240&t=picttext" alt="ロジクール MX Master 3Sの実物写真（メーカー公式の製品画像）"><div class="vc-body"><p class="vc-video"><img class="vc-yt" src="img/youtube_icon.svg" alt="YouTube">11/30公開「デスクワークが捗るチート級の神ガジェットTOP7」</p><p class="vc-name">ロジクール MX Master 3S</p><p class="vc-benefit">8000 DPIの精度と静音クリック。ホイールは1秒で最大1,000行スクロール</p><p class="vc-price">¥14,560<span class="vc-tax">（税込）</span></p><p class="vc-points"><span class="pt-badge">P</span>約145ポイント（通常1%の場合）</p><span class="vc-btn">購入先で見る ›</span></div></a>
 </div>
 </section>
+<p class="vs-cat-ttl">カテゴリーから探す</p>
+<div class="vp-toc vs-cats"><a href="video-products.html#cat-camera"><span class="vp-ico" aria-hidden="true">📷</span><span class="vp-label">カメラ・撮影</span></a><a href="video-products.html#cat-audio"><span class="vp-ico" aria-hidden="true">🎧</span><span class="vp-label">オーディオ</span></a><a href="video-products.html#cat-peripherals"><span class="vp-ico" aria-hidden="true">📱</span><span class="vp-label">スマホ・周辺機器</span></a><a href="video-products.html#cat-cleaning"><span class="vp-ico" aria-hidden="true">🧹</span><span class="vp-label">掃除・洗濯</span></a><a href="video-products.html#cat-smarthome"><span class="vp-ico" aria-hidden="true">🏠</span><span class="vp-label">スマートホーム</span></a><a href="video-products.html#cat-kitchen"><span class="vp-ico" aria-hidden="true">🍳</span><span class="vp-label">キッチン・生活家電</span></a><a href="video-products.html#cat-keyboard"><span class="vp-ico" aria-hidden="true">⌨️</span><span class="vp-label">キーボード</span></a><a href="video-products.html#cat-mouse"><span class="vp-ico" aria-hidden="true">🖱️</span><span class="vp-label">マウス・トラックボール</span></a><a href="video-products.html#cat-webcam"><span class="vp-ico" aria-hidden="true">📹</span><span class="vp-label">Webカメラ</span></a><a href="video-products.html#cat-pentab"><span class="vp-ico" aria-hidden="true">✒️</span><span class="vp-label">ペンタブレット</span></a><a href="video-products.html#cat-desk"><span class="vp-ico" aria-hidden="true">🪑</span><span class="vp-label">デスク用品</span></a><a href="video-products.html#cat-disaster"><span class="vp-ico" aria-hidden="true">🔋</span><span class="vp-label">防災・アウトドア電源</span></a><a href="video-products.html#cat-beauty"><span class="vp-ico" aria-hidden="true">💄</span><span class="vp-label">美容・健康</span></a><a href="video-products.html#cat-toys-games"><span class="vp-ico" aria-hidden="true">🎮</span><span class="vp-label">おもちゃ・ゲーム</span></a><a href="video-products.html#cat-heating"><span class="vp-ico" aria-hidden="true">🔥</span><span class="vp-label">暖房・季節家電</span></a><a href="video-products.html#cat-car"><span class="vp-ico" aria-hidden="true">🚗</span><span class="vp-label">車載</span></a><a href="video-products.html#cat-travel"><span class="vp-ico" aria-hidden="true">🧳</span><span class="vp-label">旅行</span></a><a href="video-products.html#cat-pet"><span class="vp-ico" aria-hidden="true">🐾</span><span class="vp-label">ペット</span></a><a href="video-products.html#cat-outdoor"><span class="vp-ico" aria-hidden="true">🏕️</span><span class="vp-label">アウトドア</span></a></div>
+<p class="vs-note">見た動画のサムネイルから、その動画で紹介した商品へ進めます。種類から探したい場合はカテゴリーから、または <a href="video-products.html">カテゴリー別の一覧（動画で紹介した商品）</a> へ。</p>
 <p style="margin-top:26px">価格は、リンク先の表示価格を2026年11月29日に確認したものです。セールなどで変わることがあるため、購入前にリンク先で現在の価格を確認してください。</p>
 <p style="margin-top:16px"><a href="video-products.html">← カテゴリー別の一覧（動画で紹介した商品）へ</a>　<a href="./">トップへ戻る</a></p>
 <p class="disc">※このページにはアフィリエイト広告が含まれます（楽天アフィリエイト・A8.net）。申し込みボタンがあるのは提携済みのリンクのみで、他の会社へのリンクは公式サイトへの通常リンクです。</p>
-
-<script>
-(function(){
-  function findVideo(raw){
-    var m = String(raw).replace(/[０-９]/g, function(s){ return String.fromCharCode(s.charCodeAt(0) - 0xFEE0); }).match(/\d+/);
-    if(!m) return null;
-    return document.getElementById('video-' + parseInt(m[0], 10));
-  }
-  function highlight(el){
-    var prev = document.querySelector('.vsvideo.vs-hit');
-    if(prev) prev.classList.remove('vs-hit');
-    el.classList.add('vs-hit');
-    el.scrollIntoView({behavior:'smooth', block:'start'});
-    try{ history.replaceState(null, '', '#' + el.id); }catch(e){}
-  }
-  var form = document.getElementById('vs-form');
-  var input = document.getElementById('vs-input');
-  var msg = document.getElementById('vs-msg');
-  form.addEventListener('submit', function(ev){
-    ev.preventDefault();
-    var el = findVideo(input.value);
-    if(el){ msg.style.display = 'none'; highlight(el); }
-    else{
-      msg.textContent = 'その判定No.の動画は、このページにまだ掲載されていません。';
-      msg.style.display = 'block';
-    }
-  });
-  if(location.hash){
-    var target = document.querySelector(location.hash);
-    if(target && target.classList.contains('vsvideo')) target.classList.add('vs-hit');
-  }
-})();
-</script>
-
 </main>
 <aside><div class="profcard"><img src="img/chara_giako.svg" alt="案内係ギアコ">
 <p class="pname2">ガジェット判定 編集部</p>
