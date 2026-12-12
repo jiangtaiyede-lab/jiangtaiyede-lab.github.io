@@ -124,5 +124,17 @@ footer.site .in{max-width:1080px;margin:0 auto}
 
 </main>
 <footer class="site"><div class="in">スマートホームくらべマガジン｜製品の仕様・価格はメーカー公式の公表に基づきます。購入の前には、最新の公式ページで価格と条件を確認してください。<br><a href="./">入門ガイド</a>｜<a href="hub.html">ハブ比較</a>｜<a href="devices.html">カテゴリ別おすすめ</a>｜<a href="remote.html">リモコン活用入門</a>｜<a href="starter.html">スターターセット</a>｜<a href="about.html">運営者情報</a></div></footer>
+<script>
+/* GA4 affiliate_click measurement (2026-12-12) */
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':null);
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
 </body>
 </html>
