@@ -229,5 +229,17 @@ a.imglink{display:block}
 </main>
 <footer class="site"><div class="in">マットレスくらべマガジン｜価格と条件は各公式サイトの表示が正式な情報です。掲載内容は公開時点の確認情報です。<br><a href="./">ランキングトップ</a>｜<a href="sakuya-real-fit.html">咲夜レアルフィットの解説</a>｜<a href="motton.html">モットンの解説</a>｜<a href="about.html">運営者情報</a></div></footer>
 
+<script>
+/* GA4 affiliate_click measurement (2026-12-12) */
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':null);
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
 </body>
 </html>
