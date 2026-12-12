@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エアコンのリモコンが壊れた・なくしたときの対処法｜応急運転での切り分けと恒久対策 ― スマートホームくらべマガジン</title>
+<meta name="description" content="エアコンのリモコンが壊れた・なくしたときの対処をメーカー公式情報に基づいて整理。本体の応急運転での切り分け、電池交換・リセット、純正・汎用・スマートリモコンの選び方と、SwitchBotハブによる恒久対策まで。">
+<style>
+:root{--ink:#1f2d3a;--mut:#5b6b7a;--line:#d8dee3;--bg:#f7f7f7;--card:#fff;--acc:#0369a1;--acc2:#e6f4fa;--yel:#ffd900;--red:#ff0000}
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16.5px;letter-spacing:.025em}
+a{color:var(--acc)}
+header.site{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:10}
+header.site .in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:16px}
+.logo{font-weight:900;font-size:18px;color:var(--ink);text-decoration:none;line-height:1.3}.logo span{color:var(--acc)}
+nav.g{display:flex;gap:14px;font-size:14px;margin-left:auto}nav.g a{color:var(--mut);text-decoration:none}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(24px,4.5vw,36px);line-height:1.4;margin:14px 0 10px;background:linear-gradient(120deg,#e6f4fa,#ffffff);border:1.5px solid #bcdff3;border-left:9px solid var(--acc);border-radius:16px;padding:16px 18px}
+h2{font-size:clamp(20px,3.4vw,26px);background:var(--acc);padding:.75em 1em;position:relative;margin:40px 0 14px;line-height:1.5;color:#fff}h2::before{content:"";position:absolute;display:block;pointer-events:none;top:-4px;left:0;width:100%;height:calc(100% + 4px);box-sizing:content-box;border-top:solid 2px var(--acc);border-bottom:solid 2px var(--acc)}
+h3{font-size:19px;margin:26px 0 8px;padding-left:10px;border-left:7px solid var(--acc);line-height:1.5}
+.hero{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff;display:block}
+.fig{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff;display:block;margin:12px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:#5c676d;margin:6px 0 4px}
+.meta .who{background:#eef1f5;border-radius:6px;padding:2px 10px}
+.lead{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.concl{background:#fff7cc;border:1px solid #e8d98a;border-radius:12px;padding:16px 18px;margin:16px 0}
+.concl .ttl{font-weight:900;color:#7a5b00;margin-bottom:4px}
+.marker{background:linear-gradient(transparent 62%,var(--yel) 62%);font-weight:800;padding:0 2px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.stat{flex:1 1 200px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat .num{font-size:30px;font-weight:900;color:var(--acc);line-height:1.2}
+.stat .lbl{font-size:13.5px;color:var(--mut)}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff;margin:12px 0}
+table{border-collapse:collapse;min-width:560px;width:100%;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--acc);color:#fff;font-weight:800}
+td.hl{background:var(--acc2);font-weight:800}
+td.no{color:#9aa7b1}
+.steps{display:grid;gap:12px;margin:14px 0}
+.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;gap:14px}
+.step .no{flex:0 0 auto;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center}
+.step h3{border:none;padding:0;margin:0 0 4px;font-size:18px}
+.step p{margin:4px 0}
+.cta{display:inline-block;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:12px 22px;margin:8px 0}
+.prod{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.prod h3{margin-top:0}
+.price{font-size:15px;margin:4px 0 6px}
+.price strong{color:var(--red);font-size:19px}
+.calc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.calc .total{font-size:24px;font-weight:900}
+.calc .total strong{color:var(--red)}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 18px;margin:12px 0}
+.faq dt{font-weight:900;margin:14px 0 4px;color:var(--acc)}
+.faq dd{margin:0 0 14px}
+.src{font-size:13.5px;color:var(--mut)}
+.nexts{display:grid;gap:10px;margin:14px 0}
+.nexts a{display:block;background:#fff;border:1px solid var(--line);border-left:8px solid var(--acc);border-radius:10px;padding:12px 16px;text-decoration:none;color:var(--ink);font-weight:700}
+footer.site{border-top:1px solid var(--line);background:#fff;padding:24px 16px;font-size:13px;color:var(--mut)}
+footer.site .in{max-width:1080px;margin:0 auto}
+@media (max-width:640px){nav.g{display:none}table{font-size:13.5px}.stat .num{font-size:26px}}
+.disc{font-size:11.5px;color:#78909c;line-height:1.7;margin:18px 0 4px}
+.official{background:#fff;border:2px solid var(--acc);border-radius:12px;padding:16px 18px;margin:16px 0}
+.official .brand{height:26px;width:auto;display:block;margin-bottom:6px}
+.official .ttl{font-weight:900;color:var(--acc);font-size:17px;margin-bottom:4px}
+.official p{margin:4px 0}
+.talk{display:flex;gap:12px;align-items:flex-start;margin:16px 0}
+.talk img{flex:0 0 auto;width:76px;height:76px}
+.talk .bubble{position:relative;flex:1;background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:10px 16px}
+.talk .bubble::before{content:"";position:absolute;left:-9px;top:28px;width:15px;height:15px;background:#fff;border-left:1.5px solid var(--acc);border-bottom:1.5px solid var(--acc);transform:rotate(45deg)}
+.talk .who{font-weight:900;color:var(--acc);font-size:13.5px}
+.talk p{margin:2px 0}
+@media (max-width:640px){.talk img{width:58px;height:58px}.talk .bubble{padding:8px 12px}}
+.piewrap{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.piewrap svg{flex:0 0 auto}
+.piewrap .lg{font-size:14.5px}
+.piewrap .lg .sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+.seclink{margin:12px 0;text-align:right;font-weight:700}.seclink a{color:var(--acc)}
+.thumb{width:76px;height:76px;border-radius:10px;border:1px solid var(--line);display:block;background:#fff}
+.pimg{width:210px;max-width:62%;height:auto;border-radius:12px;border:1px solid var(--line);display:block;margin:2px 0 10px;background:#fff}
+/* linkify 2026-11-30 */
+.prod{position:relative}
+.prod a.cta::after{content:"";position:absolute;inset:0;z-index:2}
+a.rowlink{color:inherit;text-decoration:underline}
+th a.rowlink{color:#fff}
+.stickybar{display:none}
+@media (max-width:768px){body.hasbar{padding-bottom:62px}.stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;height:62px;background:#fff;border-top:1px solid var(--line);z-index:50;align-items:center;justify-content:center;padding:8px 12px;box-sizing:border-box}.stickybar a{display:block;width:100%;max-width:520px;text-align:center;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:10px 14px;font-size:15px;line-height:1.3;box-sizing:border-box}}
+
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FXZPJWXX71');
+</script>
+</head>
+<body class="hasbar">
+<header class="site"><div class="in">
+<a class="logo" href="./">スマートホーム<span>くらべ</span>マガジン</a>
+<nav class="g"><a href="../">ホーム</a><a href="./">入門ガイド</a><a href="hub.html">ハブ比較</a><a href="devices.html">カテゴリ別おすすめ</a><a href="remote.html">リモコン活用入門</a><a href="starter.html">スターターセット</a><a href="about.html">運営者情報</a></nav>
+</div></header>
+<main>
+
+<h1>エアコンのリモコンが壊れた・なくした｜まず本体の応急運転で切り分ける</h1>
+<div class="meta"><span>↻ 2026年12月12日</span><span class="who">執筆・編集　スマートホームくらべマガジン編集部</span></div>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="hero" src="img/photo_hub2.svg" alt="SwitchBot ハブ2の公式製品写真"></a>
+<div class="talk"><img src="img/chara_sumaru.svg" alt="案内キャラクター「スマル」"><div class="bubble"><div class="who">スマル（連携・案内係）</div><p>こんにちは、スマルです。エアコンのリモコンが効かない、あるいは見当たらない。真冬の暖房や真夏の冷房が止まると、それだけで生活が止まってしまいます。でも、最初にやることは新しいリモコンを買いに走ることではありません。本体が動くかどうかを先に確かめるのが近道です。</p></div></div>
+<div class="concl"><div class="ttl">結論｜対処は3段で進める</div>
+<p>順番は<span class="marker">①応急（本体のボタンで今すぐ動かす）→ ②切り分け（電池・リセット・赤外線チェック）→ ③恒久対策（操作をスマホに移す）</span>です。応急運転はメーカー公式の機能で、パナソニックは前面パネル内の応急運転ボタン（設定温度25℃の自動運転）、ダイキンは本体の［運転／停止］ボタンで運転と停止ができます。本体が動けば原因はリモコン側、動かなければ本体側の確認に切り替えます。</p>
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">SwitchBot公式でスマートリモコンの価格を見る</a>
+</div>
+<div class="lead"><p>このページでは、メーカー公式の案内に基づいて、応急運転の使い方と結果の見方、電池交換とリセットで直るケース、買い替えの選択肢（純正・汎用・スマートリモコン）の違い、そして「リモコンをなくしても困らない」状態にする恒久対策までを順に整理します。当編集部は実機テストをしておらず、手順と仕様は公式の公表に基づきます。</p></div>
+
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
+<h2>①応急｜本体の応急運転で、今すぐ動かして切り分ける</h2>
+<p>リモコンが使えないときのために、多くのエアコンには本体側で運転する仕組みがあります。これを押して本体が動くかどうかが、原因がリモコン側か本体側かを見分ける最初の判定になります。</p>
+<div class="steps">
+<div class="step"><div class="no">1</div><div><h3>パナソニック｜前面パネル内の「応急運転」ボタン</h3><p>電源プラグの差し込みを確認し、前面パネルを開けて応急運転ボタンを押します。室温25℃になるように暖房・冷房・除湿を自動で選ぶ自動運転になり、温度調節はできません。止めるときはもう一度押します。ボタンを5秒間押すと強制冷房運転になりますが、これは据付工事業者用なので、ふだんは使わないでください（パナソニック公式の取扱説明書の案内）。</p></div></div>
+<div class="step"><div class="no">2</div><div><h3>ダイキン｜本体の［運転／停止］ボタン</h3><p>ダイキンでは本体の［運転／停止］ボタンが同じ役割を担います。このボタンで運転と停止ができますが、運転は自動運転になり、運転モード・温度・風量などは変更できません（ダイキン公式の案内）。ボタンの位置は機種ごとに異なるため、取扱説明書で確認してください。</p></div></div>
+<div class="step"><div class="no">3</div><div><h3>ほかのメーカー｜取扱説明書でボタンの有無と位置を確認</h3><p>ボタンの呼び名は「応急運転」「運転／停止」「強制運転」などメーカーや機種で分かれ、位置も前面パネルの内側・本体下部・側面のカバー内などさまざまです。高い位置のパネルを開けるときは、不安定な椅子や台に乗らず、安定した脚立を使うか人手を借りてください。</p></div></div>
+</div>
+<h3>応急運転の結果でこう判断する</h3>
+<div class="tscroll"><table>
+<tr><th>応急運転の結果</th><th>見立て</th><th>次にやること</th></tr>
+<tr><td class="hl">冷風・温風が出て運転が続く</td><td>本体は正常。原因はリモコン側</td><td>次の②（電池・リセット）へ進む</td></tr>
+<tr><td class="hl">動くがすぐ止まる／ランプが点滅する</td><td>本体側に異常がある可能性</td><td>エラーの表示を確認し、メーカー・販売店に相談する</td></tr>
+<tr><td class="hl">まったく反応しない</td><td>電源が来ていないか、本体の不具合</td><td>ブレーカーと電源プラグを確認する。改善しなければ点検を依頼する</td></tr>
+<tr><td class="hl">応急運転ボタンが見つからない</td><td>機種によって位置が違う、または非搭載</td><td>取扱説明書で位置と有無を確認する</td></tr>
+</table></div>
+
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
+<h2>②切り分け｜電池交換とリセットで直るケースが多い</h2>
+<p>応急運転で本体が動いたら、原因はリモコン側です。ただし、買い替えの前に試すことがあります。リモコンの不調は、故障ではなく電池とリセットで直るケースが少なくありません。次の順で試してください。</p>
+<div class="steps">
+<div class="step"><div class="no">1</div><div><h3>電池を全部、新品のアルカリ乾電池に替える</h3><p>ダイキン公式は、リモコンの電池交換の目安を約1年としています。片方だけの交換は電圧のバランスが崩れるため、全部を同時に替えます。マンガン電池や充電式の乾電池は電圧が足りない・仕様が異なるため避けてください。端子が白く粉を吹いている（液漏れの跡がある）場合は、腐食が進んでいて清掃しても直らないことがあります。</p></div></div>
+<div class="step"><div class="no">2</div><div><h3>リモコンをリセットしてから電池を入れる</h3><p>ダイキン公式の手順は、電池を抜いた状態でボタンを15秒以上長押しする（または電池を抜いて約1分放置する）ことでリモコンをリセットし、その後に新しい電池を入れる、というものです。電池だけ替えてリセットしないと改善しないことがあります。時刻表示のあるリモコンは、電池を替えると時刻がリセットされるため、再設定してください。</p></div></div>
+<div class="step"><div class="no">3</div><div><h3>スマホのインカメラで赤外線が出ているか確かめる</h3><p>スマートフォンのカメラを起動し、リモコンの送信部（先端の窓）を撮影画面に写してボタンを押します。送信部が光って見えれば、信号は出ています。ダイキン公式はインカメラ（自撮り用）での確認を案内しています。アウトカメラは赤外線カットフィルターで写らない機種が多いためです。光っているのに本体が動かない場合は、本体側の受光部の問題という切り分けになります。</p></div></div>
+<div class="step"><div class="no">4</div><div><h3>受光部まわりとフタを確認する</h3><p>室内機の受光部の前に観葉植物やカーテン、家具などが被さっていないか、受光部にホコリが積もっていないかを確認します。フタ付きのリモコンでは、フタがきちんと閉まっていないとボタンが「使えません」と表示されて効かないことがあります（ダイキン公式の案内）。カチッと音がするまで閉めてください。</p></div></div>
+</div>
+<div class="talk"><img src="img/chara_rumina_point.svg" alt="案内キャラクター「ルミナ」"><div class="bubble"><div class="who">ルミナ（照明・電気代係）</div><p>ここまで試しても直らない場合は、リモコン側の故障が濃厚です。なくした場合も含めて、次は買い替えの選択肢を比べます。</p></div></div>
+
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
+<h2>買い替えの選択肢は3つ｜純正・汎用・スマートリモコン</h2>
+<div class="tscroll"><table>
+<tr><th>選択肢</th><th>操作できる範囲</th><th>入手のしかた</th><th>向いている人</th></tr>
+<tr><td class="hl">純正リモコン</td><td>そのエアコンに搭載された機能をすべて操作できる</td><td>販売店やメーカーの公式通販で取り寄せが中心。特定には室内機の品番を使う</td><td>内部クリーン・加湿などメーカー独自の機能を日常的に使う人</td></tr>
+<tr><td class="hl">汎用リモコン</td><td>運転・停止、運転モード、温度、風量などの基本操作が中心。独自機能は操作できないことが多い</td><td>家電量販店や通販で即日〜数日。使う前に設定作業が必要</td><td>基本操作で十分で、とにかく急いでいる人</td></tr>
+<tr><td class="hl">スマートリモコン（ハブ）</td><td>登録した赤外線家電をスマホや音声で操作できる。外出先からの操作やスケジュール運転も可能</td><td>メーカー公式ストアや通販。自宅のWi-Fiと初期設定が必要</td><td>リモコンをなくす・探す心配自体をなくしたい人</td></tr>
+</table></div>
+<h3>純正リモコン｜全機能を使える代わりに取り寄せに時間がかかる</h3>
+<p>純正の強みは、そのエアコンの搭載機能をすべて操作できることです。内部クリーン、加湿、人感センサー連動などメーカー独自の機能は、純正でなければ操作できないと考えてください。一方で店頭在庫は少なく、取り寄せになるのが一般的です。注文の特定にはリモコン自体の型番ではなく室内機の品番を使います。品番は室内機の底面や側面の銘板シールで確認でき、写真に撮っておくと伝え間違いを防げます。また、リモコンは補修用部品として扱われるため、製造打ち切りから長く経った機種では供給が終了していることがあります（ダイキンはエアコンの補修用性能部品の保有期間を製造打ち切り後10年と公表しています）。</p>
+<h3>汎用リモコン｜即日入手できるが、操作できるのは基本機能</h3>
+<p>汎用リモコンは複数メーカーに対応する社外品で、取り寄せ待ちがないのが利点です。純正の供給が終わった古い機種でも使える可能性があります。ただし、送信できるのは運転・停止、冷房・暖房・除湿の切替、温度、風量、風向、タイマーといった基本操作の信号が中心で、メーカー独自機能は操作できません。また、汎用リモコンは信号を送るだけで本体の状態を受信しないため、リモコンの液晶表示と本体の実際の状態がずれることがあります。買う前に確認する点は次の3つです。</p>
+<ul>
+<li><strong>対応メーカーと対応年式</strong>：自分のエアコンのメーカーが対応一覧に入っているか、年式が古すぎて対象外になっていないか</li>
+<li><strong>設定方式</strong>：信号を順に試す自動サーチ方式か、メーカーコードを入力する方式か。コード方式なら自分の機種のコードが説明書に載っているか</li>
+<li><strong>返品・交換の可否</strong>：適合しなかった場合に返品できるか。相性は事前に完全には確かめられないため、ここが重要です</li>
+</ul>
+<div class="prod"><h3>ELPA エアコン汎用リモコン RC-AC38</h3><p>朝日電器（ELPA）のエアコン用汎用リモコンです。国内主要メーカー16社に対応し、信号を順に試すオートサーチで設定できます。入/切タイマー機能とバックライトを備え、暗い部屋でもボタンが見えます。販売店は楽天市場の「風見鶏」です。</p>
+<p class="price">楽天市場の価格：<strong>¥2,060</strong>（税込・送料無料、2026年12月12日に確認）</p>
+<p><strong>こんな人に：</strong>純正の取り寄せを待てず、基本操作だけで十分な人</p>
+<a class="cta" href="https://hb.afl.rakuten.co.jp/ichiba/5ac52dd1.88d9440d.5ac52dd2.a64b8626/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkazamidori%2F4901087219759%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored">楽天市場でRC-AC38を見る</a></div>
+
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
+<h2>③恒久対策｜スマートリモコンで「リモコンを探さない」状態にする</h2>
+<p>純正・汎用のどちらを選んでも、物理リモコンである限り「なくす・壊れる」は繰り返します。そこで第3の選択肢が、操作そのものをスマホに移すスマートリモコン（ハブ）です。ハブは赤外線リモコンの信号を登録して送信する機器で、登録した家電はスマホアプリや音声で操作できます。</p>
+<p>SwitchBotのハブは、赤外線リモコンのデータベースを内蔵しています（収録数は101,000件以上、半年周期で更新、というのが公式の表記です）。登録方法は3通りあり、このうち<span class="marker">データベースからメーカー・型番で探して登録する方法は、元のリモコンが手元になくても登録できます</span>。リモコンをなくした・壊れて信号を出せない場合でも、エアコンの型番がデータベースにあれば、スマホから操作できる状態に戻せます。機種ごとの違いは「<a href="hub.html">ハブ比較</a>」にまとめました。</p>
+<div class="prod"><h3>SwitchBot ハブ2</h3><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="pimg" src="img/photo_hub2.svg" alt="SwitchBot ハブ2の公式製品写真"></a><p>赤外線リモコン機能に、温湿度センサーと照度センサーを備えたモデルです。「室温が上がったら自動でエアコンをつける」といった、環境に連動した自動化もハブ単体で組めます。</p>
+<p class="price">公式価格：<strong>¥9,980</strong>（2026年11月25日に公式ストアで確認）</p>
+<p><strong>こんな人に：</strong>リモコンの代わりにするだけでなく、室温に連動した自動運転まで始めたい人</p>
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">公式でハブ2の価格を確認する</a></div>
+<div class="prod"><h3>SwitchBot ハブ3</h3><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored"><img class="pimg" src="img/photo_hub3sq.svg" alt="SwitchBot ハブ3の公式製品写真"></a><p>ダイヤルと画面、本体のカスタムボタンを備え、スマホを使わない家族も本体から操作できるモデルです。赤外線データベースは101,000件以上（公式表記）。Wi-Fiが切れているときでも、Bluetoothのローカル通信でエアコンを操作できます（公式情報）。</p>
+<p class="price">公式価格：<strong>¥16,980</strong>（2026年12月12日に公式製品ページで確認）</p>
+<p><strong>こんな人に：</strong>家族もスマホなしで操作したい人、室温や天気を本体の画面で見たい人</p>
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">公式でハブ3の価格を確認する</a></div>
+<div class="talk"><img src="img/chara_sumaru_warn.svg" alt="案内キャラクター「スマル」"><div class="bubble"><div class="who">スマル（連携・案内係）</div><p>ここは正直に書いておきます。データベースは全機種・全機能をカバーするわけではありません。限界を知ったうえで選んでください。</p></div></div>
+<div class="lead"><p><strong>スマートリモコンの限界（購入前に必ず確認）</strong></p>
+<ul>
+<li><strong>データベースにない操作は、元のリモコンからの学習が必要です</strong>：データベースに収録されていない機種や、メーカー独自機能の一部の操作は、元のリモコンのボタンを1つずつ読み取らせる「ボタン学習」で登録します。元のリモコンが壊れている・手元にない場合、この方法は使えないため、その機種・その機能は登録できません</li>
+<li><strong>登録できるのは赤外線リモコン式の家電だけです</strong>：Wi-FiやBluetoothだけで操作するリモコンは登録できません</li>
+<li><strong>自宅のWi-Fi（2.4GHz）とスマホアプリが必要です</strong>：初期設定はアプリから行います</li>
+</ul>
+<p>型番がデータベースにあるかどうかは、購入前にSwitchBot公式の対応確認で調べられます。合わない場合は、汎用リモコンか純正の取り寄せに切り替えてください。</p></div>
+<p>リモコンの置き場所の工夫など、物理リモコンと付き合う方法は「<a href="remote.html">リモコン活用入門</a>」にもまとめています。</p>
+
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
+<h2>本体側が原因のときに現れるサイン</h2>
+<p>ここまで試しても解決しない場合、原因はリモコンではなくエアコン本体側にあります。次のようなサインが出ているときは、本体側の不具合を疑ってください。</p>
+<ul>
+<li>応急運転でも動かない、または動いてもすぐ止まる</li>
+<li>室内機のランプが点滅している</li>
+<li>運転はするが冷えない・暖まらない</li>
+<li>異音がする、水漏れがある</li>
+</ul>
+<div class="talk"><img src="img/chara_sumaru_warn.svg" alt="案内キャラクター「スマル」"><div class="bubble"><div class="who">スマル（連携・案内係）</div><p>焦げくさいにおい・煙・ブレーカーが繰り返し落ちる、といった症状は危険なサインです。直ちに運転を止め、電源プラグを抜くかブレーカーを落として、メーカーまたは販売店に連絡してください。そのまま使い続けないでください。</p></div></div>
+<p>ランプの点滅は、本体が異常を検知して止まっているサインであることが多く、多くのメーカーではエラーコードとして内容を確認できます。なお、エラーコードの確認操作は純正リモコンのボタンを使う手順であることが多く、汎用リモコンやスマートリモコンでは実行できない場合があります。</p>
+
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
+<h2>リモコンをなくさない・壊さない工夫と、賃貸の注意</h2>
+<div class="tscroll"><table>
+<tr><th>原因</th><th>起きること</th><th>対策</th></tr>
+<tr><td class="hl">落下</td><td>電池端子の接触不良、設定のリセット、フタの突起の破損</td><td>壁のホルダーに固定して保管する。ホルダーにかけたまま操作せず、手に取ってから操作する</td></tr>
+<tr><td class="hl">電池の液漏れ</td><td>端子の腐食で復旧できなくなる</td><td>シーズンオフは電池を抜いておく。抜いた電池はリモコンに留めておくと紛失も防げる</td></tr>
+<tr><td class="hl">飲み物のこぼれ</td><td>基板のショート、ボタンの固着</td><td>テーブルの上に直置きしない</td></tr>
+<tr><td class="hl">紛失</td><td>使いたいときに見つからない</td><td>置き場所を1か所に決める。恒久的にはスマートリモコンで操作をスマホに移す</td></tr>
+</table></div>
+<p>使用年数の目安として、エアコン本体が使用開始から10年を超え、冷えにくさや異音など別の不具合も出ている場合は、リモコンだけを買い直すより本体の更新を含めて検討するほうが無駄が少なくなります。逆に、本体が健全ならリモコンの買い替えやハブの導入で十分です。</p>
+<p>賃貸住宅の備え付けエアコンでリモコンが壊れた場合は、自分で買う前に管理会社やオーナーへ連絡してください。エアコンが契約上の「設備」で、自然に壊れたものであれば、修繕は貸主の負担になるのが一般的です。連絡せずに先に買ってしまうと、費用の精算や退去時の原状回復で話がこじれることがあります。負担の区分は契約内容によるため、契約書の記載と管理会社の案内を確認してください。</p>
+
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
+<h2>よくある質問</h2>
+<dl class="faq">
+<dt>Q. リモコンだけをメーカーから取り寄せることはできますか？</dt>
+<dd>できます。購入した販売店やメーカーの公式通販から注文でき、適合の特定にはリモコンの型番ではなく室内機の品番を使います。取り寄せのため手元に届くまで日数がかかり、製造打ち切りから長く経った機種では供給が終了していることがあります。急ぐ場合は、注文前に納期を確認してください。</dd>
+<dt>Q. 元のリモコンがなくても、SwitchBotのハブにエアコンを登録できますか？</dt>
+<dd>データベースに型番が収録されている機種は、メーカー・型番の検索で登録できます。ただし、データベースにない機種や一部の独自機能は、元のリモコンからボタンを学習させる登録が必要で、リモコンが手元にない場合は登録できません。購入前に公式の対応確認で型番を調べておくことをおすすめします。</dd>
+<dt>Q. 応急運転のままで使い続けることはできますか？</dt>
+<dd>つなぎとしては使えますが、常用はおすすめしません。応急運転は自動運転に固定され、温度・風量・風向を調整できないため、部屋が冷えすぎたり暖まりすぎたりしても手動で直せません。リモコンの到着やハブの設定までの間と考えてください。</dd>
+<dt>Q. スマホをエアコンのリモコン代わりにできますか？</dt>
+<dd>無線LAN機能を内蔵した機種や、専用アダプターを取り付けられる機種なら、メーカー公式アプリで操作できることがあり、独自機能まで扱える場合があります。対応していない機種でも、赤外線を送信するスマートリモコンを設置すれば、スマホのアプリから基本操作を行えます。いずれもWi-Fi環境と初期設定が必要です。</dd>
+<dt>Q. 汎用リモコンの設定は難しいですか？</dt>
+<dd>設定は、信号を順に試して反応したところで確定する「自動サーチ」と、説明書のメーカーコードを入力する方式の2つが中心です。1つのコードで動かなくても、同じメーカーに複数のコードが割り当てられていることがあるため、順に試してください。購入前に、対応メーカー・対応年式・返品可否の3点を確認しておくと失敗が減ります。</dd>
+</dl>
+<div class="talk"><img src="img/chara_sumaru_ok.svg" alt="案内キャラクター「スマル」"><div class="bubble"><div class="who">スマル（連携・案内係）</div><p>まとめ：リモコンが効かないと感じたら、買いに走る前に本体の応急運転で切り分けを。電池とリセットで直らなければ、純正・汎用・スマートリモコンの3つから、使いたい機能と急ぎ具合で選んでください。なくす心配自体をなくすなら、操作をスマホに移すのが恒久対策です。</p></div></div>
+<p class="src">出典：パナソニック公式（ルームエアコン取扱説明書の応急運転の案内）／ダイキン公式（よくあるご質問・取扱説明書：リモコンの確認とリセット、本体の運転／停止ボタン、補修用性能部品の保有期間）／SwitchBot公式サイト（ハブ3製品ページ、確認日：2026年12月12日／ハブ2の公式価格、2026年11月25日確認）。いずれも2026年12月12日に確認しました。</p>
+<div class="nexts"><a href="hub.html">SwitchBotのハブ比較｜ハブミニ・ハブ2・ハブ3の違いと選び方</a><a href="remote.html">一人暮らしのリモコン問題を解く5つの方法｜リモコン活用入門</a></div>
+<p class="seclink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored noopener" target="_blank">SwitchBot公式で価格と在庫を見る</a></p>
+<p class="disc">※このページにはアフィリエイト広告が含まれます（A8.net・楽天アフィリエイト）。申し込みボタンがあるのは提携済みのリンクのみで、他の会社へのリンクは公式サイトへの通常リンクです。</p>
+
+</main>
+<footer class="site"><div class="in">スマートホームくらべマガジン｜製品の仕様・価格はメーカー公式の公表に基づきます。購入の前には、最新の公式ページで価格と条件を確認してください。<br><a href="./">入門ガイド</a>｜<a href="hub.html">ハブ比較</a>｜<a href="devices.html">カテゴリ別おすすめ</a>｜<a href="remote.html">リモコン活用入門</a>｜<a href="starter.html">スターターセット</a>｜<a href="about.html">運営者情報</a></div></footer>
+<div class="stickybar"><a href="https://px.a8.net/svt/ejp?a8mat=4BGINN+AOMCDE+4W9U+5YRHE" rel="nofollow sponsored">SwitchBot公式でスマートリモコンの価格を見る</a></div>
+</body>
+</html>
