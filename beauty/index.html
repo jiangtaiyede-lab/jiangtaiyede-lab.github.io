@@ -407,32 +407,102 @@ footer.site .fchar{
 .roomchip{display:inline-block;margin:7px 2px 0;background:var(--pink-soft);color:var(--pink-deep);font-size:10.5px;font-weight:900;padding:3px 9px;border-radius:999px;border:1.5px solid var(--gold-soft)}
 .tile.t6{transform:rotate(1.2deg)}
 
-/* ---- soft sparkle background layer (decorative only: stars & hearts in the page's world colours, fixed behind all content) ---- */
+/* ===== top shelf button + category plaques (added 2026-12-13) ===== */
+.shelf-cta{
+  background-image:var(--spark),linear-gradient(180deg,var(--mint1) 0%,var(--mint2) 100%);
+  background-size:150px 150px,100% 100%;
+  padding:22px 16px 6px;text-align:center;
+}
+.shelf-cta-guide{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:14px}
+.shelf-cta-face{
+  width:58px;height:58px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:3px solid #fff;transform:rotate(-4deg);
+  box-shadow:0 6px 14px rgba(190,130,40,.30),0 0 0 3px var(--gold-soft);
+}
+.shelf-cta .bubble{font-size:13.5px;padding:9px 14px}
+.shelf-open-btn{
+  font-family:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:18px;font-weight:900;letter-spacing:.05em;color:#a02c5c;
+  background:linear-gradient(135deg,var(--gold-soft) 0%,#f7a8c4 100%);
+  padding:15px 36px;border-radius:999px;border:3px solid #fff;
+  box-shadow:0 0 0 2px var(--gold),0 8px 18px rgba(190,110,40,.35);
+  transition:transform .15s ease;
+}
+.shelf-open-btn:active{transform:scale(.97)}
+.shelf-open-btn .dia{width:21px;height:21px;flex:0 0 auto}
+/* category plaques (top shelf groups + room pages share this design) */
+.plaque{
+  display:inline-flex;align-items:center;gap:7px;font-weight:900;font-size:15px;letter-spacing:.03em;
+  padding:8px 16px 8px 12px;border-radius:999px;border:2px solid #fff;transform:rotate(-2deg);
+  box-shadow:0 0 0 1.5px var(--gold),0 4px 10px rgba(120,70,20,.20);
+}
+.plaque .dia{width:17px;height:17px;flex:0 0 auto}
+.plaque.gold{background:linear-gradient(135deg,#f3d489,#f7a8c4);color:#b03a68}
+.plaque.rose{background:linear-gradient(135deg,#fbd3e3,#f7a8c4);color:#b03a68}
+.plaque.lav{background:linear-gradient(135deg,#e2d5fa,#c9b8f0);color:#6a4fc4}
+.plaque.mint{background:linear-gradient(135deg,#cdf0dd,#a8dcc8);color:#1e7a55}
+.plaque.honey{background:linear-gradient(135deg,#f9e3ae,#eec26a);color:#9a6a12}
+.plaque.sky{background:linear-gradient(135deg,#d3e0fa,#a9c3f2);color:#3d5f9e}
+.plaque.peach{background:linear-gradient(135deg,#ffdcc9,#ffb59f);color:#b0512f}
+/* categorised shelf groups */
+.shelf-group{margin-top:20px}
+.shelf-group.first{margin-top:2px}
+.shelf-ghead{display:flex;align-items:center;gap:10px;max-width:1080px;margin:0 auto;padding:0 16px 2px}
+.gface{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(190,130,40,.30),0 0 0 2.5px var(--gold-soft)}
+@media (prefers-reduced-motion: reduce){.tile{transition:none}}
+
+/* ---- diamond sparkle background layer, extra-bright (decorative only: cut-diamond gems in the page's world colours + pale gold, fixed behind all content) ---- */
 .bg-sparkles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.bg-sparkles i{position:absolute;display:block;background-repeat:no-repeat;background-size:contain;opacity:.38}
-.bg-sparkles i:nth-child(4n+1){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%237cc7a6' fill-opacity='.55'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='.8'/%3E%3C/svg%3E")}
-.bg-sparkles i:nth-child(4n+3){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%23e3b356' fill-opacity='.55'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='.8'/%3E%3C/svg%3E")}
-.bg-sparkles i:nth-child(4n+2){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%237cc7a6' fill-opacity='.45'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='.8'/%3E%3C/svg%3E")}
-.bg-sparkles i:nth-child(4n){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%23e3b356' fill-opacity='.45'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='.8'/%3E%3C/svg%3E")}
-.bg-sparkles i:nth-child(1){left:6%;top:9%;width:18px;height:18px}
-.bg-sparkles i:nth-child(2){left:84%;top:6%;width:14px;height:14px}
-.bg-sparkles i:nth-child(3){left:22%;top:22%;width:12px;height:12px}
-.bg-sparkles i:nth-child(4){left:68%;top:18%;width:20px;height:20px}
-.bg-sparkles i:nth-child(5){left:92%;top:30%;width:12px;height:12px}
-.bg-sparkles i:nth-child(6){left:12%;top:38%;width:16px;height:16px}
-.bg-sparkles i:nth-child(7){left:46%;top:10%;width:12px;height:12px}
-.bg-sparkles i:nth-child(8){left:56%;top:34%;width:15px;height:15px}
-.bg-sparkles i:nth-child(9){left:32%;top:48%;width:19px;height:19px}
-.bg-sparkles i:nth-child(10){left:78%;top:52%;width:13px;height:13px}
-.bg-sparkles i:nth-child(11){left:4%;top:62%;width:13px;height:13px}
-.bg-sparkles i:nth-child(12){left:90%;top:70%;width:17px;height:17px}
-.bg-sparkles i:nth-child(13){left:26%;top:74%;width:12px;height:12px}
-.bg-sparkles i:nth-child(14){left:60%;top:66%;width:21px;height:21px}
-.bg-sparkles i:nth-child(15){left:44%;top:86%;width:14px;height:14px}
-.bg-sparkles i:nth-child(16){left:74%;top:90%;width:12px;height:12px}
-@keyframes spTwinkle{from{opacity:.13;transform:scale(.82) rotate(-6deg)}to{opacity:.55;transform:scale(1.08) rotate(7deg)}}
+.bg-sparkles i{position:absolute;display:block;background-repeat:no-repeat;background-size:contain;opacity:.85;filter:drop-shadow(0 0 5px rgba(255,246,205,.95)) drop-shadow(0 0 13px rgba(227,179,86,.6))}
+.bg-sparkles i:nth-child(4n+1){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%237cc7a6' fill-opacity='.95'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='.8'/%3E%3C/svg%3E")}
+.bg-sparkles i:nth-child(4n+3){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%23e3b356' fill-opacity='.95'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='.8'/%3E%3C/svg%3E")}
+.bg-sparkles i:nth-child(4n+2){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%237cc7a6' fill-opacity='.8'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='.8'/%3E%3C/svg%3E")}
+.bg-sparkles i:nth-child(4n){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%23e3b356' fill-opacity='.8'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='.8'/%3E%3C/svg%3E")}
+.bg-sparkles i:nth-child(1){left:6%;top:9%;width:20px;height:20px}
+.bg-sparkles i:nth-child(2){left:84%;top:6%;width:16px;height:16px}
+.bg-sparkles i:nth-child(3){left:22%;top:22%;width:14px;height:14px}
+.bg-sparkles i:nth-child(4){left:68%;top:18%;width:30px;height:30px}
+.bg-sparkles i:nth-child(5){left:92%;top:30%;width:15px;height:15px}
+.bg-sparkles i:nth-child(6){left:12%;top:38%;width:18px;height:18px}
+.bg-sparkles i:nth-child(7){left:46%;top:10%;width:14px;height:14px}
+.bg-sparkles i:nth-child(8){left:56%;top:34%;width:17px;height:17px}
+.bg-sparkles i:nth-child(9){left:32%;top:48%;width:21px;height:21px}
+.bg-sparkles i:nth-child(10){left:78%;top:52%;width:15px;height:15px}
+.bg-sparkles i:nth-child(11){left:4%;top:62%;width:15px;height:15px}
+.bg-sparkles i:nth-child(12){left:90%;top:70%;width:19px;height:19px}
+.bg-sparkles i:nth-child(13){left:26%;top:74%;width:14px;height:14px}
+.bg-sparkles i:nth-child(14){left:60%;top:66%;width:34px;height:34px}
+.bg-sparkles i:nth-child(15){left:44%;top:86%;width:16px;height:16px}
+.bg-sparkles i:nth-child(16){left:74%;top:90%;width:14px;height:14px}
+.bg-sparkles i:nth-child(17){left:16%;top:16%;width:22px;height:22px}
+.bg-sparkles i:nth-child(18){left:38%;top:6%;width:15px;height:15px}
+.bg-sparkles i:nth-child(19){left:96%;top:12%;width:18px;height:18px}
+.bg-sparkles i:nth-child(20){left:52%;top:24%;width:20px;height:20px}
+.bg-sparkles i:nth-child(21){left:8%;top:52%;width:17px;height:17px}
+.bg-sparkles i:nth-child(22){left:64%;top:42%;width:14px;height:14px}
+.bg-sparkles i:nth-child(23){left:36%;top:32%;width:28px;height:28px}
+.bg-sparkles i:nth-child(24){left:86%;top:44%;width:21px;height:21px}
+.bg-sparkles i:nth-child(25){left:18%;top:84%;width:19px;height:19px}
+.bg-sparkles i:nth-child(26){left:50%;top:58%;width:15px;height:15px}
+.bg-sparkles i:nth-child(27){left:70%;top:78%;width:18px;height:18px}
+.bg-sparkles i:nth-child(28){left:30%;top:92%;width:16px;height:16px}
+.bg-sparkles i:nth-child(29){left:94%;top:84%;width:14px;height:14px}
+.bg-sparkles i:nth-child(30){left:2%;top:26%;width:16px;height:16px}
+.bg-sparkles i:nth-child(31){left:42%;top:68%;width:32px;height:32px}
+.bg-sparkles i:nth-child(32){left:58%;top:94%;width:17px;height:17px}
+.bg-sparkles i:nth-child(33){left:12%;top:70%;width:20px;height:20px}
+.bg-sparkles i:nth-child(34){left:80%;top:24%;width:14px;height:14px}
+.bg-sparkles i:nth-child(35){left:24%;top:56%;width:15px;height:15px}
+.bg-sparkles i:nth-child(36){left:66%;top:8%;width:19px;height:19px}
+.bg-sparkles i:nth-child(37){left:48%;top:44%;width:26px;height:26px}
+.bg-sparkles i:nth-child(38){left:88%;top:58%;width:16px;height:16px}
+.bg-sparkles i:nth-child(39){left:34%;top:14%;width:14px;height:14px}
+.bg-sparkles i:nth-child(40){left:54%;top:80%;width:21px;height:21px}
+@keyframes spTwinkle{from{opacity:.35;transform:scale(.88) rotate(-5deg)}to{opacity:1;transform:scale(1.1) rotate(6deg)}}
 .bg-sparkles i:nth-child(3n){animation:spTwinkle 5.4s ease-in-out infinite alternate}
 .bg-sparkles i:nth-child(3n+1){animation:spTwinkle 6.9s ease-in-out -2.6s infinite alternate}
+.bg-sparkles i:nth-child(3n+2){animation:spTwinkle 6.2s ease-in-out -4.1s infinite alternate}
 .bg-sparkles i:nth-child(4n+2){animation-duration:7.7s}
 @media (prefers-reduced-motion:reduce){.bg-sparkles i{animation:none}}
 </style>
@@ -446,7 +516,7 @@ footer.site .fchar{
 </script>
 </head>
 <body>
-<div class="bg-sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="bg-sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <header class="site"><div class="in">
 <div class="brand"><img class="face" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><a class="logo" href="./">世界のビューティーバズ<span>のおすすめ</span></a></div>
 <nav><a href="#new">新着</a><a href="#pickup">動画で紹介</a><a href="#explore">特集</a></nav>
@@ -471,11 +541,50 @@ footer.site .fchar{
 <img class="cast cast-fairy" src="assets/companion-fairy.webp" alt="" aria-hidden="true">
 </div>
 </div>
-<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ece4fc"/></svg>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#e6f8ef"/></svg>
 </div>
 
-<!-- TOP SHELF: every product on the page, right under the hero (added 2026-12-13) -->
-<div class="shelf-sec">
+<!-- TOP BUTTON: one button under the hero — the guide character's bubble invites
+     the visitor to open the full product shelf (added 2026-12-13; replaces the
+     per-tile panels by the user's ruling — tiles stay plain room entrances). -->
+<div class="shelf-cta">
+<div class="shelf-cta-guide">
+<img class="shelf-cta-face" src="assets/mascot-hero.webp" alt="" aria-hidden="true">
+<span class="bubble">押すと商品が表示されるよ♪</span>
+</div>
+<button type="button" class="shelf-open-btn" id="shelf-toggle" aria-expanded="false" aria-controls="shelf"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>商品をぜんぶ見る</button>
+</div>
+
+<!-- ② SECTION WORLD 3 (mint garden): おたのしみガーデン — explore tiles, moved up under the hero; each tile is an entrance to its room -->
+<section class="sec world-mint" id="explore">
+<div class="in"><div class="world-head">
+<img class="world-guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400">
+<div class="world-main">
+<h2 class="world-name">おたのしみガーデン</h2>
+<div class="world-subline"><span class="sec-badge">もっと探検</span><span class="sec-head-sub">特集タイル（仮）</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.5 3 8l4.8 3.6L12 5.5l4.2 6.1L21 8l-1 8.5z"/><path d="M4.5 20h15"/></svg>SPECIAL</span></div>
+<span class="bubble">つぎのおたのしみ、探しにいこ♪</span>
+</div>
+</div></div>
+<div class="trail" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg></div>
+<div class="tiles">
+<!-- ROOM TILE: ローズの小部屋 (lip) — watercolor painting of a stone cottage with the lipstick bunny painted in -->
+<a class="tile t1" href="room-rose/" data-slot="tile-01"><img class="art" src="assets/house-rose.webp" alt="石造りの家とリップうさぎの水彩画"><span class="cap">ローズの小部屋<small>リップ</small></span></a>
+<!-- ROOM TILE: ゆめいろ文庫 (base makeup) — watercolor painting of a stone cottage with the v2 bunny painted in -->
+<a class="tile t2" href="room-yumeiro/" data-slot="tile-02"><img class="art" src="assets/house-yumeiro.webp" alt="石造りの家とうさぎの水彩画"><span class="cap">ゆめいろ文庫<small>ベースメイク</small></span></a>
+<!-- ROOM TILE: ミントの温室 (skin care) — watercolor painting of a stone cottage with the fairy painted in -->
+<a class="tile t3" href="room-mint/" data-slot="tile-03"><img class="art" src="assets/house-mint.webp" alt="石造りの家と妖精の水彩画"><span class="cap">ミントの温室<small>スキンケア</small></span></a>
+<!-- ROOM TILE: はちみつの窓 (self tan) — watercolor painting of a stone cottage with the teacup kitten painted in -->
+<a class="tile t4" href="room-honey/" data-slot="tile-04"><img class="art" src="assets/house-honey.webp" alt="石造りの家と子猫の水彩画"><span class="cap">はちみつの窓<small>セルフタンニング</small></span></a>
+<!-- ROOM TILE: そらの郵便箱 (fragrance) — watercolor painting of a stone cottage with the fairy painted in -->
+<a class="tile t5" href="room-sora/" data-slot="tile-05"><img class="art" src="assets/house-sora.webp" alt="石造りの家と妖精の水彩画"><span class="cap">そらの郵便箱<small>フレグランス</small></span></a>
+<!-- ROOM TILE: つぎのおたのしみ (hair care) — watercolor painting of a stone cottage with the v2 guide bunny painted in -->
+<a class="tile t6" href="room-hair/" data-slot="tile-06"><img class="art" src="assets/house-hair.webp" alt="石造りの家と案内役うさぎの水彩画"><span class="cap">つぎのおたのしみ<small>ヘアケア</small></span></a>
+</div>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ece4fc"/></svg>
+</section>
+
+<!-- TOP SHELF: every product on the page, grouped by category (added 2026-12-13). Collapsed until the top button opens it. -->
+<div class="shelf-sec" id="shelf" hidden>
 <div class="in"><div class="shelf-head">
 <img class="shelf-face" src="assets/mascot-guide.webp" alt="" aria-hidden="true">
 <div class="shelf-main">
@@ -483,6 +592,8 @@ footer.site .fchar{
 <span class="bubble">お部屋の商品、ぜんぶここにも並べたよ♪</span>
 </div>
 </div></div>
+<div class="shelf-group first">
+<div class="shelf-ghead"><img class="gface" src="assets/mascot-hero.webp" alt="" aria-hidden="true"><span class="plaque gold"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>特集</span></div>
 <div class="rail">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fboosterpro_copy%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://shop.r10s.jp/apr-japan/cabinet/13718562/imgrc0148718868.jpg" alt="AGE-R ブースタープロ" loading="lazy"></span>
@@ -490,6 +601,11 @@ footer.site .fchar{
   <span class="name">AGE-R ブースタープロ</span>
   <span class="price">24,750円 (税込)</span>
 </a>
+</div>
+</div>
+<div class="shelf-group">
+<div class="shelf-ghead"><img class="gface" src="assets/companion-pickup.webp" alt="" aria-hidden="true"><span class="plaque rose"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>リップ</span></div>
+<div class="rail">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad47a09.c173a880.5ad47a0a.1f8c6996/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyslbeauty%2F144ysl%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/yslbeauty/cabinet/12648558/13087513/1.jpg?fitin=720%3A720" alt="YSL ラブシャイン リップスティック" loading="lazy"></span>
   <span class="roomchip">ローズの小部屋</span>
@@ -514,30 +630,11 @@ footer.site .fchar{
   <span class="name">peripera インク ベルベット</span>
   <span class="price">1,070円 (税込)</span>
 </a>
-<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fzy-11502%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
-  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/zy_10001-12000/zy-11502.jpg?downsize=*:290" alt="Jergens タンニングムース" loading="lazy"></span>
-  <span class="roomchip">はちみつの窓</span>
-  <span class="name">Jergens タンニングムース</span>
-  <span class="price">5,001円 (税込)</span>
-</a>
-<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fwm-17595%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlebSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
-  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/wm_16001-18000/wm-17595.jpg?downsize=*:290" alt="Bondi Sands フォーム" loading="lazy"></span>
-  <span class="roomchip">はちみつの窓</span>
-  <span class="name">Bondi Sands フォーム</span>
-  <span class="price">5,560円 (税込)</span>
-</a>
-<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48d83.2b1a324a.5ad48d8b.15204caa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fswishpop%2Fi0039448%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
-  <span class="thumb"><img src="https://tshop.r10s.jp/swishpop/cabinet/13542730/i0039448.jpg?_ex=400x400&s=0&r=1" alt="St. Tropez ムース" loading="lazy"></span>
-  <span class="roomchip">はちみつの窓</span>
-  <span class="name">St. Tropez ムース</span>
-  <span class="price">6,560円 (税込)</span>
-</a>
-<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fwm-17594%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
-  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/wm_16001-18000/wm-17594.jpg?downsize=*:290" alt="Bondi Sands ミルク" loading="lazy"></span>
-  <span class="roomchip">はちみつの窓</span>
-  <span class="name">Bondi Sands ミルク</span>
-  <span class="price">5,907円 (税込)</span>
-</a>
+</div>
+</div>
+<div class="shelf-group">
+<div class="shelf-ghead"><img class="gface" src="assets/mascot-hero.webp" alt="" aria-hidden="true"><span class="plaque lav"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>ベースメイク</span></div>
+<div class="rail">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad49ec6.2836f834.5ad49ec7.aeabec59/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftirtir%2F444-468_1%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/tirtir/cabinet/13895328/14388232/makeup_06.jpg?_ex=250x250&s=0&r=1" alt="TIRTIR レッドクッション" loading="lazy"></span>
   <span class="roomchip">ゆめいろ文庫</span>
@@ -562,6 +659,11 @@ footer.site .fchar{
   <span class="name">TIRTIR オーラクッション</span>
   <span class="price">2,920円 (税込)</span>
 </a>
+</div>
+</div>
+<div class="shelf-group">
+<div class="shelf-ghead"><img class="gface" src="assets/companion-fairy.webp" alt="" aria-hidden="true"><span class="plaque mint"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>スキンケア</span></div>
+<div class="rail">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4acf3.5f8ee722.5ad4acf6.5db0a886/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanuajapan%2Fanua00023%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/anuajapan/cabinet/anua00023/anua00023_renew/dokudami_toner_op.jpg?_ex=200x200&s=0&r=1" alt="Anua ドクダミ77 トナー" loading="lazy"></span>
   <span class="roomchip">ミントの温室</span>
@@ -586,6 +688,40 @@ footer.site .fchar{
   <span class="name">medicube PDRN アンプル</span>
   <span class="price">2,800円 (税込)</span>
 </a>
+</div>
+</div>
+<div class="shelf-group">
+<div class="shelf-ghead"><img class="gface" src="assets/companion-new.webp" alt="" aria-hidden="true"><span class="plaque honey"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>セルフタンニング＆ボディ</span></div>
+<div class="rail">
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fzy-11502%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/zy_10001-12000/zy-11502.jpg?downsize=*:290" alt="Jergens タンニングムース" loading="lazy"></span>
+  <span class="roomchip">はちみつの窓</span>
+  <span class="name">Jergens タンニングムース</span>
+  <span class="price">5,001円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fwm-17595%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlebSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/wm_16001-18000/wm-17595.jpg?downsize=*:290" alt="Bondi Sands フォーム" loading="lazy"></span>
+  <span class="roomchip">はちみつの窓</span>
+  <span class="name">Bondi Sands フォーム</span>
+  <span class="price">5,560円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48d83.2b1a324a.5ad48d8b.15204caa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fswishpop%2Fi0039448%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/swishpop/cabinet/13542730/i0039448.jpg?_ex=400x400&s=0&r=1" alt="St. Tropez ムース" loading="lazy"></span>
+  <span class="roomchip">はちみつの窓</span>
+  <span class="name">St. Tropez ムース</span>
+  <span class="price">6,560円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fwm-17594%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/wm_16001-18000/wm-17594.jpg?downsize=*:290" alt="Bondi Sands ミルク" loading="lazy"></span>
+  <span class="roomchip">はちみつの窓</span>
+  <span class="name">Bondi Sands ミルク</span>
+  <span class="price">5,907円 (税込)</span>
+</a>
+</div>
+</div>
+<div class="shelf-group">
+<div class="shelf-ghead"><img class="gface" src="assets/companion-fairy.webp" alt="" aria-hidden="true"><span class="plaque sky"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>フレグランス</span></div>
+<div class="rail">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4b928.28499353.5ad4b929.36fc7169/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frush-mall%2Flelabo-004%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/rush-mall/cabinet/image15/lelabo-004_s1.jpg?downsize=350:*" alt="Le Labo Another 13" loading="lazy"></span>
   <span class="roomchip">そらの郵便箱</span>
@@ -610,6 +746,11 @@ footer.site .fchar{
   <span class="name">Diptyque オルフェオン</span>
   <span class="price">34,680円 (税込)</span>
 </a>
+</div>
+</div>
+<div class="shelf-group">
+<div class="shelf-ghead"><img class="gface" src="assets/mascot-guide.webp" alt="" aria-hidden="true"><span class="plaque peach"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>ヘアケア</span></div>
+<div class="rail">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4cc1b.4dcb8c18.5ad4cc1c.7d4b6183/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautifulnet-nagoya%2Fopx-03%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/beautifulnet-nagoya/cabinet/07543781/imgrc0091480620.jpg?_ex=200x200&s=0&r=1" alt="Olaplex No.3" loading="lazy"></span>
   <span class="roomchip">つぎのおたのしみ</span>
@@ -635,6 +776,7 @@ footer.site .fchar{
   <span class="price">12,099円 (税込)</span>
 </a>
 </div>
+</div></div>
 </div>
 
 <!-- ② SECTION WORLD 1 (lavender): ゆめいろ ニューフェイス広場 — "New !" carousel -->
@@ -735,34 +877,6 @@ footer.site .fchar{
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#e6f8ef"/></svg>
 </div>
 
-<!-- ⑤ SECTION WORLD 3 (mint garden): おたのしみガーデン — explore tiles -->
-<section class="sec world-mint" id="explore">
-<div class="in"><div class="world-head">
-<img class="world-guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400">
-<div class="world-main">
-<h2 class="world-name">おたのしみガーデン</h2>
-<div class="world-subline"><span class="sec-badge">もっと探検</span><span class="sec-head-sub">特集タイル（仮）</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.5 3 8l4.8 3.6L12 5.5l4.2 6.1L21 8l-1 8.5z"/><path d="M4.5 20h15"/></svg>SPECIAL</span></div>
-<span class="bubble">つぎのおたのしみ、探しにいこ♪</span>
-</div>
-</div></div>
-<div class="trail" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg></div>
-<div class="tiles">
-<!-- ROOM TILE: ローズの小部屋 (lip) — watercolor painting of a stone cottage with the lipstick bunny painted in -->
-<a class="tile t1" href="room-rose/" data-slot="tile-01"><img class="art" src="assets/house-rose.webp" alt="石造りの家とリップうさぎの水彩画"><span class="cap">ローズの小部屋<small>リップ</small></span></a>
-<!-- ROOM TILE: ゆめいろ文庫 (base makeup) — watercolor painting of a stone cottage with the v2 bunny painted in -->
-<a class="tile t2" href="room-yumeiro/" data-slot="tile-02"><img class="art" src="assets/house-yumeiro.webp" alt="石造りの家とうさぎの水彩画"><span class="cap">ゆめいろ文庫<small>ベースメイク</small></span></a>
-<!-- ROOM TILE: ミントの温室 (skin care) — watercolor painting of a stone cottage with the fairy painted in -->
-<a class="tile t3" href="room-mint/" data-slot="tile-03"><img class="art" src="assets/house-mint.webp" alt="石造りの家と妖精の水彩画"><span class="cap">ミントの温室<small>スキンケア</small></span></a>
-<!-- ROOM TILE: はちみつの窓 (self tan) — watercolor painting of a stone cottage with the teacup kitten painted in -->
-<a class="tile t4" href="room-honey/" data-slot="tile-04"><img class="art" src="assets/house-honey.webp" alt="石造りの家と子猫の水彩画"><span class="cap">はちみつの窓<small>セルフタンニング</small></span></a>
-<!-- ROOM TILE: そらの郵便箱 (fragrance) — watercolor painting of a stone cottage with the fairy painted in -->
-<a class="tile t5" href="room-sora/" data-slot="tile-05"><img class="art" src="assets/house-sora.webp" alt="石造りの家と妖精の水彩画"><span class="cap">そらの郵便箱<small>フレグランス</small></span></a>
-<!-- ROOM TILE: つぎのおたのしみ (hair care) — watercolor painting of a stone cottage with the v2 guide bunny painted in -->
-<a class="tile t6" href="room-hair/" data-slot="tile-06"><img class="art" src="assets/house-hair.webp" alt="石造りの家と案内役うさぎの水彩画"><span class="cap">つぎのおたのしみ<small>ヘアケア</small></span></a>
-</div>
-<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fff6f9"/></svg>
-</section>
-
 <!-- YouTube link-back: channel URL confirmed 2026-12-13 (same "YouTubeを見る" button form as the venom / animals pages). -->
 <div class="nexts">
 <a class="yt" href="https://www.youtube.com/@sekai_beauty_buzz" target="_blank" rel="noopener">YouTubeを見る</a>
@@ -789,6 +903,20 @@ var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElemen
 var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
 gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
 }catch(_){}});})();
+</script>
+<script>
+/* Top shelf toggle: the single button under the hero opens the full product shelf (2026-12-13) */
+(function(){
+var btn=document.getElementById('shelf-toggle');
+var shelf=document.getElementById('shelf');
+if(!btn||!shelf)return;
+btn.addEventListener('click',function(){
+  var open=shelf.hidden;
+  shelf.hidden=!open;
+  btn.setAttribute('aria-expanded',open?'true':'false');
+  if(open&&shelf.scrollIntoView){shelf.scrollIntoView({behavior:'smooth',block:'start'});}
+});
+})();
 </script>
 </body>
 </html>

@@ -389,37 +389,71 @@ footer.site .fchar{
   .card{transition:none}
 }
 
-/* ---- soft sparkle background layer (decorative only: stars & hearts in the page's world colours, fixed behind all content) ---- */
+/* ---- diamond sparkle background layer, extra-bright (decorative only: cut-diamond gems in the page's world colours + pale gold, fixed behind all content) ---- */
 .bg-sparkles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.bg-sparkles i{position:absolute;display:block;background-repeat:no-repeat;background-size:contain;opacity:.38}
-.bg-sparkles i:nth-child(4n+1){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%237cc7a6' fill-opacity='.55'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='.8'/%3E%3C/svg%3E")}
-.bg-sparkles i:nth-child(4n+3){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%23e3b356' fill-opacity='.55'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='.8'/%3E%3C/svg%3E")}
-.bg-sparkles i:nth-child(4n+2){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%237cc7a6' fill-opacity='.45'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='.8'/%3E%3C/svg%3E")}
-.bg-sparkles i:nth-child(4n){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%23e3b356' fill-opacity='.45'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='.8'/%3E%3C/svg%3E")}
-.bg-sparkles i:nth-child(1){left:6%;top:9%;width:18px;height:18px}
-.bg-sparkles i:nth-child(2){left:84%;top:6%;width:14px;height:14px}
-.bg-sparkles i:nth-child(3){left:22%;top:22%;width:12px;height:12px}
-.bg-sparkles i:nth-child(4){left:68%;top:18%;width:20px;height:20px}
-.bg-sparkles i:nth-child(5){left:92%;top:30%;width:12px;height:12px}
-.bg-sparkles i:nth-child(6){left:12%;top:38%;width:16px;height:16px}
-.bg-sparkles i:nth-child(7){left:46%;top:10%;width:12px;height:12px}
-.bg-sparkles i:nth-child(8){left:56%;top:34%;width:15px;height:15px}
-.bg-sparkles i:nth-child(9){left:32%;top:48%;width:19px;height:19px}
-.bg-sparkles i:nth-child(10){left:78%;top:52%;width:13px;height:13px}
-.bg-sparkles i:nth-child(11){left:4%;top:62%;width:13px;height:13px}
-.bg-sparkles i:nth-child(12){left:90%;top:70%;width:17px;height:17px}
-.bg-sparkles i:nth-child(13){left:26%;top:74%;width:12px;height:12px}
-.bg-sparkles i:nth-child(14){left:60%;top:66%;width:21px;height:21px}
-.bg-sparkles i:nth-child(15){left:44%;top:86%;width:14px;height:14px}
-.bg-sparkles i:nth-child(16){left:74%;top:90%;width:12px;height:12px}
-@keyframes spTwinkle{from{opacity:.13;transform:scale(.82) rotate(-6deg)}to{opacity:.55;transform:scale(1.08) rotate(7deg)}}
+.bg-sparkles i{position:absolute;display:block;background-repeat:no-repeat;background-size:contain;opacity:.85;filter:drop-shadow(0 0 5px rgba(255,246,205,.95)) drop-shadow(0 0 13px rgba(227,179,86,.6))}
+.bg-sparkles i:nth-child(4n+1){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%237cc7a6' fill-opacity='.95'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='.8'/%3E%3C/svg%3E")}
+.bg-sparkles i:nth-child(4n+3){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%23e3b356' fill-opacity='.95'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='.8'/%3E%3C/svg%3E")}
+.bg-sparkles i:nth-child(4n+2){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%237cc7a6' fill-opacity='.8'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='.8'/%3E%3C/svg%3E")}
+.bg-sparkles i:nth-child(4n){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M8 4h8l5 5-9 11L3 9z' fill='%23e3b356' fill-opacity='.8'/%3E%3Cpath d='M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='.8'/%3E%3C/svg%3E")}
+.bg-sparkles i:nth-child(1){left:6%;top:9%;width:20px;height:20px}
+.bg-sparkles i:nth-child(2){left:84%;top:6%;width:16px;height:16px}
+.bg-sparkles i:nth-child(3){left:22%;top:22%;width:14px;height:14px}
+.bg-sparkles i:nth-child(4){left:68%;top:18%;width:30px;height:30px}
+.bg-sparkles i:nth-child(5){left:92%;top:30%;width:15px;height:15px}
+.bg-sparkles i:nth-child(6){left:12%;top:38%;width:18px;height:18px}
+.bg-sparkles i:nth-child(7){left:46%;top:10%;width:14px;height:14px}
+.bg-sparkles i:nth-child(8){left:56%;top:34%;width:17px;height:17px}
+.bg-sparkles i:nth-child(9){left:32%;top:48%;width:21px;height:21px}
+.bg-sparkles i:nth-child(10){left:78%;top:52%;width:15px;height:15px}
+.bg-sparkles i:nth-child(11){left:4%;top:62%;width:15px;height:15px}
+.bg-sparkles i:nth-child(12){left:90%;top:70%;width:19px;height:19px}
+.bg-sparkles i:nth-child(13){left:26%;top:74%;width:14px;height:14px}
+.bg-sparkles i:nth-child(14){left:60%;top:66%;width:34px;height:34px}
+.bg-sparkles i:nth-child(15){left:44%;top:86%;width:16px;height:16px}
+.bg-sparkles i:nth-child(16){left:74%;top:90%;width:14px;height:14px}
+.bg-sparkles i:nth-child(17){left:16%;top:16%;width:22px;height:22px}
+.bg-sparkles i:nth-child(18){left:38%;top:6%;width:15px;height:15px}
+.bg-sparkles i:nth-child(19){left:96%;top:12%;width:18px;height:18px}
+.bg-sparkles i:nth-child(20){left:52%;top:24%;width:20px;height:20px}
+.bg-sparkles i:nth-child(21){left:8%;top:52%;width:17px;height:17px}
+.bg-sparkles i:nth-child(22){left:64%;top:42%;width:14px;height:14px}
+.bg-sparkles i:nth-child(23){left:36%;top:32%;width:28px;height:28px}
+.bg-sparkles i:nth-child(24){left:86%;top:44%;width:21px;height:21px}
+.bg-sparkles i:nth-child(25){left:18%;top:84%;width:19px;height:19px}
+.bg-sparkles i:nth-child(26){left:50%;top:58%;width:15px;height:15px}
+.bg-sparkles i:nth-child(27){left:70%;top:78%;width:18px;height:18px}
+.bg-sparkles i:nth-child(28){left:30%;top:92%;width:16px;height:16px}
+.bg-sparkles i:nth-child(29){left:94%;top:84%;width:14px;height:14px}
+.bg-sparkles i:nth-child(30){left:2%;top:26%;width:16px;height:16px}
+.bg-sparkles i:nth-child(31){left:42%;top:68%;width:32px;height:32px}
+.bg-sparkles i:nth-child(32){left:58%;top:94%;width:17px;height:17px}
+.bg-sparkles i:nth-child(33){left:12%;top:70%;width:20px;height:20px}
+.bg-sparkles i:nth-child(34){left:80%;top:24%;width:14px;height:14px}
+.bg-sparkles i:nth-child(35){left:24%;top:56%;width:15px;height:15px}
+.bg-sparkles i:nth-child(36){left:66%;top:8%;width:19px;height:19px}
+.bg-sparkles i:nth-child(37){left:48%;top:44%;width:26px;height:26px}
+.bg-sparkles i:nth-child(38){left:88%;top:58%;width:16px;height:16px}
+.bg-sparkles i:nth-child(39){left:34%;top:14%;width:14px;height:14px}
+.bg-sparkles i:nth-child(40){left:54%;top:80%;width:21px;height:21px}
+@keyframes spTwinkle{from{opacity:.35;transform:scale(.88) rotate(-5deg)}to{opacity:1;transform:scale(1.1) rotate(6deg)}}
 .bg-sparkles i:nth-child(3n){animation:spTwinkle 5.4s ease-in-out infinite alternate}
 .bg-sparkles i:nth-child(3n+1){animation:spTwinkle 6.9s ease-in-out -2.6s infinite alternate}
+.bg-sparkles i:nth-child(3n+2){animation:spTwinkle 6.2s ease-in-out -4.1s infinite alternate}
 .bg-sparkles i:nth-child(4n+2){animation-duration:7.7s}
 @media (prefers-reduced-motion:reduce){.bg-sparkles i{animation:none}}
 </style>
 <style>
 /* ===== room pages: additional worlds + shelf (added 2026-12-13) ===== */
+/* category plaque (same design as the top page shelf groups, added 2026-12-13) */
+.plaque{display:inline-flex;align-items:center;gap:7px;font-weight:900;font-size:15px;letter-spacing:.03em;padding:8px 16px 8px 12px;border-radius:999px;border:2px solid #fff;transform:rotate(-2deg);box-shadow:0 0 0 1.5px var(--gold),0 4px 10px rgba(120,70,20,.20)}
+.plaque .dia{width:17px;height:17px;flex:0 0 auto}
+.plaque.rose{background:linear-gradient(135deg,#fbd3e3,#f7a8c4);color:#b03a68}
+.plaque.lav{background:linear-gradient(135deg,#e2d5fa,#c9b8f0);color:#6a4fc4}
+.plaque.mint{background:linear-gradient(135deg,#cdf0dd,#a8dcc8);color:#1e7a55}
+.plaque.honey{background:linear-gradient(135deg,#f9e3ae,#eec26a);color:#9a6a12}
+.plaque.sky{background:linear-gradient(135deg,#d3e0fa,#a9c3f2);color:#3d5f9e}
+.plaque.peach{background:linear-gradient(135deg,#ffdcc9,#ffb59f);color:#b0512f}
 .world-rose{background-image:var(--spark),linear-gradient(180deg,#fdeef4 0%,#fbd3e3 62%,#fdeef4 100%);background-size:150px 150px,100% 100%;--wdeep:#b03a68;--wring:#f7a8c4}
 .world-honey{background-image:var(--spark),linear-gradient(180deg,#fdf3dd 0%,#f9e3ae 62%,#fdf3dd 100%);background-size:150px 150px,100% 100%;--wdeep:#9a6a12;--wring:#eec26a}
 .world-sky{background-image:var(--spark),linear-gradient(180deg,#e8effc 0%,#d3e0fa 62%,#e8effc 100%);background-size:150px 150px,100% 100%;--wdeep:#3d5f9e;--wring:#a9c3f2}
@@ -452,7 +486,7 @@ footer.site .fchar{
 </script>
 </head>
 <body>
-<div class="bg-sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="bg-sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <header class="site"><div class="in">
 <div class="brand"><img class="face" src="../assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><a class="logo" href="../">世界のビューティーバズ<span>のおすすめ</span></a></div>
 <nav><a href="../#new">新着</a><a href="../#pickup">動画で紹介</a><a href="../#explore">特集</a></nav>
@@ -482,7 +516,7 @@ footer.site .fchar{
 <img class="world-guide" src="../assets/companion-fairy.webp" alt="案内役の香水の妖精" width="400" height="400">
 <div class="world-main">
 <h2 class="world-name">ミントの温室の棚</h2>
-<div class="world-subline"><span class="sec-badge pink">スキンケア</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>SKIN CARE</span></div>
+<div class="world-subline"><span class="plaque mint"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>スキンケア</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>SKIN CARE</span></div>
 <span class="bubble">スキンケアのお部屋だよ♪ うるおいを集めたよ</span>
 </div>
 </div></div>
