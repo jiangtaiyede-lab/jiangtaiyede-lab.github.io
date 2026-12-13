@@ -388,6 +388,19 @@ footer.site .fchar{
   .hero-stage,.tw{animation:none}
   .card{transition:none}
 }
+
+/* ===== top product shelf + room tile (added 2026-12-13) ===== */
+.shelf-sec{position:relative;padding:28px 0 30px;background-image:var(--spark),linear-gradient(180deg,#ece4fc 0%,#fdeef4 30%,#fdeef4 68%,#ece4fc 100%);background-size:150px 150px,100% 100%}
+.shelf-head{display:flex;align-items:center;gap:13px;padding:2px 0 14px}
+.shelf-face{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:3px solid #fff;box-shadow:0 6px 14px rgba(190,130,40,.30),0 0 0 3px var(--gold-soft)}
+.shelf-main{min-width:0}
+.shelf-name{margin:0 0 7px;font-size:24px;font-weight:900;color:var(--pink-deep);text-shadow:0 2px 0 rgba(255,255,255,.7)}
+@media(min-width:720px){.shelf-name{font-size:32px}}
+.card.mini{flex:0 0 38vw;max-width:158px}
+@media(min-width:720px){.card.mini{flex-basis:158px}}
+.card.mini .name{font-size:12.5px;min-height:2.9em}
+.roomchip{display:inline-block;margin:7px 2px 0;background:var(--pink-soft);color:var(--pink-deep);font-size:10.5px;font-weight:900;padding:3px 9px;border-radius:999px;border:1.5px solid var(--gold-soft)}
+.tile.t6{background:linear-gradient(150deg,#ffb59f,#f08a63);transform:rotate(1.2deg)}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -424,6 +437,169 @@ footer.site .fchar{
 </div>
 </div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ece4fc"/></svg>
+</div>
+
+<!-- TOP SHELF: every product on the page, right under the hero (added 2026-12-13) -->
+<div class="shelf-sec">
+<div class="in"><div class="shelf-head">
+<img class="shelf-face" src="assets/mascot-guide.webp" alt="" aria-hidden="true">
+<div class="shelf-main">
+<h2 class="shelf-name">みんなの商品棚</h2>
+<span class="bubble">お部屋の商品、ぜんぶここにも並べたよ♪</span>
+</div>
+</div></div>
+<div class="rail">
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fboosterpro_copy%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://shop.r10s.jp/apr-japan/cabinet/13718562/imgrc0148718868.jpg" alt="AGE-R ブースタープロ" loading="lazy"></span>
+  <span class="roomchip">動画で紹介</span>
+  <span class="name">AGE-R ブースタープロ</span>
+  <span class="price">24,750円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad47a09.c173a880.5ad47a0a.1f8c6996/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyslbeauty%2F144ysl%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/yslbeauty/cabinet/12648558/13087513/1.jpg?fitin=720%3A720" alt="YSL ラブシャイン リップスティック" loading="lazy"></span>
+  <span class="roomchip">ローズの小部屋</span>
+  <span class="name">YSL ラブシャイン リップスティック</span>
+  <span class="price">6,050円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4810a.840ab92e.5ad4810b.1d266dc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasiabnc%2Flip_119%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/asiabnc/cabinet/13403069/13403073/imgrc0107047241.jpg?_ex=400x400&s=0&r=1" alt="rom&nd ジューシーラスティングティント" loading="lazy"></span>
+  <span class="roomchip">ローズの小部屋</span>
+  <span class="name">rom&nd ジューシーラスティングティント</span>
+  <span class="price">1,056円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad484ee.163a30c6.5ad484ef.dbb3acc2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcavatina%2Fcosme-043%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/cavatina/cabinet/cosme-01/cosme-01/cosme-043.jpg?downsize=420:*" alt="Dior アディクト リップ マキシマイザー" loading="lazy"></span>
+  <span class="roomchip">ローズの小部屋</span>
+  <span class="name">Dior アディクト リップ マキシマイザー</span>
+  <span class="price">5,830円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4875b.d0077463.5ad4875c.78eb31d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimbeautycosmetic%2F111588%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/imbeautycosmetic/cabinet/imgrc0169170181.jpg?_ex=200x200&s=0&r=1" alt="peripera インク ベルベット" loading="lazy"></span>
+  <span class="roomchip">ローズの小部屋</span>
+  <span class="name">peripera インク ベルベット</span>
+  <span class="price">1,070円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fzy-11502%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/zy_10001-12000/zy-11502.jpg?downsize=*:290" alt="Jergens タンニングムース" loading="lazy"></span>
+  <span class="roomchip">はちみつの窓</span>
+  <span class="name">Jergens タンニングムース</span>
+  <span class="price">5,001円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fwm-17595%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlebSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/wm_16001-18000/wm-17595.jpg?downsize=*:290" alt="Bondi Sands フォーム" loading="lazy"></span>
+  <span class="roomchip">はちみつの窓</span>
+  <span class="name">Bondi Sands フォーム</span>
+  <span class="price">5,560円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48d83.2b1a324a.5ad48d8b.15204caa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fswishpop%2Fi0039448%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/swishpop/cabinet/13542730/i0039448.jpg?_ex=400x400&s=0&r=1" alt="St. Tropez ムース" loading="lazy"></span>
+  <span class="roomchip">はちみつの窓</span>
+  <span class="name">St. Tropez ムース</span>
+  <span class="price">6,560円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fwm-17594%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/wm_16001-18000/wm-17594.jpg?downsize=*:290" alt="Bondi Sands ミルク" loading="lazy"></span>
+  <span class="roomchip">はちみつの窓</span>
+  <span class="name">Bondi Sands ミルク</span>
+  <span class="price">5,907円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad49ec6.2836f834.5ad49ec7.aeabec59/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftirtir%2F444-468_1%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/tirtir/cabinet/13895328/14388232/makeup_06.jpg?_ex=250x250&s=0&r=1" alt="TIRTIR レッドクッション" loading="lazy"></span>
+  <span class="roomchip">ゆめいろ文庫</span>
+  <span class="name">TIRTIR レッドクッション</span>
+  <span class="price">2,970円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4a12f.ce17b41a.5ad4a130.9e11cd0e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcliojapan%2F10000199%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/cliojapan/cabinet/06617315/06617316/imgrc0133124506.jpg?_ex=200x200&s=0&r=1" alt="CLIO キルカバー セット" loading="lazy"></span>
+  <span class="roomchip">ゆめいろ文庫</span>
+  <span class="name">CLIO キルカバー セット</span>
+  <span class="price">3,560円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4810a.840ab92e.5ad4810b.1d266dc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasiabnc%2Fve_easy_bwc%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/asiabnc/cabinet/09603844/09605593/imgrc0088385318.jpg?_ex=400x400&s=0&r=1" alt="rom&nd ベアウォータークッション" loading="lazy"></span>
+  <span class="roomchip">ゆめいろ文庫</span>
+  <span class="name">rom&nd ベアウォータークッション</span>
+  <span class="price">2,464円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4a5ad.d89ad349.5ad4a5ae.68c3b317/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifestyle-007%2F79887%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/lifestyle-007/cabinet/new_thumbnail/79887.jpg?downsize=200:*" alt="TIRTIR オーラクッション" loading="lazy"></span>
+  <span class="roomchip">ゆめいろ文庫</span>
+  <span class="name">TIRTIR オーラクッション</span>
+  <span class="price">2,920円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4acf3.5f8ee722.5ad4acf6.5db0a886/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanuajapan%2Fanua00023%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/anuajapan/cabinet/anua00023/anua00023_renew/dokudami_toner_op.jpg?_ex=200x200&s=0&r=1" alt="Anua ドクダミ77 トナー" loading="lazy"></span>
+  <span class="roomchip">ミントの温室</span>
+  <span class="name">Anua ドクダミ77 トナー</span>
+  <span class="price">2,950円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4b00a.29f8eeec.5ad4b00b.4dbca58e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosrx-official%2Fsnail_essence%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/cosrx-official/cabinet/08656682/08685832/imgrc0114160405.jpg?_ex=200x200&s=0&r=1" alt="COSRX スネイル96 エッセンス" loading="lazy"></span>
+  <span class="roomchip">ミントの温室</span>
+  <span class="name">COSRX スネイル96 エッセンス</span>
+  <span class="price">2,480円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4b291.4d6f58c3.5ad4b292.994b0620/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fskin1004-official%2F1003093003%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/skin1004-official/cabinet/11309195/11551680/14274221/ab.jpg?_ex=200x200&s=0&r=1" alt="SKIN1004 センテラ アンプル" loading="lazy"></span>
+  <span class="roomchip">ミントの温室</span>
+  <span class="name">SKIN1004 センテラ アンプル</span>
+  <span class="price">2,500円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fpdrnpinkserum%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/apr-japan/cabinet/13718562/imgrc0143555317.jpg?_ex=200x200&s=0&r=1" alt="medicube PDRN アンプル" loading="lazy"></span>
+  <span class="roomchip">ミントの温室</span>
+  <span class="name">medicube PDRN アンプル</span>
+  <span class="price">2,800円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4b928.28499353.5ad4b929.36fc7169/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frush-mall%2Flelabo-004%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/rush-mall/cabinet/image15/lelabo-004_s1.jpg?downsize=350:*" alt="Le Labo Another 13" loading="lazy"></span>
+  <span class="roomchip">そらの郵便箱</span>
+  <span class="name">Le Labo Another 13</span>
+  <span class="price">34,980円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4be72.2a27b5ad.5ad4be73.b354f10a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrilliantworld%2Fbyredo-blanche-edp-new%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/brilliantworld/cabinet/pointopr26/12-page-7.jpg?downsize=340:*" alt="Byredo Blanche" loading="lazy"></span>
+  <span class="roomchip">そらの郵便箱</span>
+  <span class="name">Byredo Blanche</span>
+  <span class="price">21,650円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4c3e4.c2dbddc7.5ad4c3e5.4cb5c205/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famericana%2Fjm0000398%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/americana/cabinet/joanne/joa3/glossieryou1.jpg?downsize=200:*" alt="Glossier You" loading="lazy"></span>
+  <span class="roomchip">そらの郵便箱</span>
+  <span class="name">Glossier You</span>
+  <span class="price">20,410円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4c778.84d13807.5ad4c779.147fdb34/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhillslife%2F3700431426321%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/hillslife/cabinet/11712358/imgrc0105312253.jpg?downsize=*:300" alt="Diptyque オルフェオン" loading="lazy"></span>
+  <span class="roomchip">そらの郵便箱</span>
+  <span class="name">Diptyque オルフェオン</span>
+  <span class="price">34,680円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4cc1b.4dcb8c18.5ad4cc1c.7d4b6183/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautifulnet-nagoya%2Fopx-03%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/beautifulnet-nagoya/cabinet/07543781/imgrc0091480620.jpg?_ex=200x200&s=0&r=1" alt="Olaplex No.3" loading="lazy"></span>
+  <span class="roomchip">つぎのおたのしみ</span>
+  <span class="name">Olaplex No.3</span>
+  <span class="price">4,340円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4cdf3.66c188e1.5ad4cdf4.64dc4a4c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fezcoshop%2F732556%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/ezcoshop/cabinet/strawberry/2022_10/img732556angle1.jpg?_ex=200x200&s=0&r=1" alt="K18 ヘアマスク" loading="lazy"></span>
+  <span class="roomchip">つぎのおたのしみ</span>
+  <span class="name">K18 ヘアマスク</span>
+  <span class="price">10,970円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4cff3.9f40a09d.5ad4cff4.b4a6a4b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpureco%2Fprc-s-8672655274%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/pureco/cabinet/prc-s-867000/prc-s-8672655274.jpg?_ex=320x320&s=0&r=1" alt="Color Wow ドリームコート" loading="lazy"></span>
+  <span class="roomchip">つぎのおたのしみ</span>
+  <span class="name">Color Wow ドリームコート</span>
+  <span class="price">5,391円 (税込)</span>
+</a>
+<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4d2d1.91e83e0b.5ad4d2d2.2f3dfa3c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwomensfitness%2Fzy-78718%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+  <span class="thumb"><img src="https://tshop.r10s.jp/womensfitness/cabinet/item/zy_78001-80000/zy-78718.jpg?downsize=*:340" alt="Gisou ヘアオイル" loading="lazy"></span>
+  <span class="roomchip">つぎのおたのしみ</span>
+  <span class="name">Gisou ヘアオイル</span>
+  <span class="price">12,099円 (税込)</span>
+</a>
+</div>
 </div>
 
 <!-- ② SECTION WORLD 1 (lavender): ゆめいろ ニューフェイス広場 — "New !" carousel -->
@@ -536,18 +712,18 @@ footer.site .fchar{
 </div></div>
 <div class="trail" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg></div>
 <div class="tiles">
-<!-- TEASER TILE: a spot in the garden, still being prepared (no feature page exists yet) -->
-<a class="tile t1" href="#" data-slot="tile-01">ローズの小部屋<small>おたのしみ準備中</small></a>
-<!-- TEASER TILE -->
-<a class="tile t2" href="#" data-slot="tile-02">ゆめいろ文庫<small>おたのしみ準備中</small></a>
-<!-- TEASER TILE -->
-<a class="tile t3" href="#" data-slot="tile-03">ミントの温室<small>おたのしみ準備中</small></a>
-<!-- TEASER TILE -->
-<a class="tile t4" href="#" data-slot="tile-04">はちみつの窓<small>おたのしみ準備中</small></a>
-<!-- TEASER TILE -->
-<a class="tile t5" href="#" data-slot="tile-05">そらの郵便箱<small>おたのしみ準備中</small></a>
-<!-- SECRET TILE: teaser for a future feature (no product claims) -->
-<a class="tile secret" href="#" data-slot="tile-06"><span class="secret-q">？？？</span><span class="soon">Coming Soon</span><small>つぎのおたのしみ</small></a>
+<!-- ROOM TILE: ローズの小部屋 (lip) -->
+<a class="tile t1" href="room-rose/" data-slot="tile-01">ローズの小部屋<small>リップ</small></a>
+<!-- ROOM TILE: ゆめいろ文庫 (base makeup) -->
+<a class="tile t2" href="room-yumeiro/" data-slot="tile-02">ゆめいろ文庫<small>ベースメイク</small></a>
+<!-- ROOM TILE: ミントの温室 (skin care) -->
+<a class="tile t3" href="room-mint/" data-slot="tile-03">ミントの温室<small>スキンケア</small></a>
+<!-- ROOM TILE: はちみつの窓 (self tan) -->
+<a class="tile t4" href="room-honey/" data-slot="tile-04">はちみつの窓<small>セルフタンニング</small></a>
+<!-- ROOM TILE: そらの郵便箱 (fragrance) -->
+<a class="tile t5" href="room-sora/" data-slot="tile-05">そらの郵便箱<small>フレグランス</small></a>
+<!-- ROOM TILE: つぎのおたのしみ (hair care) -->
+<a class="tile t6" href="room-hair/" data-slot="tile-06">つぎのおたのしみ<small>ヘアケア</small></a>
 </div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fff6f9"/></svg>
 </section>
