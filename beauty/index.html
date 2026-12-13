@@ -407,31 +407,7 @@ footer.site .fchar{
 .roomchip{display:inline-block;margin:7px 2px 0;background:var(--pink-soft);color:var(--pink-deep);font-size:10.5px;font-weight:900;padding:3px 9px;border-radius:999px;border:1.5px solid var(--gold-soft)}
 .tile.t6{transform:rotate(1.2deg)}
 
-/* ===== top shelf button + category plaques (added 2026-12-13) ===== */
-.shelf-cta{
-  background-image:var(--spark),linear-gradient(180deg,var(--mint1) 0%,var(--mint2) 100%);
-  background-size:150px 150px,100% 100%;
-  padding:22px 16px 6px;text-align:center;
-}
-.shelf-cta-guide{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:14px}
-.shelf-cta-face{
-  width:58px;height:58px;border-radius:50%;object-fit:cover;flex:0 0 auto;
-  border:3px solid #fff;transform:rotate(-4deg);
-  box-shadow:0 6px 14px rgba(190,130,40,.30),0 0 0 3px var(--gold-soft);
-}
-.shelf-cta .bubble{font-size:13.5px;padding:9px 14px}
-.shelf-open-btn{
-  font-family:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;
-  display:inline-flex;align-items:center;gap:9px;
-  font-size:18px;font-weight:900;letter-spacing:.05em;color:#a02c5c;
-  background:linear-gradient(135deg,var(--gold-soft) 0%,#f7a8c4 100%);
-  padding:15px 36px;border-radius:999px;border:3px solid #fff;
-  box-shadow:0 0 0 2px var(--gold),0 8px 18px rgba(190,110,40,.35);
-  transition:transform .15s ease;
-}
-.shelf-open-btn:active{transform:scale(.97)}
-.shelf-open-btn .dia{width:21px;height:21px;flex:0 0 auto}
-/* category plaques (top shelf groups + room pages share this design) */
+/* ===== category plaques (added 2026-12-13; top shelf groups + room pages share this design) ===== */
 .plaque{
   display:inline-flex;align-items:center;gap:7px;font-weight:900;font-size:15px;letter-spacing:.03em;
   padding:8px 16px 8px 12px;border-radius:999px;border:2px solid #fff;transform:rotate(-2deg);
@@ -544,19 +520,8 @@ footer.site .fchar{
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#e6f8ef"/></svg>
 </div>
 
-<!-- TOP BUTTON: one button under the hero — the guide character's bubble invites
-     the visitor to open the full product shelf (added 2026-12-13; replaces the
-     per-tile panels by the user's ruling — tiles stay plain room entrances). -->
-<div class="shelf-cta">
-<div class="shelf-cta-guide">
-<img class="shelf-cta-face" src="assets/mascot-hero.webp" alt="" aria-hidden="true">
-<span class="bubble">押すと商品が表示されるよ♪</span>
-</div>
-<button type="button" class="shelf-open-btn" id="shelf-toggle" aria-expanded="false" aria-controls="shelf"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>商品をぜんぶ見る</button>
-</div>
-
-<!-- TOP SHELF: every product on the page, grouped by category (added 2026-12-13). Moved above the garden 2026-12-13. Collapsed until the top button opens it. -->
-<div class="shelf-sec" id="shelf" hidden>
+<!-- TOP SHELF: every product on the page, grouped by category (added 2026-12-13). Moved above the garden 2026-12-13. Always fully visible — the earlier open-by-button form was removed by the user's ruling 2026-12-13: products are never hidden behind a press. -->
+<div class="shelf-sec" id="shelf">
 <div class="in"><div class="shelf-head">
 <img class="shelf-face" src="assets/mascot-guide.webp" alt="" aria-hidden="true">
 <div class="shelf-main">
@@ -904,20 +869,6 @@ var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElemen
 var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
 gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
 }catch(_){}});})();
-</script>
-<script>
-/* Top shelf toggle: the single button under the hero opens the full product shelf (2026-12-13) */
-(function(){
-var btn=document.getElementById('shelf-toggle');
-var shelf=document.getElementById('shelf');
-if(!btn||!shelf)return;
-btn.addEventListener('click',function(){
-  var open=shelf.hidden;
-  shelf.hidden=!open;
-  btn.setAttribute('aria-expanded',open?'true':'false');
-  if(open&&shelf.scrollIntoView){shelf.scrollIntoView({behavior:'smooth',block:'start'});}
-});
-})();
 </script>
 </body>
 </html>
