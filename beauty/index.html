@@ -426,6 +426,12 @@ footer.site .fchar{
 .shelf-group.first{margin-top:2px}
 .shelf-ghead{display:flex;align-items:center;gap:10px;max-width:1080px;margin:0 auto;padding:0 16px 2px}
 .gface{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(190,130,40,.30),0 0 0 2.5px var(--gold-soft)}
+/* shelf groups: even grid instead of horizontal rail, so no card is cut at phone width (2026-12-13) */
+.shelf-group .sgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:1080px;margin:0 auto;padding:4px 16px 6px}
+@media(min-width:720px){.shelf-group .sgrid{grid-template-columns:repeat(4,1fr)}}
+.shelf-group .sgrid .card.mini{flex:none;max-width:none}
+.shelf-group .sgrid .card.mini.wide{grid-column:1/-1}
+@media(min-width:720px){.shelf-group .sgrid .card.mini.wide{grid-column:2/4}}
 @media (prefers-reduced-motion: reduce){.tile{transition:none}}
 
 /* ---- diamond sparkle background layer, extra-bright (decorative only: cut-diamond gems in the page's world colours + pale gold, fixed behind all content) ---- */
@@ -531,8 +537,8 @@ footer.site .fchar{
 </div></div>
 <div class="shelf-group first">
 <div class="shelf-ghead"><img class="gface" src="assets/mascot-hero.webp" alt="" aria-hidden="true"><span class="plaque gold"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>特集</span></div>
-<div class="rail">
-<a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fboosterpro_copy%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
+<div class="sgrid">
+<a class="card mini wide" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fboosterpro_copy%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://shop.r10s.jp/apr-japan/cabinet/13718562/imgrc0148718868.jpg" alt="AGE-R ブースタープロ" loading="lazy"></span>
   <span class="roomchip">動画で紹介</span>
   <span class="name">AGE-R ブースタープロ</span>
@@ -542,7 +548,7 @@ footer.site .fchar{
 </div>
 <div class="shelf-group">
 <div class="shelf-ghead"><img class="gface" src="assets/companion-pickup.webp" alt="" aria-hidden="true"><span class="plaque rose"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>リップ</span></div>
-<div class="rail">
+<div class="sgrid">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad47a09.c173a880.5ad47a0a.1f8c6996/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyslbeauty%2F144ysl%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/yslbeauty/cabinet/12648558/13087513/1.jpg?fitin=720%3A720" alt="YSL ラブシャイン リップスティック" loading="lazy"></span>
   <span class="roomchip">ローズの小部屋</span>
@@ -571,7 +577,7 @@ footer.site .fchar{
 </div>
 <div class="shelf-group">
 <div class="shelf-ghead"><img class="gface" src="assets/mascot-hero.webp" alt="" aria-hidden="true"><span class="plaque lav"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>ベースメイク</span></div>
-<div class="rail">
+<div class="sgrid">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad49ec6.2836f834.5ad49ec7.aeabec59/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftirtir%2F444-468_1%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/tirtir/cabinet/13895328/14388232/makeup_06.jpg?_ex=250x250&s=0&r=1" alt="TIRTIR レッドクッション" loading="lazy"></span>
   <span class="roomchip">ゆめいろ文庫</span>
@@ -600,7 +606,7 @@ footer.site .fchar{
 </div>
 <div class="shelf-group">
 <div class="shelf-ghead"><img class="gface" src="assets/companion-fairy.webp" alt="" aria-hidden="true"><span class="plaque mint"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>スキンケア</span></div>
-<div class="rail">
+<div class="sgrid">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4acf3.5f8ee722.5ad4acf6.5db0a886/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanuajapan%2Fanua00023%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/anuajapan/cabinet/anua00023/anua00023_renew/dokudami_toner_op.jpg?_ex=200x200&s=0&r=1" alt="Anua ドクダミ77 トナー" loading="lazy"></span>
   <span class="roomchip">ミントの温室</span>
@@ -629,7 +635,7 @@ footer.site .fchar{
 </div>
 <div class="shelf-group">
 <div class="shelf-ghead"><img class="gface" src="assets/companion-new.webp" alt="" aria-hidden="true"><span class="plaque honey"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>セルフタンニング＆ボディ</span></div>
-<div class="rail">
+<div class="sgrid">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad48aa6.e2890957.5ad48aa7.4d4eaaa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproteinusa%2Fzy-11502%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/proteinusa/cabinet/item/zy_10001-12000/zy-11502.jpg?downsize=*:290" alt="Jergens タンニングムース" loading="lazy"></span>
   <span class="roomchip">はちみつの窓</span>
@@ -658,7 +664,7 @@ footer.site .fchar{
 </div>
 <div class="shelf-group">
 <div class="shelf-ghead"><img class="gface" src="assets/companion-fairy.webp" alt="" aria-hidden="true"><span class="plaque sky"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>フレグランス</span></div>
-<div class="rail">
+<div class="sgrid">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4b928.28499353.5ad4b929.36fc7169/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frush-mall%2Flelabo-004%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/rush-mall/cabinet/image15/lelabo-004_s1.jpg?downsize=350:*" alt="Le Labo Another 13" loading="lazy"></span>
   <span class="roomchip">そらの郵便箱</span>
@@ -687,7 +693,7 @@ footer.site .fchar{
 </div>
 <div class="shelf-group">
 <div class="shelf-ghead"><img class="gface" src="assets/mascot-guide.webp" alt="" aria-hidden="true"><span class="plaque peach"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>ヘアケア</span></div>
-<div class="rail">
+<div class="sgrid">
 <a class="card mini" href="https://hb.afl.rakuten.co.jp/ichiba/5ad4cc1b.4dcb8c18.5ad4cc1c.7d4b6183/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautifulnet-nagoya%2Fopx-03%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">
   <span class="thumb"><img src="https://tshop.r10s.jp/beautifulnet-nagoya/cabinet/07543781/imgrc0091480620.jpg?_ex=200x200&s=0&r=1" alt="Olaplex No.3" loading="lazy"></span>
   <span class="roomchip">つぎのおたのしみ</span>
