@@ -395,7 +395,7 @@ footer.site .fchar{
 }
 
 /* ===== top product shelf + room tile (added 2026-12-13) ===== */
-.shelf-sec{position:relative;padding:28px 0 30px;background-image:var(--spark),linear-gradient(180deg,#ece4fc 0%,#fdeef4 30%,#fdeef4 68%,#ece4fc 100%);background-size:150px 150px,100% 100%}
+.shelf-sec{position:relative;padding:28px 0 78px;background-image:var(--spark),linear-gradient(180deg,#ece4fc 0%,#fdeef4 30%,#fdeef4 68%,#ece4fc 100%);background-size:150px 150px,100% 100%}
 .shelf-head{display:flex;align-items:center;gap:13px;padding:2px 0 14px}
 .shelf-face{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:3px solid #fff;box-shadow:0 6px 14px rgba(190,130,40,.30),0 0 0 3px var(--gold-soft)}
 .shelf-main{min-width:0}
@@ -555,35 +555,7 @@ footer.site .fchar{
 <button type="button" class="shelf-open-btn" id="shelf-toggle" aria-expanded="false" aria-controls="shelf"><svg class="dia" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l5 5-9 11L3 9z" fill="currentColor" opacity=".5"/><path d="M3 9h18M8 4l4 5 4-5M8 9l4 11 4-11" fill="none" stroke="#ffffff" stroke-width="1.1"/></svg>商品をぜんぶ見る</button>
 </div>
 
-<!-- ② SECTION WORLD 3 (mint garden): おたのしみガーデン — explore tiles, moved up under the hero; each tile is an entrance to its room -->
-<section class="sec world-mint" id="explore">
-<div class="in"><div class="world-head">
-<img class="world-guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400">
-<div class="world-main">
-<h2 class="world-name">おたのしみガーデン</h2>
-<div class="world-subline"><span class="sec-badge">もっと探検</span><span class="sec-head-sub">特集タイル（仮）</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.5 3 8l4.8 3.6L12 5.5l4.2 6.1L21 8l-1 8.5z"/><path d="M4.5 20h15"/></svg>SPECIAL</span></div>
-<span class="bubble">つぎのおたのしみ、探しにいこ♪</span>
-</div>
-</div></div>
-<div class="trail" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg></div>
-<div class="tiles">
-<!-- ROOM TILE: ローズの小部屋 (lip) — watercolor painting of a stone cottage with the lipstick bunny painted in -->
-<a class="tile t1" href="room-rose/" data-slot="tile-01"><img class="art" src="assets/house-rose.webp" alt="石造りの家とリップうさぎの水彩画"><span class="cap">ローズの小部屋<small>リップ</small></span></a>
-<!-- ROOM TILE: ゆめいろ文庫 (base makeup) — watercolor painting of a stone cottage with the v2 bunny painted in -->
-<a class="tile t2" href="room-yumeiro/" data-slot="tile-02"><img class="art" src="assets/house-yumeiro.webp" alt="石造りの家とうさぎの水彩画"><span class="cap">ゆめいろ文庫<small>ベースメイク</small></span></a>
-<!-- ROOM TILE: ミントの温室 (skin care) — watercolor painting of a stone cottage with the fairy painted in -->
-<a class="tile t3" href="room-mint/" data-slot="tile-03"><img class="art" src="assets/house-mint.webp" alt="石造りの家と妖精の水彩画"><span class="cap">ミントの温室<small>スキンケア</small></span></a>
-<!-- ROOM TILE: はちみつの窓 (self tan) — watercolor painting of a stone cottage with the teacup kitten painted in -->
-<a class="tile t4" href="room-honey/" data-slot="tile-04"><img class="art" src="assets/house-honey.webp" alt="石造りの家と子猫の水彩画"><span class="cap">はちみつの窓<small>セルフタンニング</small></span></a>
-<!-- ROOM TILE: そらの郵便箱 (fragrance) — watercolor painting of a stone cottage with the fairy painted in -->
-<a class="tile t5" href="room-sora/" data-slot="tile-05"><img class="art" src="assets/house-sora.webp" alt="石造りの家と妖精の水彩画"><span class="cap">そらの郵便箱<small>フレグランス</small></span></a>
-<!-- ROOM TILE: つぎのおたのしみ (hair care) — watercolor painting of a stone cottage with the v2 guide bunny painted in -->
-<a class="tile t6" href="room-hair/" data-slot="tile-06"><img class="art" src="assets/house-hair.webp" alt="石造りの家と案内役うさぎの水彩画"><span class="cap">つぎのおたのしみ<small>ヘアケア</small></span></a>
-</div>
-<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ece4fc"/></svg>
-</section>
-
-<!-- TOP SHELF: every product on the page, grouped by category (added 2026-12-13). Collapsed until the top button opens it. -->
+<!-- TOP SHELF: every product on the page, grouped by category (added 2026-12-13). Moved above the garden 2026-12-13. Collapsed until the top button opens it. -->
 <div class="shelf-sec" id="shelf" hidden>
 <div class="in"><div class="shelf-head">
 <img class="shelf-face" src="assets/mascot-guide.webp" alt="" aria-hidden="true">
@@ -776,7 +748,36 @@ footer.site .fchar{
   <span class="price">12,099円 (税込)</span>
 </a>
 </div>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#e6f8ef"/></svg>
 </div></div>
+
+<!-- ③ SECTION WORLD 3 (mint garden): おたのしみガーデン — explore tiles, sits under the product shelf; each tile is an entrance to its room -->
+<section class="sec world-mint" id="explore">
+<div class="in"><div class="world-head">
+<img class="world-guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400">
+<div class="world-main">
+<h2 class="world-name">おたのしみガーデン</h2>
+<div class="world-subline"><span class="sec-badge">もっと探検</span><span class="sec-head-sub">特集タイル（仮）</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.5 3 8l4.8 3.6L12 5.5l4.2 6.1L21 8l-1 8.5z"/><path d="M4.5 20h15"/></svg>SPECIAL</span></div>
+<span class="bubble">つぎのおたのしみ、探しにいこ♪</span>
+</div>
+</div></div>
+<div class="trail" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg></div>
+<div class="tiles">
+<!-- ROOM TILE: ローズの小部屋 (lip) — watercolor painting of a stone cottage with the lipstick bunny painted in -->
+<a class="tile t1" href="room-rose/" data-slot="tile-01"><img class="art" src="assets/house-rose.webp" alt="石造りの家とリップうさぎの水彩画"><span class="cap">ローズの小部屋<small>リップ</small></span></a>
+<!-- ROOM TILE: ゆめいろ文庫 (base makeup) — watercolor painting of a stone cottage with the v2 bunny painted in -->
+<a class="tile t2" href="room-yumeiro/" data-slot="tile-02"><img class="art" src="assets/house-yumeiro.webp" alt="石造りの家とうさぎの水彩画"><span class="cap">ゆめいろ文庫<small>ベースメイク</small></span></a>
+<!-- ROOM TILE: ミントの温室 (skin care) — watercolor painting of a stone cottage with the fairy painted in -->
+<a class="tile t3" href="room-mint/" data-slot="tile-03"><img class="art" src="assets/house-mint.webp" alt="石造りの家と妖精の水彩画"><span class="cap">ミントの温室<small>スキンケア</small></span></a>
+<!-- ROOM TILE: はちみつの窓 (self tan) — watercolor painting of a stone cottage with the teacup kitten painted in -->
+<a class="tile t4" href="room-honey/" data-slot="tile-04"><img class="art" src="assets/house-honey.webp" alt="石造りの家と子猫の水彩画"><span class="cap">はちみつの窓<small>セルフタンニング</small></span></a>
+<!-- ROOM TILE: そらの郵便箱 (fragrance) — watercolor painting of a stone cottage with the fairy painted in -->
+<a class="tile t5" href="room-sora/" data-slot="tile-05"><img class="art" src="assets/house-sora.webp" alt="石造りの家と妖精の水彩画"><span class="cap">そらの郵便箱<small>フレグランス</small></span></a>
+<!-- ROOM TILE: つぎのおたのしみ (hair care) — watercolor painting of a stone cottage with the v2 guide bunny painted in -->
+<a class="tile t6" href="room-hair/" data-slot="tile-06"><img class="art" src="assets/house-hair.webp" alt="石造りの家と案内役うさぎの水彩画"><span class="cap">つぎのおたのしみ<small>ヘアケア</small></span></a>
+</div>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ece4fc"/></svg>
+</section>
 </div>
 
 <!-- ② SECTION WORLD 1 (lavender): ゆめいろ ニューフェイス広場 — "New !" carousel -->
