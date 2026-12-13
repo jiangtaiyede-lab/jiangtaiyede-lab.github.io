@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>世界のビューティーバズのおすすめ｜動画で紹介したコスメまとめ</title>
+<meta name="description" content="YouTubeチャンネル「世界のビューティーバズ」で紹介したコスメをまとめたページです。">
+<style>
+:root{
+  --ink:#2b2430;
+  --pink:#f7a8c4;
+  --pink-soft:#fdeef4;
+  --pink-pale:#fbd3e3;
+  --pink-deep:#b03a68;
+  --gold:#d4a24e;
+  --gold-strong:#c1913a;
+  --gold-soft:#f3d489;
+  --gold-pale:#ffe9b8;
+  --gold-line:#ecd9ae;
+  --lav:#c9b8f0;
+  --lav-soft:#f1ecfd;
+  --mint:#a8dcc8;
+  --line:#f0dfba;
+  --radius:16px;
+  /* gold sparkle tile (decorative background layer, mascot's pink-and-gold world) */
+  --spark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cpath d='M36 22l3.4 13.6L53 39l-13.6 3.4L36 56l-3.4-13.6L19 39l13.6-3.4z' fill='%23d4a24e' fill-opacity='.20'/%3E%3Cpath d='M114 92l2.2 8.8 8.8 2.2-8.8 2.2-2.2 8.8-2.2-8.8-8.8-2.2 8.8-2.2z' fill='%23d4a24e' fill-opacity='.14'/%3E%3Ccircle cx='102' cy='30' r='2.2' fill='%23e3b356' fill-opacity='.22'/%3E%3Ccircle cx='60' cy='124' r='1.7' fill='%23e3b356' fill-opacity='.18'/%3E%3C/svg%3E");
+  --spark-w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cpath d='M36 22l3.4 13.6L53 39l-13.6 3.4L36 56l-3.4-13.6L19 39l13.6-3.4z' fill='%23ffffff' fill-opacity='.55'/%3E%3Cpath d='M114 92l2.2 8.8 8.8 2.2-8.8 2.2-2.2 8.8-2.2-8.8-8.8-2.2 8.8-2.2z' fill='%23ffe9b8' fill-opacity='.5'/%3E%3Ccircle cx='102' cy='30' r='2.2' fill='%23ffffff' fill-opacity='.5'/%3E%3Ccircle cx='60' cy='124' r='1.7' fill='%23ffe9b8' fill-opacity='.45'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+  color:var(--ink);
+  background-color:#fff7fa;
+  background-image:var(--spark),linear-gradient(180deg,#fff6f9 0%,#fdeef4 46%,#fdf4e3 100%);
+  background-size:150px 150px,100% 100%;
+  background-attachment:fixed;
+  -webkit-text-size-adjust:100%;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.in{max-width:1080px;margin:0 auto;padding:0 16px}
+
+/* ---- slim header ---- */
+header.site{border-bottom:1px solid var(--line);background:rgba(255,251,252,.88)}
+header.site .in{display:flex;align-items:center;justify-content:space-between;height:52px}
+.brand{display:flex;align-items:center;gap:9px}
+.brand .face{
+  width:36px;height:36px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid var(--gold-soft);box-shadow:0 2px 6px rgba(212,162,78,.35);
+}
+.logo{font-weight:900;font-size:17px;letter-spacing:.02em}
+.logo span{color:#e2689a;font-size:12px;margin-left:6px;font-weight:700}
+header.site nav a{font-size:12.5px;font-weight:700;margin-left:14px;color:#6b5f72}
+
+/* ---- ① hero band (original decorative visual, no third-party IP) ---- */
+.hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 30%, rgba(255,255,255,.85) 0 4px, transparent 5px),
+    radial-gradient(circle at 84% 22%, rgba(255,224,150,.95) 0 3px, transparent 4px),
+    radial-gradient(circle at 68% 74%, rgba(255,255,255,.7) 0 3px, transparent 4px),
+    radial-gradient(circle at 30% 82%, rgba(255,224,150,.9) 0 2.5px, transparent 3.5px),
+    linear-gradient(120deg,#ffd9e8 0%,#f7a8c4 42%,#f0bd60 88%,#e8b45a 125%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:var(--spark-w);background-size:150px 150px;opacity:.55;
+}
+.hero .in{position:relative;padding:44px 16px 40px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}
+.hero-text{text-align:center}
+.hero-mascot{
+  width:min(62vw,230px);height:auto;border-radius:22px;
+  border:4px solid var(--gold-pale);
+  box-shadow:0 8px 24px rgba(190,130,40,.35);
+}
+@media(min-width:720px){.hero-mascot{width:270px}}
+.hero .kicker{
+  display:inline-block;background:#fff;color:#e2689a;font-weight:900;font-size:12px;
+  padding:5px 14px;border-radius:999px;letter-spacing:.14em;
+  border:1.5px solid var(--gold-soft);
+}
+.hero h1{margin:14px 0 6px;font-size:30px;line-height:1.3;color:#fff;text-shadow:0 2px 10px rgba(178,84,140,.35)}
+.hero p{margin:0;color:#fff;font-size:14px;font-weight:700;text-shadow:0 1px 6px rgba(178,84,140,.35)}
+
+/* ---- section heading with badge-style label ---- */
+.sec{
+  padding:26px 0 4px;
+  background-image:var(--spark),linear-gradient(180deg,#fdeef4 0%,#fdeef4 72%,#fdf0dc 100%);
+  background-size:150px 150px,100% 100%;
+}
+.sec-head{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.sec-badge{
+  display:inline-block;background:linear-gradient(135deg,#f3d489,#dfae56);color:#5a3c07;font-weight:900;font-size:14px;
+  padding:6px 14px;border-radius:999px;letter-spacing:.04em;
+  border:1.5px solid var(--gold-strong);
+}
+.sec-badge.pink{background:var(--pink-pale);color:var(--pink-deep);border-color:var(--gold)}
+.sec-badge.lav{background:linear-gradient(135deg,#f3d489,#dfae56);color:#5a3c07;border-color:var(--gold-strong)}
+.sec-head .sub{font-size:12px;color:#8a7f92;font-weight:700}
+.sec-head img.guide{
+  width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid var(--gold-soft);box-shadow:0 2px 8px rgba(212,162,78,.35);
+}
+
+/* ---- ②④ product carousel ---- */
+.rail{
+  display:flex;gap:12px;overflow-x:auto;padding:2px 16px 14px;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  max-width:1080px;margin:0 auto;
+}
+.rail::-webkit-scrollbar{height:6px}
+.rail::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}
+.card{
+  flex:0 0 42vw;max-width:190px;scroll-snap-align:start;
+  background:#fff;border:1px solid var(--gold-line);border-radius:var(--radius);
+  box-shadow:0 3px 10px rgba(212,162,78,.16);
+  padding:8px 8px 10px;display:block;
+}
+@media(min-width:720px){.card{flex-basis:180px}}
+.card .thumb{
+  position:relative;display:block;aspect-ratio:1/1;border-radius:12px;
+  background:linear-gradient(150deg,#fffaf0,#fdf3f7);
+  border:1px dashed #e8cf9e;
+}
+.card .thumb .ph{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  color:#b3a4ba;font-size:12px;font-weight:700;
+}
+.card .badge{
+  position:absolute;top:8px;left:8px;z-index:1;
+  background:var(--pink-pale);color:var(--pink-deep);font-size:11px;font-weight:900;
+  padding:3px 9px;border-radius:999px;letter-spacing:.03em;
+  border:1px solid var(--gold);
+}
+.card .badge.lav{background:linear-gradient(135deg,#f3d489,#dfae56);color:#5a3c07;border-color:var(--gold-strong)}
+.card .tag{display:block;margin:8px 2px 0;font-size:11px;color:#a08fa8;font-weight:700}
+.card .name{
+  display:block;margin:2px 2px 0;font-size:13.5px;font-weight:700;line-height:1.45;
+  min-height:2.9em;
+}
+.card .price{display:block;margin:2px 2px 0;font-size:13px;font-weight:900}
+.card .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:12px}
+
+/* ---- product detail panel (under the pickup carousel) ---- */
+.detail{max-width:1080px;margin:20px auto 0;padding:0 16px}
+.detail-panel{
+  background:#fff;border:1px solid var(--gold-line);border-radius:var(--radius);
+  box-shadow:0 3px 10px rgba(212,162,78,.16);padding:16px 18px 18px;
+}
+.detail-head{display:flex;align-items:center;gap:10px;margin:0 0 8px}
+.detail-head img.guide{
+  width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid var(--gold-soft);box-shadow:0 2px 8px rgba(212,162,78,.35);
+}
+.detail-head h3{margin:0;font-size:16px;font-weight:900}
+.detail p{margin:0;font-size:13.5px;line-height:1.8}
+.detail .spec{margin:10px 0 0;padding:0;list-style:none;font-size:12.5px;line-height:1.9;color:#57495e}
+.detail .buy{display:inline-block;margin-top:12px;font-size:13.5px;font-weight:900;color:var(--pink-deep);text-decoration:underline}
+
+/* ---- ③ feature banner band (original decorative visual) ---- */
+.feature{
+  margin:26px 0 0;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 30%, rgba(255,255,255,.85) 0 4px, transparent 5px),
+    radial-gradient(circle at 16% 70%, rgba(255,235,180,.9) 0 3px, transparent 4px),
+    linear-gradient(115deg,#fdeef4 0%,#f7a8c4 45%,#f0bd60 110%);
+}
+.feature .in{padding:30px 16px;text-align:center}
+.feature .f-chars{display:flex;justify-content:center;align-items:center;gap:14px;margin:0 auto 12px}
+.feature img.motif{
+  width:104px;height:104px;margin:0;border-radius:20px;
+  border:3px solid var(--gold-pale);
+  box-shadow:0 6px 18px rgba(190,130,40,.30);
+}
+.feature img.fairy{
+  width:104px;height:104px;border-radius:20px;object-fit:cover;
+  border:3px solid var(--gold-pale);
+  box-shadow:0 6px 18px rgba(190,130,40,.30);
+}
+.feature .f-title{font-size:20px;font-weight:900;color:#fff;text-shadow:0 2px 8px rgba(178,84,140,.35);margin:0 0 6px}
+.feature .f-sub{font-size:13px;font-weight:700;color:#fff;text-shadow:0 1px 5px rgba(178,84,140,.35);margin:0}
+
+/* ---- ⑤ explore tiles ---- */
+.tiles{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
+  max-width:1080px;margin:0 auto;padding:0 16px 8px;
+}
+@media(max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{
+  aspect-ratio:1/1;border-radius:var(--radius);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:6px;text-align:center;padding:10px;
+  font-weight:900;font-size:14px;color:#fff;
+}
+.tile small{font-size:11px;font-weight:700;opacity:.9}
+.tile.t1{background:linear-gradient(150deg,#f7a8c4,#e2689a)}
+.tile.t2{background:linear-gradient(150deg,#c9b8f0,#8f76d6)}
+.tile.t3{background:linear-gradient(150deg,#a8dcc8,#5fae8d)}
+.tile.t4{background:linear-gradient(150deg,#f9cf8f,#eda93f)}
+.tile.t5{background:linear-gradient(150deg,#9ec9f0,#5f97d6)}
+.tile.t6{background:linear-gradient(150deg,#f0a8a8,#d65f5f)}
+
+/* ---- nexts / YouTube link-back ---- */
+.nexts{max-width:1080px;margin:26px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:10px}
+.nexts a{
+  display:inline-block;border:1.5px solid var(--gold);border-radius:999px;
+  padding:8px 18px;font-size:13px;font-weight:900;background:#fff;
+}
+.nexts a.yt{background:#ff0033;border-color:#ff0033;color:#fff}
+
+/* ---- source note / disclosure ---- */
+.src,.disc{max-width:1080px;margin:14px auto 0;padding:0 16px;font-size:11.5px;line-height:1.7;color:#8a7f92}
+.disc{margin-bottom:22px}
+
+/* ---- ⑥ footer ---- */
+footer.site{border-top:1px solid var(--line);margin-top:8px}
+footer.site .in{padding:18px 16px 26px;font-size:12px;line-height:1.8;color:#6b5f72;display:flex;gap:10px;align-items:flex-start}
+footer.site .face{
+  width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid var(--gold-soft);box-shadow:0 2px 6px rgba(212,162,78,.35);
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FXZPJWXX71');
+</script>
+</head>
+<body>
+<header class="site"><div class="in">
+<div class="brand"><img class="face" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><a class="logo" href="./">世界のビューティーバズ<span>のおすすめ</span></a></div>
+<nav><a href="#new">新着</a><a href="#pickup">動画で紹介</a><a href="#explore">特集</a></nav>
+</div></header>
+<main>
+
+<!-- ① HERO: full-width seasonal-style banner band.
+     CSS gradient background + the channel's official guide mascot (v2, our own
+     character — no third-party characters/logos/IP).
+     Swap the gradient/kicker copy per season when real content lands. -->
+<div class="hero"><div class="in">
+<div class="hero-text">
+<span class="kicker">BEAUTY BUZZ</span>
+<h1>世界のビューティーバズ</h1>
+<p>動画で紹介したコスメ、ここにまとめています</p>
+</div>
+<img class="hero-mascot" src="assets/mascot-hero.webp" alt="世界のビューティーバズの案内役うさぎ" width="800" height="800">
+</div></div>
+
+<!-- ② CAROUSEL SECTION 1: status-badge group "New !" — product slots new-01..new-08 -->
+<section class="sec" id="new">
+<div class="in"><h2 class="sec-head"><img class="guide" src="assets/companion-new.webp" alt="案内役のティーカップの子猫" width="400" height="400"><span class="sec-badge pink">New !</span><span class="sub">新しく紹介したコスメ</span></h2></div>
+<div class="rail">
+
+<!-- PRODUCT CARD: medicube AGE-R ブースタープロ (facts verified on the official Rakuten store page, 2026-12-13) -->
+<a class="card" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fboosterpro_copy%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" data-slot="new-01">
+  <span class="thumb"><span class="badge">New !</span><img src="https://shop.r10s.jp/apr-japan/cabinet/13718562/imgrc0148718868.jpg" alt="medicube AGE-R ブースタープロ（ピンク・ブラック・ゆずの3色）" loading="lazy"></span>
+  <span class="tag">medicube／メディキューブ</span>
+  <span class="name">AGE-R ブースタープロ</span>
+  <span class="price">24,750円 (税込)</span>
+</a>
+<!-- Slots new-02..new-08: placeholder cards removed for launch (2026-12-13); restore a slot here as each new product is verified and added. -->
+
+</div>
+</section>
+
+<!-- ③ FEATURE BANNER: full-width band between carousels (our own decorative visual).
+     Content slot: seasonal feature / channel push. Text is ours, minimal. -->
+<div class="feature"><div class="in">
+<div class="f-chars">
+<img class="motif" src="assets/motif-perfume.png" alt="香水瓶のモチーフイラスト" width="600" height="600">
+<img class="fairy" src="assets/companion-fairy.webp" alt="案内役の香水の妖精" width="400" height="400">
+</div>
+<p class="f-title">特集バナー（仮）</p>
+<p class="f-sub">季節のおすすめや人気の動画をここで紹介します</p>
+</div></div>
+
+<!-- ④ CAROUSEL SECTION 2: status-badge group "動画で紹介 !" — product slots pickup-01..pickup-08 -->
+<section class="sec" id="pickup">
+<div class="in"><h2 class="sec-head"><img class="guide" src="assets/companion-pickup.webp" alt="案内役のリップ持ちうさぎ" width="400" height="400"><span class="sec-badge lav">動画で紹介 !</span><span class="sub">動画で登場したコスメ</span></h2></div>
+<div class="rail">
+
+<!-- PRODUCT CARD: medicube AGE-R ブースタープロ (facts verified on the official Rakuten store page, 2026-12-13) -->
+<a class="card" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fboosterpro_copy%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" data-slot="pickup-01">
+  <span class="thumb"><span class="badge lav">動画で紹介</span><img src="https://shop.r10s.jp/apr-japan/cabinet/13718562/imgrc0148718868.jpg" alt="medicube AGE-R ブースタープロ（ピンク・ブラック・ゆずの3色）" loading="lazy"></span>
+  <span class="tag">medicube／メディキューブ</span>
+  <span class="name">AGE-R ブースタープロ</span>
+  <span class="price">24,750円 (税込)</span>
+</a>
+<!-- Slots pickup-02..pickup-08: placeholder cards removed for launch (2026-12-13); restore a slot here as each new product is verified and added. -->
+
+</div>
+</section>
+
+<!-- PRODUCT DETAIL: medicube AGE-R ブースタープロ — description written from facts on the official store page (verified 2026-12-13). No maker percentage claims, no coupon mention (store coupon banner was expired at check time). -->
+<div class="detail"><div class="detail-panel">
+<div class="detail-head"><img class="guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><h3>AGE-R ブースタープロのこと</h3></div>
+<p>海外の美容クリエイターたちが、同じ1台を続けて試して検証している美顔器です。韓国のコスメブランド medicube（メディキューブ）のAGE-Rシリーズの1台で、モードは4つあります。ブースターモードは乾燥した肌の角質層まで水分を補給し、MCモードは微細振動で肌の引き締めをサポート。ダーマショットモードは表情筋を刺激してフェイシャルケアをし、エアショットモードは毛穴に働きかけてキメのケアをします。強さは5段階から選べます。メーカーの目安では、エアショットモードは週2〜3回、そのほかのモードは毎日使うペースです。</p>
+<ul class="spec">
+<li>・カラー：ピンク／ブラック／ゆず（全色同価格）</li>
+<li>・価格：24,750円 (税込)・送料無料</li>
+<li>・特典：グルタチオンアンプル付き</li>
+<li>・充電：USB-C（入力 DC 5V 2A）</li>
+<li>・原産国：韓国</li>
+</ul>
+<a class="buy" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fboosterpro_copy%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored">楽天市場で価格と在庫を見る</a>
+</div></div>
+
+<!-- ⑤ EXPLORE TILES: square tile group (specimen's 特集タイル form) — tile slots tile-01..tile-06 -->
+<section class="sec" id="explore">
+<div class="in"><h2 class="sec-head"><img class="guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><span class="sec-badge">もっと探検</span><span class="sub">特集タイル（仮）</span></h2></div>
+<div class="tiles">
+<!-- PLACEHOLDER TILE -->
+<a class="tile t1" href="#" data-slot="tile-01">特集（仮）<small>タイル 1</small></a>
+<!-- PLACEHOLDER TILE -->
+<a class="tile t2" href="#" data-slot="tile-02">特集（仮）<small>タイル 2</small></a>
+<!-- PLACEHOLDER TILE -->
+<a class="tile t3" href="#" data-slot="tile-03">特集（仮）<small>タイル 3</small></a>
+<!-- PLACEHOLDER TILE -->
+<a class="tile t4" href="#" data-slot="tile-04">特集（仮）<small>タイル 4</small></a>
+<!-- PLACEHOLDER TILE -->
+<a class="tile t5" href="#" data-slot="tile-05">特集（仮）<small>タイル 5</small></a>
+<!-- PLACEHOLDER TILE -->
+<a class="tile t6" href="#" data-slot="tile-06">特集（仮）<small>タイル 6</small></a>
+</div>
+</section>
+
+<!-- YouTube link-back: channel URL confirmed 2026-12-13 (same "YouTubeを見る" button form as the venom / animals pages). -->
+<div class="nexts">
+<a class="yt" href="https://www.youtube.com/@sekai_beauty_buzz" target="_blank" rel="noopener">YouTubeを見る</a>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfX88EittCc6l8vhgrU-jpguEhygrie0blCkKROiZt-p6ni0Q/viewform" target="_blank" rel="noopener">お仕事のご依頼（フォーム）</a>
+<a href="#new">「新着」の節へ戻る →</a>
+<a href="#pickup">「動画で紹介」の節へ戻る →</a>
+</div>
+
+<p class="src">出典：価格・在庫・送料は楽天市場の各販売ページの表示（2026年12月13日確認）。商品の仕様は、各メーカーおよび販売ページの表示に基づきます。内容は今後変わることがあります。購入の前には、最新の販売ページを確認してください。</p>
+<p class="disc">※このページにはアフィリエイト広告が含まれます（楽天アフィリエイト）。このページの商品リンクは、楽天アフィリエイトの提携リンクです。YouTubeチャンネルへのリンクは通常リンクです。</p>
+
+</main>
+<!-- ⑥ FOOTER (house form, same as venom / animals pages) -->
+<footer class="site"><div class="in"><img class="face" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><div>世界のビューティーバズのおすすめ｜YouTubeチャンネル「世界のビューティーバズ」の連動ページです。価格・在庫は各販売ページでご確認ください。<br><a href="#new">新着</a>｜<a href="#pickup">動画で紹介</a>｜<a href="#explore">特集</a></div></div></footer>
+<script>
+/* GA4 affiliate_click measurement (2026-12-12) */
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':null);
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
+</body>
+</html>
