@@ -17,11 +17,13 @@
   --gold-soft:#f3d489;
   --gold-pale:#ffe9b8;
   --gold-line:#ecd9ae;
-  --lav:#c9b8f0;
-  --lav-soft:#f1ecfd;
-  --mint:#a8dcc8;
   --line:#f0dfba;
   --radius:16px;
+  /* section worlds */
+  --lav1:#ece4fc; --lav2:#e2d5fa; --lav-deep:#6a4fc4; --lav-ring:#c9b8f0;
+  --coral1:#ffe9e1; --coral2:#ffd2bf; --coral-deep:#bf4e30; --coral-ring:#ffb59f;
+  --mint1:#e6f8ef; --mint2:#cdf0dd; --mint-deep:#1e7a55; --mint-ring:#a8dcc8;
+  --cream1:#fdf6ec;
   /* gold sparkle tile (decorative background layer, mascot's pink-and-gold world) */
   --spark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cpath d='M36 22l3.4 13.6L53 39l-13.6 3.4L36 56l-3.4-13.6L19 39l13.6-3.4z' fill='%23d4a24e' fill-opacity='.20'/%3E%3Cpath d='M114 92l2.2 8.8 8.8 2.2-8.8 2.2-2.2 8.8-2.2-8.8-8.8-2.2 8.8-2.2z' fill='%23d4a24e' fill-opacity='.14'/%3E%3Ccircle cx='102' cy='30' r='2.2' fill='%23e3b356' fill-opacity='.22'/%3E%3Ccircle cx='60' cy='124' r='1.7' fill='%23e3b356' fill-opacity='.18'/%3E%3C/svg%3E");
   --spark-w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cpath d='M36 22l3.4 13.6L53 39l-13.6 3.4L36 56l-3.4-13.6L19 39l13.6-3.4z' fill='%23ffffff' fill-opacity='.55'/%3E%3Cpath d='M114 92l2.2 8.8 8.8 2.2-8.8 2.2-2.2 8.8-2.2-8.8-8.8-2.2 8.8-2.2z' fill='%23ffe9b8' fill-opacity='.5'/%3E%3Ccircle cx='102' cy='30' r='2.2' fill='%23ffffff' fill-opacity='.5'/%3E%3Ccircle cx='60' cy='124' r='1.7' fill='%23ffe9b8' fill-opacity='.45'/%3E%3C/svg%3E");
@@ -53,7 +55,23 @@ header.site .in{display:flex;align-items:center;justify-content:space-between;he
 .logo span{color:#e2689a;font-size:12px;margin-left:6px;font-weight:700}
 header.site nav a{font-size:12.5px;font-weight:700;margin-left:14px;color:#6b5f72}
 
-/* ---- ① hero band (original decorative visual, no third-party IP) ---- */
+/* ---- speech bubbles (mascot voices) ---- */
+.bubble{
+  position:relative;display:inline-block;background:#fff;color:var(--ink);
+  font-size:12.5px;font-weight:800;line-height:1.55;padding:8px 13px;border-radius:14px;
+  border:2px solid var(--gold-soft);box-shadow:0 3px 8px rgba(212,162,78,.25);
+}
+.bubble::before{
+  content:"";position:absolute;left:-9px;top:50%;transform:translateY(-50%);
+  border:6px solid transparent;border-right-color:var(--gold-soft);border-left:0;
+}
+.bubble::after{
+  content:"";position:absolute;left:-5px;top:50%;transform:translateY(-50%);
+  border:5px solid transparent;border-right-color:#fff;border-left:0;
+}
+.bubble.big{font-size:14px;line-height:1.65;padding:12px 16px;border-radius:18px;border-width:2.5px}
+
+/* ---- ① HERO: entrance scene — the cast welcomes you through the arch ---- */
 .hero{
   position:relative;
   overflow:hidden;
@@ -68,73 +86,156 @@ header.site nav a{font-size:12.5px;font-weight:700;margin-left:14px;color:#6b5f7
   content:"";position:absolute;inset:0;pointer-events:none;
   background-image:var(--spark-w);background-size:150px 150px;opacity:.55;
 }
-.hero .in{position:relative;padding:44px 16px 40px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}
-.hero-text{text-align:center}
-.hero-mascot{
-  width:min(62vw,230px);height:auto;border-radius:22px;
-  border:4px solid var(--gold-pale);
-  box-shadow:0 8px 24px rgba(190,130,40,.35);
+.hero .in{
+  position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;
+  padding:48px 16px 92px;
 }
-@media(min-width:720px){.hero-mascot{width:270px}}
+.hero-text{text-align:center}
 .hero .kicker{
-  display:inline-block;background:#fff;color:#e2689a;font-weight:900;font-size:12px;
-  padding:5px 14px;border-radius:999px;letter-spacing:.14em;
+  display:inline-block;background:#fff;color:#e2689a;font-weight:900;font-size:12.5px;
+  padding:6px 16px;border-radius:999px;letter-spacing:.14em;
   border:1.5px solid var(--gold-soft);
 }
-.hero h1{margin:14px 0 6px;font-size:30px;line-height:1.3;color:#fff;text-shadow:0 2px 10px rgba(178,84,140,.35)}
-.hero p{margin:0;color:#fff;font-size:14px;font-weight:700;text-shadow:0 1px 6px rgba(178,84,140,.35)}
-
-/* ---- section heading with badge-style label ---- */
-.sec{
-  padding:26px 0 4px;
-  background-image:var(--spark),linear-gradient(180deg,#fdeef4 0%,#fdeef4 72%,#fdf0dc 100%);
-  background-size:150px 150px,100% 100%;
+.hero h1{
+  margin:16px 0 8px;font-size:28px;line-height:1.28;color:#fff;font-weight:900;
+  text-shadow:0 3px 0 rgba(214,110,160,.45),0 6px 18px rgba(178,84,140,.35);
 }
-.sec-head{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.hero h1 .note{font-size:.62em;vertical-align:.18em;color:var(--gold-pale)}
+.hero p{margin:0;color:#fff;font-size:15px;font-weight:800;text-shadow:0 1px 6px rgba(178,84,140,.4)}
+/* the stage: arch doorway + the whole cast */
+.hero-stage{position:relative;width:min(86vw,330px);margin-top:68px;animation:floaty 5s ease-in-out infinite}
+.arch{
+  border-radius:190px 190px 30px 30px;overflow:hidden;
+  border:6px solid var(--gold-pale);
+  box-shadow:0 18px 38px rgba(150,80,130,.40),inset 0 0 0 3px rgba(255,255,255,.5);
+  background:linear-gradient(180deg,#f8cfe2,#eda3c6);
+}
+.hero-mascot{width:100%;height:auto;display:block}
+.cast{
+  position:absolute;z-index:3;border-radius:50%;object-fit:cover;
+  border:4px solid #fff;box-shadow:0 8px 18px rgba(150,80,130,.40);
+}
+.cast-kitten{width:82px;height:82px;left:-30px;bottom:16px;transform:rotate(-6deg)}
+.cast-bunny{width:82px;height:82px;right:-30px;bottom:44px;transform:rotate(6deg)}
+.cast-fairy{width:66px;height:66px;right:-16px;top:-30px;transform:rotate(8deg)}
+.hero-bubble{
+  position:absolute;top:-40px;left:-8px;z-index:4;max-width:255px;text-align:left;
+  font-size:16px;padding:12px 17px;border-radius:18px;transform:rotate(-3deg);
+}
+.hero-bubble::before{left:auto;right:44px;top:auto;bottom:-10px;transform:none;border:7px solid transparent;border-top-color:var(--gold-soft);border-bottom:0}
+.hero-bubble::after{left:auto;right:45px;top:auto;bottom:-6px;transform:none;border:6px solid transparent;border-top-color:#fff;border-bottom:0}
+.tw{
+  position:absolute;pointer-events:none;background-repeat:no-repeat;background-size:contain;z-index:2;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z' fill='%23fff3c4'/%3E%3C/svg%3E");
+  animation:twinkle 2.6s ease-in-out infinite;
+}
+.tw1{width:30px;height:30px;top:6%;left:-16px}
+.tw2{width:20px;height:20px;bottom:26%;right:-20px;animation-delay:1.3s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes twinkle{0%,100%{opacity:.3;transform:scale(.85) rotate(0deg)}50%{opacity:1;transform:scale(1.15) rotate(15deg)}}
+/* seasonal sticker (bigger) */
+.hero-season{
+  position:absolute;top:16px;right:16px;z-index:5;transform:rotate(6deg);
+  background:#fff;color:var(--pink-deep);font-size:13.5px;font-weight:900;
+  padding:10px 17px;border-radius:999px;border:2.5px solid var(--gold-soft);
+  box-shadow:0 5px 12px rgba(178,84,140,.32);
+}
+.hero-season::after{
+  content:"";position:absolute;inset:3px;border:1.5px dashed var(--pink);
+  border-radius:999px;pointer-events:none;
+}
+@media(min-width:720px){
+  .hero .in{flex-direction:row;justify-content:center;gap:52px;padding:56px 16px 110px}
+  .hero-text{text-align:left}
+  .hero h1{font-size:48px}
+  .hero-stage{width:350px;margin-top:26px}
+  .cast-kitten{width:96px;height:96px;left:-38px}
+  .cast-bunny{width:96px;height:96px;right:-38px}
+  .cast-fairy{width:78px;height:78px}
+}
+/* bold wave flowing out of a band into the next world */
+.wave-b{position:absolute;left:0;bottom:-1px;width:100%;height:46px;display:block;pointer-events:none;z-index:2}
+@media(min-width:720px){.wave-b{height:62px}}
+
+/* ---- section worlds ---- */
+.sec{position:relative;padding:6px 0 78px}
+.world-lav{background-image:var(--spark),linear-gradient(180deg,var(--lav1) 0%,var(--lav2) 62%,#e9defc 100%);background-size:150px 150px,100% 100%;--wdeep:var(--lav-deep);--wring:var(--lav-ring)}
+.world-coral{background-image:var(--spark),linear-gradient(180deg,var(--coral1) 0%,var(--coral2) 62%,#ffe3d6 100%);background-size:150px 150px,100% 100%;--wdeep:var(--coral-deep);--wring:var(--coral-ring)}
+.world-mint{background-image:var(--spark),linear-gradient(180deg,var(--mint1) 0%,var(--mint2) 62%,#e2f6ec 100%);background-size:150px 150px,100% 100%;--wdeep:var(--mint-deep);--wring:var(--mint-ring)}
+.world-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:30px 0 16px}
+.world-guide{
+  width:106px;height:106px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:4px solid #fff;
+  box-shadow:0 10px 22px rgba(90,60,140,.28),0 0 0 3.5px var(--wring);
+}
+@media(min-width:720px){.world-guide{width:128px;height:128px}}
+.world-main{min-width:0;flex:1 1 220px}
+.world-name{
+  margin:0;font-size:24px;font-weight:900;line-height:1.35;letter-spacing:.02em;
+  color:var(--wdeep);text-shadow:0 2px 0 rgba(255,255,255,.7);
+  word-break:keep-all;
+}
+@media(min-width:720px){.world-name{font-size:35px}}
+.world-subline{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:8px}
+.world-main .bubble{margin-top:11px}
 .sec-badge{
-  display:inline-block;background:linear-gradient(135deg,#f3d489,#dfae56);color:#5a3c07;font-weight:900;font-size:14px;
-  padding:6px 14px;border-radius:999px;letter-spacing:.04em;
-  border:1.5px solid var(--gold-strong);
+  display:inline-block;background:linear-gradient(135deg,#f3d489,#dfae56);color:#5a3c07;font-weight:900;font-size:15px;
+  padding:8px 17px;border-radius:999px;letter-spacing:.04em;
+  transform:rotate(-2.5deg);border:2px solid #fff;
+  box-shadow:0 0 0 1.5px var(--gold-strong),0 4px 10px rgba(120,70,20,.22);
+  outline:1.5px dashed rgba(255,255,255,.9);outline-offset:2px;
 }
-.sec-badge.pink{background:var(--pink-pale);color:var(--pink-deep);border-color:var(--gold)}
-.sec-badge.lav{background:linear-gradient(135deg,#f3d489,#dfae56);color:#5a3c07;border-color:var(--gold-strong)}
-.sec-head .sub{font-size:12px;color:#8a7f92;font-weight:700}
-.sec-head img.guide{
-  width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;
-  border:2px solid var(--gold-soft);box-shadow:0 2px 8px rgba(212,162,78,.35);
+.sec-badge.pink{background:var(--pink-pale);color:var(--pink-deep);box-shadow:0 0 0 1.5px var(--gold),0 4px 10px rgba(120,70,20,.22)}
+.sec-head-sub{font-size:12.5px;color:#6f6280;font-weight:700}
+.sec-en{display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:900;letter-spacing:.22em;color:var(--wdeep)}
+.sec-en svg{width:15px;height:15px;flex:0 0 auto}
+/* stage string-lights (pickup world) */
+.lights{
+  height:20px;max-width:1080px;margin:0 auto 4px;padding:0 16px;
+  background-image:
+    radial-gradient(circle at 50% 55%, #fff 2.6px, rgba(255,255,255,0) 3.6px),
+    radial-gradient(circle at 50% 55%, var(--gold) 2.2px, rgba(255,255,255,0) 3.2px);
+  background-size:48px 20px,48px 20px;background-position:0 0,24px 7px;background-repeat:repeat-x;
+  opacity:.85;
 }
 
-/* ---- ②④ product carousel ---- */
+/* ---- product carousel ---- */
 .rail{
-  display:flex;gap:12px;overflow-x:auto;padding:2px 16px 14px;
+  display:flex;gap:12px;overflow-x:auto;padding:4px 16px 14px;
   scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
   max-width:1080px;margin:0 auto;
 }
 .rail::-webkit-scrollbar{height:6px}
 .rail::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}
 .card{
-  flex:0 0 42vw;max-width:190px;scroll-snap-align:start;
+  flex:0 0 42vw;max-width:190px;scroll-snap-align:start;position:relative;
   background:#fff;border:1px solid var(--gold-line);border-radius:var(--radius);
   box-shadow:0 3px 10px rgba(212,162,78,.16);
   padding:8px 8px 10px;display:block;
+  transition:transform .25s ease,box-shadow .25s ease;
 }
 @media(min-width:720px){.card{flex-basis:180px}}
+.card:hover{transform:rotate(-1.5deg) translateY(-3px);box-shadow:0 8px 18px rgba(212,162,78,.30)}
+.card:active{transform:rotate(1.2deg) scale(.985)}
+.card::after{
+  content:"";position:absolute;top:2px;right:2px;width:20px;height:20px;z-index:3;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z' fill='%23d4a24e'/%3E%3C/svg%3E") center/contain no-repeat;
+  opacity:0;transform:scale(.4) rotate(-20deg);transition:opacity .25s ease,transform .25s ease;
+}
+.card:hover::after,.card:active::after{opacity:1;transform:scale(1) rotate(10deg)}
 .card .thumb{
   position:relative;display:block;aspect-ratio:1/1;border-radius:12px;
   background:linear-gradient(150deg,#fffaf0,#fdf3f7);
   border:1px dashed #e8cf9e;
 }
-.card .thumb .ph{
-  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-  color:#b3a4ba;font-size:12px;font-weight:700;
-}
 .card .badge{
   position:absolute;top:8px;left:8px;z-index:1;
-  background:var(--pink-pale);color:var(--pink-deep);font-size:11px;font-weight:900;
-  padding:3px 9px;border-radius:999px;letter-spacing:.03em;
-  border:1px solid var(--gold);
+  background:var(--pink-pale);color:var(--pink-deep);font-size:12px;font-weight:900;
+  padding:5px 12px;border-radius:999px;letter-spacing:.03em;
+  transform:rotate(-6deg);border:2px solid #fff;
+  box-shadow:0 0 0 1px var(--gold),0 3px 7px rgba(120,70,20,.28);
 }
-.card .badge.lav{background:linear-gradient(135deg,#f3d489,#dfae56);color:#5a3c07;border-color:var(--gold-strong)}
+.card .badge.lav{background:linear-gradient(135deg,#f3d489,#dfae56);color:#5a3c07;box-shadow:0 0 0 1px var(--gold-strong),0 3px 7px rgba(120,70,20,.28)}
 .card .tag{display:block;margin:8px 2px 0;font-size:11px;color:#a08fa8;font-weight:700}
 .card .name{
   display:block;margin:2px 2px 0;font-size:13.5px;font-weight:700;line-height:1.45;
@@ -142,70 +243,127 @@ header.site nav a{font-size:12.5px;font-weight:700;margin-left:14px;color:#6b5f7
 }
 .card .price{display:block;margin:2px 2px 0;font-size:13px;font-weight:900}
 .card .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:12px}
-
-/* ---- product detail panel (under the pickup carousel) ---- */
-.detail{max-width:1080px;margin:20px auto 0;padding:0 16px}
-.detail-panel{
-  background:#fff;border:1px solid var(--gold-line);border-radius:var(--radius);
-  box-shadow:0 3px 10px rgba(212,162,78,.16);padding:16px 18px 18px;
+.card .peek{
+  position:absolute;width:50px;height:50px;border-radius:50%;object-fit:cover;z-index:2;
+  right:-8px;bottom:70px;border:2px solid #fff;box-shadow:0 3px 8px rgba(120,70,20,.30);
+  transform:rotate(8deg);pointer-events:none;
 }
-.detail-head{display:flex;align-items:center;gap:10px;margin:0 0 8px}
-.detail-head img.guide{
-  width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;
-  border:2px solid var(--gold-soft);box-shadow:0 2px 8px rgba(212,162,78,.35);
-}
-.detail-head h3{margin:0;font-size:16px;font-weight:900}
-.detail p{margin:0;font-size:13.5px;line-height:1.8}
-.detail .spec{margin:10px 0 0;padding:0;list-style:none;font-size:12.5px;line-height:1.9;color:#57495e}
-.detail .buy{display:inline-block;margin-top:12px;font-size:13.5px;font-weight:900;color:var(--pink-deep);text-decoration:underline}
 
-/* ---- ③ feature banner band (original decorative visual) ---- */
+/* ---- feature stage band ---- */
 .feature{
-  margin:26px 0 0;overflow:hidden;
+  position:relative;overflow:hidden;padding:6px 0 84px;
   background:
     radial-gradient(circle at 88% 30%, rgba(255,255,255,.85) 0 4px, transparent 5px),
     radial-gradient(circle at 16% 70%, rgba(255,235,180,.9) 0 3px, transparent 4px),
     linear-gradient(115deg,#fdeef4 0%,#f7a8c4 45%,#f0bd60 110%);
+  box-shadow:inset 52px 0 38px -34px rgba(176,58,104,.55),inset -52px 0 38px -34px rgba(176,58,104,.55);
 }
-.feature .in{padding:30px 16px;text-align:center}
-.feature .f-chars{display:flex;justify-content:center;align-items:center;gap:14px;margin:0 auto 12px}
+.feature::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:22px;pointer-events:none;z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22' viewBox='0 0 44 22'%3E%3Cpath d='M0 0a22 22 0 0 1 44 0z' fill='%23ffe9b8' fill-opacity='.9'/%3E%3C/svg%3E");
+  background-repeat:repeat-x;background-size:44px 22px;
+}
+.feature .in{position:relative;z-index:2;padding:40px 16px 6px;text-align:center}
+.feature .f-chars{display:flex;justify-content:center;align-items:center;gap:14px;margin:0 auto 14px;flex-wrap:wrap}
 .feature img.motif{
-  width:104px;height:104px;margin:0;border-radius:20px;
+  width:108px;height:108px;margin:0;border-radius:22px;
   border:3px solid var(--gold-pale);
   box-shadow:0 6px 18px rgba(190,130,40,.30);
 }
 .feature img.fairy{
-  width:104px;height:104px;border-radius:20px;object-fit:cover;
+  width:108px;height:108px;border-radius:22px;object-fit:cover;
   border:3px solid var(--gold-pale);
   box-shadow:0 6px 18px rgba(190,130,40,.30);
 }
-.feature .f-title{font-size:20px;font-weight:900;color:#fff;text-shadow:0 2px 8px rgba(178,84,140,.35);margin:0 0 6px}
-.feature .f-sub{font-size:13px;font-weight:700;color:#fff;text-shadow:0 1px 5px rgba(178,84,140,.35);margin:0}
+.feature .f-dress{
+  display:inline-block;margin:0 0 14px;background:#fff;color:var(--pink-deep);
+  font-size:13.5px;font-weight:900;padding:8px 17px;border-radius:999px;
+  border:2px solid var(--gold-soft);box-shadow:0 3px 8px rgba(178,84,140,.25);
+  transform:rotate(-1.5deg);
+}
+.feature .f-title{font-size:25px;font-weight:900;color:#fff;text-shadow:0 2px 8px rgba(178,84,140,.35);margin:0 0 6px}
+.feature .f-sub{font-size:13.5px;font-weight:700;color:#fff;text-shadow:0 1px 5px rgba(178,84,140,.35);margin:0}
 
-/* ---- ⑤ explore tiles ---- */
+/* ---- product detail: character-guided scene ---- */
+.detailband{
+  position:relative;
+  background-image:var(--spark),linear-gradient(180deg,var(--cream1) 0%,#fbeed3 100%);
+  background-size:150px 150px,100% 100%;
+  padding:36px 0 84px;
+}
+.detail{max-width:1080px;margin:0 auto;padding:0 16px}
+.detail-panel{
+  background:#fff;border:2px solid var(--gold-line);border-radius:28px;
+  box-shadow:0 6px 18px rgba(212,162,78,.20);padding:20px 20px 22px;
+}
+.detail-head{display:flex;align-items:center;gap:12px;margin:0 0 6px}
+.detail-head img.guide{
+  width:56px;height:56px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2.5px solid var(--gold-soft);box-shadow:0 2px 8px rgba(212,162,78,.35);
+}
+.detail-head h3{margin:0;font-size:17.5px;font-weight:900}
+.intro-scene{display:flex;gap:15px;align-items:flex-start;margin:14px 0 16px}
+.intro-face{
+  width:88px;height:88px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:4px solid #fff;
+  box-shadow:0 8px 18px rgba(190,130,40,.30),0 0 0 3px var(--gold-soft);
+}
+@media(min-width:720px){.intro-face{width:118px;height:118px}}
+.intro-bubbles{display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-width:0}
+.detail p{margin:0;font-size:13.5px;line-height:1.8}
+.detail .spec{margin:10px 0 0;padding:0;list-style:none;font-size:12.5px;line-height:1.9;color:#57495e}
+.detail .buy{
+  display:inline-block;margin-top:14px;font-size:14px;font-weight:900;color:#fff;
+  background:linear-gradient(135deg,#f7a8c4,#e2689a);
+  padding:12px 24px;border-radius:999px;
+  box-shadow:0 5px 14px rgba(226,104,154,.40);text-decoration:none;
+}
+.detail-voice{display:flex;align-items:center;gap:10px;margin-top:16px}
+.detail-voice img{
+  width:38px;height:38px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid var(--gold-soft);box-shadow:0 2px 6px rgba(212,162,78,.35);
+}
+
+/* ---- explore tiles ---- */
 .tiles{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:11px;
   max-width:1080px;margin:0 auto;padding:0 16px 8px;
 }
 @media(max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}}
 .tile{
-  aspect-ratio:1/1;border-radius:var(--radius);display:flex;flex-direction:column;
+  aspect-ratio:1/1;border-radius:22px;display:flex;flex-direction:column;
   align-items:center;justify-content:center;gap:6px;text-align:center;padding:10px;
-  font-weight:900;font-size:14px;color:#fff;
+  font-weight:900;font-size:15.5px;color:#fff;
+  border:3px solid rgba(255,255,255,.65);
+  box-shadow:0 6px 14px rgba(90,60,140,.18);
 }
-.tile small{font-size:11px;font-weight:700;opacity:.9}
-.tile.t1{background:linear-gradient(150deg,#f7a8c4,#e2689a)}
-.tile.t2{background:linear-gradient(150deg,#c9b8f0,#8f76d6)}
-.tile.t3{background:linear-gradient(150deg,#a8dcc8,#5fae8d)}
-.tile.t4{background:linear-gradient(150deg,#f9cf8f,#eda93f)}
-.tile.t5{background:linear-gradient(150deg,#9ec9f0,#5f97d6)}
-.tile.t6{background:linear-gradient(150deg,#f0a8a8,#d65f5f)}
+.tile small{font-size:11px;font-weight:700;opacity:.92}
+.tile.t1{background:linear-gradient(150deg,#f7a8c4,#e2689a);transform:rotate(-1.2deg)}
+.tile.t2{background:linear-gradient(150deg,#c9b8f0,#8f76d6);transform:rotate(1.2deg)}
+.tile.t3{background:linear-gradient(150deg,#a8dcc8,#5fae8d);transform:rotate(-1.2deg)}
+.tile.t4{background:linear-gradient(150deg,#f9cf8f,#eda93f);transform:rotate(1.2deg)}
+.tile.t5{background:linear-gradient(150deg,#9ec9f0,#5f97d6);transform:rotate(-1.2deg)}
+.tile.secret{background:linear-gradient(160deg,#4a3b57,#2b2430)}
+.tile .secret-q{font-size:27px;font-weight:900;letter-spacing:.18em;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.tile .soon{
+  background:#fff;color:var(--pink-deep);font-size:11px;font-weight:900;
+  padding:4px 10px;border-radius:999px;border:1.5px solid var(--gold-soft);
+  transform:rotate(-6deg);box-shadow:0 3px 7px rgba(0,0,0,.30);
+}
+
+/* ---- dotted star-trail divider ---- */
+.trail{
+  display:flex;align-items:center;gap:10px;color:var(--gold);
+  max-width:1080px;margin:10px auto 12px;padding:0 16px;
+}
+.trail::before,.trail::after{content:"";flex:1 1 auto;border-top:3px dotted var(--gold-soft)}
+.trail svg{width:15px;height:15px;flex:0 0 auto}
 
 /* ---- nexts / YouTube link-back ---- */
 .nexts{max-width:1080px;margin:26px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:10px}
 .nexts a{
   display:inline-block;border:1.5px solid var(--gold);border-radius:999px;
-  padding:8px 18px;font-size:13px;font-weight:900;background:#fff;
+  padding:10px 20px;font-size:13.5px;font-weight:900;background:#fff;
 }
 .nexts a.yt{background:#ff0033;border-color:#ff0033;color:#fff}
 
@@ -217,8 +375,18 @@ header.site nav a{font-size:12.5px;font-weight:700;margin-left:14px;color:#6b5f7
 footer.site{border-top:1px solid var(--line);margin-top:8px}
 footer.site .in{padding:18px 16px 26px;font-size:12px;line-height:1.8;color:#6b5f72;display:flex;gap:10px;align-items:flex-start}
 footer.site .face{
-  width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;
   border:2px solid var(--gold-soft);box-shadow:0 2px 6px rgba(212,162,78,.35);
+}
+footer.site .fchar{
+  width:36px;height:36px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid var(--gold-soft);box-shadow:0 2px 6px rgba(212,162,78,.30);
+  margin-left:-6px;
+}
+.foot-bubble{margin:0 0 6px}
+@media (prefers-reduced-motion: reduce){
+  .hero-stage,.tw{animation:none}
+  .card{transition:none}
 }
 </style>
 <!-- Google tag (gtag.js) -->
@@ -237,22 +405,37 @@ footer.site .face{
 </div></header>
 <main>
 
-<!-- ① HERO: full-width seasonal-style banner band.
-     CSS gradient background + the channel's official guide mascot (v2, our own
-     character — no third-party characters/logos/IP).
-     Swap the gradient/kicker copy per season when real content lands. -->
-<div class="hero"><div class="in">
+<!-- ① HERO: entrance scene — the whole cast (v2 lead + 3 companions) welcomes
+     the visitor through a big arch doorway, one large speech bubble, and a
+     bold wave flowing into the first section world. Our own characters only. -->
+<div class="hero"><span class="hero-season">クリスマスのきらめき便♪</span><div class="in">
 <div class="hero-text">
 <span class="kicker">BEAUTY BUZZ</span>
-<h1>世界のビューティーバズ</h1>
+<h1><span class="note" aria-hidden="true">♪</span>世界のビューティーバズ<span class="note" aria-hidden="true">☆</span></h1>
 <p>動画で紹介したコスメ、ここにまとめています</p>
 </div>
-<img class="hero-mascot" src="assets/mascot-hero.webp" alt="世界のビューティーバズの案内役うさぎ" width="800" height="800">
-</div></div>
+<div class="hero-stage">
+<span class="bubble hero-bubble">ようこそ！きらめき探しにいこ♪</span>
+<span class="tw tw1" aria-hidden="true"></span><span class="tw tw2" aria-hidden="true"></span>
+<div class="arch"><img class="hero-mascot" src="assets/mascot-hero.webp" alt="世界のビューティーバズの案内役うさぎ" width="800" height="800"></div>
+<img class="cast cast-kitten" src="assets/companion-new.webp" alt="" aria-hidden="true">
+<img class="cast cast-bunny" src="assets/companion-pickup.webp" alt="" aria-hidden="true">
+<img class="cast cast-fairy" src="assets/companion-fairy.webp" alt="" aria-hidden="true">
+</div>
+</div>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ece4fc"/></svg>
+</div>
 
-<!-- ② CAROUSEL SECTION 1: status-badge group "New !" — product slots new-01..new-08 -->
-<section class="sec" id="new">
-<div class="in"><h2 class="sec-head"><img class="guide" src="assets/companion-new.webp" alt="案内役のティーカップの子猫" width="400" height="400"><span class="sec-badge pink">New !</span><span class="sub">新しく紹介したコスメ</span></h2></div>
+<!-- ② SECTION WORLD 1 (lavender): ゆめいろ ニューフェイス広場 — "New !" carousel -->
+<section class="sec world-lav" id="new">
+<div class="in"><div class="world-head">
+<img class="world-guide" src="assets/companion-new.webp" alt="案内役のティーカップの子猫" width="400" height="400">
+<div class="world-main">
+<h2 class="world-name">ゆめいろ ニューフェイス広場</h2>
+<div class="world-subline"><span class="sec-badge pink">New !</span><span class="sec-head-sub">新しく紹介したコスメ</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10h12v3.5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M16.5 11h.9a2.9 2.9 0 0 1 0 5.8h-1.1"/><path d="M3.5 21h14"/></svg>NEW ARRIVALS</span></div>
+<span class="bubble">あたらしいコがきたよ♪</span>
+</div>
+</div></div>
 <div class="rail">
 
 <!-- PRODUCT CARD: medicube AGE-R ブースタープロ (facts verified on the official Rakuten store page, 2026-12-13) -->
@@ -261,26 +444,40 @@ footer.site .face{
   <span class="tag">medicube／メディキューブ</span>
   <span class="name">AGE-R ブースタープロ</span>
   <span class="price">24,750円 (税込)</span>
+  <img class="peek" src="assets/companion-new.webp" alt="" aria-hidden="true">
 </a>
 <!-- Slots new-02..new-08: placeholder cards removed for launch (2026-12-13); restore a slot here as each new product is verified and added. -->
 
 </div>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fbd9e8"/></svg>
 </section>
 
-<!-- ③ FEATURE BANNER: full-width band between carousels (our own decorative visual).
-     Content slot: seasonal feature / channel push. Text is ours, minimal. -->
+<!-- ③ FEATURE STAGE: full-width stage band between the worlds (curtain scallops,
+     dress-code name, fairy guide). Our own decorative visual. -->
 <div class="feature"><div class="in">
 <div class="f-chars">
 <img class="motif" src="assets/motif-perfume.png" alt="香水瓶のモチーフイラスト" width="600" height="600">
 <img class="fairy" src="assets/companion-fairy.webp" alt="案内役の香水の妖精" width="400" height="400">
+<span class="bubble">とくべつな特集、のぞいてみて♪</span>
 </div>
+<p class="f-dress">今月のドレスコード：ピンク×ゴールドのパーティ</p>
 <p class="f-title">特集バナー（仮）</p>
 <p class="f-sub">季節のおすすめや人気の動画をここで紹介します</p>
-</div></div>
+</div>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ffe9e1"/></svg>
+</div>
 
-<!-- ④ CAROUSEL SECTION 2: status-badge group "動画で紹介 !" — product slots pickup-01..pickup-08 -->
-<section class="sec" id="pickup">
-<div class="in"><h2 class="sec-head"><img class="guide" src="assets/companion-pickup.webp" alt="案内役のリップ持ちうさぎ" width="400" height="400"><span class="sec-badge lav">動画で紹介 !</span><span class="sub">動画で登場したコスメ</span></h2></div>
+<!-- ④ SECTION WORLD 2 (coral stage): おめかしステージ — "動画で紹介 !" carousel -->
+<section class="sec world-coral" id="pickup">
+<div class="in"><div class="world-head">
+<img class="world-guide" src="assets/companion-pickup.webp" alt="案内役のリップ持ちうさぎ" width="400" height="400">
+<div class="world-main">
+<h2 class="world-name">おめかしステージ</h2>
+<div class="world-subline"><span class="sec-badge lav">動画で紹介 !</span><span class="sec-head-sub">動画で登場したコスメ</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="10.5" width="6.5" height="9" rx="1.6"/><path d="M11 10.5v-2h2.5v2"/><rect x="10.2" y="4.6" width="4.1" height="3" rx="1"/><circle cx="12.25" cy="15" r="1.1"/></svg>FROM THE VIDEOS</span></div>
+<span class="bubble">動画のコはここだよ♪</span>
+</div>
+</div></div>
+<div class="lights" aria-hidden="true"></div>
 <div class="rail">
 
 <!-- PRODUCT CARD: medicube AGE-R ブースタープロ (facts verified on the official Rakuten store page, 2026-12-13) -->
@@ -289,15 +486,30 @@ footer.site .face{
   <span class="tag">medicube／メディキューブ</span>
   <span class="name">AGE-R ブースタープロ</span>
   <span class="price">24,750円 (税込)</span>
+  <img class="peek" src="assets/companion-pickup.webp" alt="" aria-hidden="true">
 </a>
 <!-- Slots pickup-02..pickup-08: placeholder cards removed for launch (2026-12-13); restore a slot here as each new product is verified and added. -->
 
 </div>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fdf6ec"/></svg>
 </section>
 
-<!-- PRODUCT DETAIL: medicube AGE-R ブースタープロ — description written from facts on the official store page (verified 2026-12-13). No maker percentage claims, no coupon mention (store coupon banner was expired at check time). -->
+<!-- PRODUCT DETAIL: medicube AGE-R ブースタープロ — the guide character introduces
+     the product with big speech bubbles; every fact in the bubbles, the paragraph
+     and the spec list comes from the official store page (verified 2026-12-13).
+     No maker percentage claims, no coupon mention (store coupon banner was
+     expired at check time). -->
+<div class="detailband">
 <div class="detail"><div class="detail-panel">
 <div class="detail-head"><img class="guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><h3>AGE-R ブースタープロのこと</h3></div>
+<div class="intro-scene">
+<img class="intro-face" src="assets/mascot-guide.webp" alt="" aria-hidden="true">
+<div class="intro-bubbles">
+<span class="bubble big">モードは4つ！ブースターモード／MCモード／ダーマショットモード／エアショットモード。強さは5段階から選べるよ♪</span>
+<span class="bubble big">いろはピンク・ブラック・ゆずの3色♪ ぜんぶ同じ24,750円 (税込)で、送料無料だよ</span>
+<span class="bubble big">エアショットモードは週2〜3回、そのほかのモードは毎日使うのがメーカーの目安だよ♪</span>
+</div>
+</div>
 <p>海外の美容クリエイターたちが、同じ1台を続けて試して検証している美顔器です。韓国のコスメブランド medicube（メディキューブ）のAGE-Rシリーズの1台で、モードは4つあります。ブースターモードは乾燥した肌の角質層まで水分を補給し、MCモードは微細振動で肌の引き締めをサポート。ダーマショットモードは表情筋を刺激してフェイシャルケアをし、エアショットモードは毛穴に働きかけてキメのケアをします。強さは5段階から選べます。メーカーの目安では、エアショットモードは週2〜3回、そのほかのモードは毎日使うペースです。</p>
 <ul class="spec">
 <li>・カラー：ピンク／ブラック／ゆず（全色同価格）</li>
@@ -307,25 +519,37 @@ footer.site .face{
 <li>・原産国：韓国</li>
 </ul>
 <a class="buy" href="https://hb.afl.rakuten.co.jp/ichiba/5ad388de.61da7bbe.5ad388e2.c1a23492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapr-japan%2Fboosterpro_copy%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored">楽天市場で価格と在庫を見る</a>
+<div class="detail-voice"><img src="assets/mascot-guide.webp" alt="" aria-hidden="true"><span class="bubble">気になるコは動画でも見てね♪</span></div>
 </div></div>
-
-<!-- ⑤ EXPLORE TILES: square tile group (specimen's 特集タイル form) — tile slots tile-01..tile-06 -->
-<section class="sec" id="explore">
-<div class="in"><h2 class="sec-head"><img class="guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><span class="sec-badge">もっと探検</span><span class="sub">特集タイル（仮）</span></h2></div>
-<div class="tiles">
-<!-- PLACEHOLDER TILE -->
-<a class="tile t1" href="#" data-slot="tile-01">特集（仮）<small>タイル 1</small></a>
-<!-- PLACEHOLDER TILE -->
-<a class="tile t2" href="#" data-slot="tile-02">特集（仮）<small>タイル 2</small></a>
-<!-- PLACEHOLDER TILE -->
-<a class="tile t3" href="#" data-slot="tile-03">特集（仮）<small>タイル 3</small></a>
-<!-- PLACEHOLDER TILE -->
-<a class="tile t4" href="#" data-slot="tile-04">特集（仮）<small>タイル 4</small></a>
-<!-- PLACEHOLDER TILE -->
-<a class="tile t5" href="#" data-slot="tile-05">特集（仮）<small>タイル 5</small></a>
-<!-- PLACEHOLDER TILE -->
-<a class="tile t6" href="#" data-slot="tile-06">特集（仮）<small>タイル 6</small></a>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#e6f8ef"/></svg>
 </div>
+
+<!-- ⑤ SECTION WORLD 3 (mint garden): おたのしみガーデン — explore tiles -->
+<section class="sec world-mint" id="explore">
+<div class="in"><div class="world-head">
+<img class="world-guide" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400">
+<div class="world-main">
+<h2 class="world-name">おたのしみガーデン</h2>
+<div class="world-subline"><span class="sec-badge">もっと探検</span><span class="sec-head-sub">特集タイル（仮）</span><span class="sec-en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.5 3 8l4.8 3.6L12 5.5l4.2 6.1L21 8l-1 8.5z"/><path d="M4.5 20h15"/></svg>SPECIAL</span></div>
+<span class="bubble">つぎのおたのしみ、探しにいこ♪</span>
+</div>
+</div></div>
+<div class="trail" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg></div>
+<div class="tiles">
+<!-- TEASER TILE: a spot in the garden, still being prepared (no feature page exists yet) -->
+<a class="tile t1" href="#" data-slot="tile-01">ローズの小部屋<small>おたのしみ準備中</small></a>
+<!-- TEASER TILE -->
+<a class="tile t2" href="#" data-slot="tile-02">ゆめいろ文庫<small>おたのしみ準備中</small></a>
+<!-- TEASER TILE -->
+<a class="tile t3" href="#" data-slot="tile-03">ミントの温室<small>おたのしみ準備中</small></a>
+<!-- TEASER TILE -->
+<a class="tile t4" href="#" data-slot="tile-04">はちみつの窓<small>おたのしみ準備中</small></a>
+<!-- TEASER TILE -->
+<a class="tile t5" href="#" data-slot="tile-05">そらの郵便箱<small>おたのしみ準備中</small></a>
+<!-- SECRET TILE: teaser for a future feature (no product claims) -->
+<a class="tile secret" href="#" data-slot="tile-06"><span class="secret-q">？？？</span><span class="soon">Coming Soon</span><small>つぎのおたのしみ</small></a>
+</div>
+<svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fff6f9"/></svg>
 </section>
 
 <!-- YouTube link-back: channel URL confirmed 2026-12-13 (same "YouTubeを見る" button form as the venom / animals pages). -->
@@ -339,9 +563,10 @@ footer.site .face{
 <p class="src">出典：価格・在庫・送料は楽天市場の各販売ページの表示（2026年12月13日確認）。商品の仕様は、各メーカーおよび販売ページの表示に基づきます。内容は今後変わることがあります。購入の前には、最新の販売ページを確認してください。</p>
 <p class="disc">※このページにはアフィリエイト広告が含まれます（楽天アフィリエイト）。このページの商品リンクは、楽天アフィリエイトの提携リンクです。YouTubeチャンネルへのリンクは通常リンクです。</p>
 
+<div class="trail" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg></div>
 </main>
 <!-- ⑥ FOOTER (house form, same as venom / animals pages) -->
-<footer class="site"><div class="in"><img class="face" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><div>世界のビューティーバズのおすすめ｜YouTubeチャンネル「世界のビューティーバズ」の連動ページです。価格・在庫は各販売ページでご確認ください。<br><a href="#new">新着</a>｜<a href="#pickup">動画で紹介</a>｜<a href="#explore">特集</a></div></div></footer>
+<footer class="site"><div class="in"><img class="face" src="assets/mascot-guide.webp" alt="世界のビューティーバズの案内役うさぎ" width="400" height="400"><img class="fchar" src="assets/companion-new.webp" alt="" aria-hidden="true"><img class="fchar" src="assets/companion-pickup.webp" alt="" aria-hidden="true"><img class="fchar" src="assets/companion-fairy.webp" alt="" aria-hidden="true"><div><span class="bubble foot-bubble">またきてね♪まってるよ</span><br>世界のビューティーバズのおすすめ｜YouTubeチャンネル「世界のビューティーバズ」の連動ページです。価格・在庫は各販売ページでご確認ください。<br><a href="#new">新着</a>｜<a href="#pickup">動画で紹介</a>｜<a href="#explore">特集</a></div></div></footer>
 <script>
 /* GA4 affiliate_click measurement (2026-12-12) */
 (function(){if(window.__gaAff)return;window.__gaAff=1;
