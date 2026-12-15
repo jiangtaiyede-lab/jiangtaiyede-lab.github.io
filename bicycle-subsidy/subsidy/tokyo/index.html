@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東京都の自転車ヘルメット補助金一覧</title>
+<meta name="description" content="東京都内の区市町村が実施する自転車乗車用ヘルメットの購入補助を、東京都と各区市の公式情報にもとづいて整理した一覧ページです。">
+<style>
+:root{--navy:#0d2c4f;--acc:#0b6fa4;--yel:#ffd23f;--mut:#5b6b7a;--line:#d7e0e8;--bg:#f4f7fa;--ok:#0a7d43;--end:#8a94a0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:#1c2b38;background:#fff;line-height:1.75;font-size:15.5px}
+a{color:var(--acc)}
+header.site{background:var(--navy);color:#fff}
+header.site .in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{color:#fff;text-decoration:none;font-weight:900;font-size:19px}
+.logo span{color:var(--yel)}
+nav.g a{color:#dbe7f3;text-decoration:none;margin-right:14px;font-size:13.5px}
+main{max-width:1080px;margin:0 auto;padding:18px 16px 40px}
+.crumb{font-size:12.5px;color:var(--mut);margin:4px 0 10px}
+.crumb a{color:var(--mut)}
+h1{font-size:27px;line-height:1.4;margin:6px 0 10px}
+h2{font-size:21px;border-left:6px solid var(--acc);padding-left:10px;margin:34px 0 14px;line-height:1.45}
+h3{font-size:17px;margin:22px 0 8px}
+.count{font-weight:900;color:var(--acc)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs a{border:1px solid var(--line);border-radius:999px;padding:5px 14px;text-decoration:none;font-size:13.5px;background:#fff;color:#1c2b38}
+.filter{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0}
+.filter h2{border:none;padding:0;margin:0 0 10px;font-size:16px}
+.filter .row{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0;font-size:14px}
+.filter .lab{font-weight:900;min-width:52px}
+.filter label{cursor:pointer}
+.filter .ops{margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+select{font-size:14px;padding:4px 8px}
+button.clear{font-size:13px;padding:5px 12px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer}
+.showing{font-weight:900;margin:16px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card .badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.bdg{font-size:11.5px;font-weight:900;border-radius:6px;padding:2px 8px;background:#e8f1f8;color:var(--acc)}
+.bdg.st-open{background:#e3f4ea;color:var(--ok)}
+.bdg.st-end{background:#eceff2;color:var(--end)}
+.bdg.area{background:#fff3cf;color:#7a5b00}
+.card h3{margin:4px 0 6px;font-size:16.5px}
+.card h3 a{text-decoration:none;color:#1c2b38}
+.card .sum{font-size:13.5px;color:var(--mut);margin:0 0 8px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px;margin:0}
+.card dt{font-weight:900;color:var(--mut)}
+.card .dl-note{font-size:12px;color:var(--mut);margin-top:8px}
+.deadline{font-weight:900}
+.remain{background:#c62828;color:#fff;border-radius:6px;padding:1px 7px;font-size:12px;margin-left:6px}
+.talk{display:flex;gap:12px;margin:12px 0}
+.talk .who{flex:0 0 86px;text-align:center}
+.talk .nm{display:block;font-weight:900;font-size:14px}
+.talk .role{display:block;font-size:11.5px;color:var(--mut)}
+.talk .av{width:52px;height:52px;border-radius:50%;margin:0 auto 4px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;background:var(--acc)}
+.talk.expert .av{background:#e07b00}
+.talk p{background:var(--bg);border-radius:12px;padding:10px 14px;margin:0;flex:1}
+.talk.expert p{background:#fff7ea}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips a,.chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 13px;font-size:13.5px;text-decoration:none;color:#1c2b38}
+.fchip{border:1px solid var(--acc);background:#e8f1f8;color:var(--acc);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700;cursor:pointer}
+.cta-band{background:var(--navy);color:#fff;border-radius:12px;padding:18px;margin:26px 0;text-align:center}
+.cta-band a{display:inline-block;background:var(--yel);color:#111;font-weight:900;border-radius:8px;padding:10px 22px;text-decoration:none;margin-top:8px}
+.slot{border:2px dashed #c9a227;background:#fffbe8;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14px}
+.slot a{font-weight:900}
+.src{font-size:13px;color:var(--mut)}
+.disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
+footer.site{background:var(--navy);padding:32px 16px 24px;font-size:13px;color:#b9c9da}
+footer.site .in{max-width:1080px;margin:0 auto}
+footer.site a{color:#dbe7f3}
+footer.site h4{color:#fff;margin:16px 0 6px;font-size:13.5px}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 24px}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin:4px 0}
+@media (max-width:640px){nav.g{display:none}h1{font-size:23px}.talk .who{flex-basis:64px}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-FXZPJWXX71');
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"自転車補助金データベース","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/"},{"@type":"ListItem","position":2,"name":"補助金・給付金一覧","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/"},{"@type":"ListItem","position":3,"name":"東京都","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ItemList", "numberOfItems": 16, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "練馬区 自転車ヘルメット購入費助成", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-nerima"}, {"@type": "ListItem", "position": 2, "name": "江東区 自転車用ヘルメット購入費用助成", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-koto"}, {"@type": "ListItem", "position": 3, "name": "江戸川区 自転車用ヘルメット購入費用補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-edogawa"}, {"@type": "ListItem", "position": 4, "name": "千代田区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-chiyoda"}, {"@type": "ListItem", "position": 5, "name": "港区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-minato"}, {"@type": "ListItem", "position": 6, "name": "墨田区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-sumida"}, {"@type": "ListItem", "position": 7, "name": "渋谷区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-shibuya"}, {"@type": "ListItem", "position": 8, "name": "中野区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-nakano"}, {"@type": "ListItem", "position": 9, "name": "豊島区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-toshima"}, {"@type": "ListItem", "position": 10, "name": "足立区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-adachi"}, {"@type": "ListItem", "position": 11, "name": "立川市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-tachikawa"}, {"@type": "ListItem", "position": 12, "name": "武蔵野市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-musashino"}, {"@type": "ListItem", "position": 13, "name": "青梅市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-ome"}, {"@type": "ListItem", "position": 14, "name": "調布市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-chofu"}, {"@type": "ListItem", "position": 15, "name": "府中市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-fuchu"}, {"@type": "ListItem", "position": 16, "name": "葛飾区 子ども2人乗せ自転車等購入費助成", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/katsushika-child-bicycle/"}]}
+</script>
+</head>
+<body>
+<header class="site"><div class="in">
+<a class="logo" href="../../">自転車補助金<span>データベース</span></a>
+<nav class="g">
+<a href="./">補助金・助成金を探す</a>
+<a href="./">地域別</a>
+<a href="../../purpose/bicycle/">目的別</a>
+<a href="../../subsidy/nagoya-helmet/">対象者別</a>
+<a href="../aichi/">都道府県一覧</a>
+<a href="../../purpose/bicycle/#faq">よくある質問</a>
+</nav>
+</div></header>
+<main>
+<p class="crumb"><a href="../../">ホーム</a> / <a href="./">補助金・給付金一覧</a> / 東京都</p>
+<h1>東京都の自転車ヘルメット補助金一覧</h1>
+<p>東京都では、区市町村が自転車乗車用ヘルメットの購入補助を実施しています。東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）には、千代田区・港区・墨田区・江東区・渋谷区・中野区・豊島区・練馬区・足立区・江戸川区・立川市・武蔵野市・青梅市・府中市・調布市の15区市が掲載されています。東京の制度は、協力店で購入時に割り引く型が中心です。このページでは、15区市のヘルメット補助と、葛飾区の子ども乗せ自転車助成をあわせて <span class="count">16件</span> 掲載しています（2026年12月15日確認）。区市ごとの金額・条件は、各区市の公式ページで確認できた範囲で記載し、未確認の項目は「未公表」としています。</p>
+<div class="tabs">
+<a href="#list">制度一覧</a>
+<a href="#guide">詳しい解説</a>
+<a href="#muni">区市から探す</a>
+</div>
+
+<section class="filter" aria-label="条件で絞り込む">
+<h2>条件で絞り込む</h2>
+<div class="row"><span class="lab">状態</span>
+<label><input type="checkbox" class="f-status" value="open" checked> 募集中</label>
+<label><input type="checkbox" class="f-status" value="soon"> 募集予定</label>
+<label><input type="checkbox" class="f-status" value="end"> 受付終了</label>
+</div>
+<div class="row"><span class="lab">締切</span>
+<label><input type="radio" name="f-deadline" value="any" checked> 指定なし</label>
+<label><input type="radio" name="f-deadline" value="30"> 1ヶ月以内</label>
+<label><input type="radio" name="f-deadline" value="90"> 3ヶ月以内</label>
+<label><input type="radio" name="f-deadline" value="180"> 6ヶ月以内</label>
+</div>
+<div class="row"><span class="lab">補助上限額</span>
+<label><input type="radio" name="f-amount" value="any" checked> 指定なし</label>
+<label><input type="radio" name="f-amount" value="10000"> 〜1万円</label>
+<label><input type="radio" name="f-amount" value="30000"> 〜3万円</label>
+<label><input type="radio" name="f-amount" value="30001"> 3万円〜</label>
+</div>
+<div class="row"><span class="lab">地域</span>
+<label><input type="radio" name="f-area" value="any" checked> すべて</label>
+<label><input type="radio" name="f-area" value="local"> 地域限定</label>
+</div>
+<div class="row"><span class="lab">対象</span>
+<label><input type="checkbox" class="f-aud" value="child"> 子ども・子育て世帯</label>
+<label><input type="checkbox" class="f-aud" value="senior"> 高齢者</label>
+<label><input type="checkbox" class="f-aud" value="all"> 全年齢</label>
+<label><input type="checkbox" class="f-aud" value="adult"> 18歳以上</label>
+</div>
+<div class="ops">
+<label>並び替え：
+<select id="f-sort">
+<option value="rec">おすすめ順</option>
+<option value="deadline">締切が近い順</option>
+<option value="amount">金額が高い順</option>
+</select></label>
+<button type="button" class="clear" id="f-clear">条件をクリア</button>
+</div>
+<div class="chips" id="f-chips" style="display:none"></div>
+</section>
+
+<h2 id="list">東京都で使える制度一覧</h2>
+<p class="showing"><span id="f-count">16</span>件表示</p>
+<div class="cards" id="cards">
+
+<article class="card" id="card-nerima" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>練馬区 自転車ヘルメット購入費助成</h3>
+<p class="sum">練馬区内在住の方（年齢制限なし）が、購入費助成協力店で安全基準を満たした新品ヘルメットを買うときに、1個につき2,000円の助成を受けられます。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円</dd>
+<dt>補助率</dt><dd>定額（販売価格が2,000円未満の場合は販売価格まで）</dd>
+<dt>対象者</dt><dd>区内在住の方（年齢制限なし）。1人1個まで</dd>
+<dt>募集期間</dt><dd>2026年4月1日〜2027年3月31日（水）</dd>
+<dt>方式</dt><dd>購入費助成協力店で購入時に割引（店で申請書兼助成券を記入）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：練馬区公式ホームページ</p>
+<p class="src">参照：<a href="https://www.city.nerima.tokyo.jp/kurashi/sumai/index/helmet.html" rel="noopener">練馬区公式「自転車ヘルメットの購入費を一部助成します」</a></p>
+</article>
+<article class="card" id="card-koto" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>江東区 自転車用ヘルメット購入費用助成</h3>
+<p class="sum">江東区内在住の方が、事業協力店で安全基準を満たした新品ヘルメットを買うときに、1個あたり最大2,000円の助成を受けられます。区役所での手続きは不要です。</p>
+<dl>
+<dt>補助上限額</dt><dd>最大2,000円</dd>
+<dt>補助率</dt><dd>定額（1個あたり最大2,000円引き）</dd>
+<dt>対象者</dt><dd>区内在住の方（法人は対象外）</dd>
+<dt>募集期間</dt><dd>2026年4月1日〜2027年3月31日（水）【予定】</dd>
+<dt>方式</dt><dd>事業協力店で購入時に割引</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：江東区公式サイト</p>
+<p class="src">参照：<a href="https://www.city.koto.lg.jp/470801/kurashi/kotsu/kotsuanzen/helmet.html" rel="noopener">江東区公式「自転車用ヘルメット購入費用助成」</a></p>
+</article>
+<article class="card" id="card-edogawa" data-status="open" data-deadline="" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>江戸川区 自転車用ヘルメット購入費用補助</h3>
+<p class="sum">江戸川区内在住の方が、安全基準を満たした新品ヘルメットを買うときに、1個あたり最大2,000円の補助を受けられます。事業協力店での購入のほか、通販などで買った場合は電子申請も使えます。</p>
+<dl>
+<dt>補助上限額</dt><dd>最大2,000円</dd>
+<dt>補助率</dt><dd>定額（1個あたり最大2,000円。2,000円未満の商品はその価格まで）</dd>
+<dt>対象者</dt><dd>区内在住の方（法人は対象外）。1人につき1回限り</dd>
+<dt>募集期間</dt><dd>令和8年度の予算額に達するまで</dd>
+<dt>方式</dt><dd>事業協力店で購入時に割引、または電子申請</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：江戸川区公式ホームページ</p>
+<p class="src">参照：<a href="https://www.city.edogawa.tokyo.jp/e058/kurashi/kotsu/anzentaisaku/helmetjyosei.html" rel="noopener">江戸川区公式「自転車用ヘルメットの購入費用を最大2,000円補助します」</a></p>
+</article>
+<article class="card" id="card-chiyoda" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>千代田区 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は千代田区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>千代田区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-minato" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>港区 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は港区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>港区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-sumida" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>墨田区 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は墨田区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>墨田区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-shibuya" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>渋谷区 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は渋谷区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>渋谷区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-nakano" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>中野区 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は中野区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>中野区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-toshima" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>豊島区 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は豊島区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>豊島区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-adachi" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>足立区 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は足立区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>足立区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-tachikawa" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>立川市 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は立川市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>立川市内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-musashino" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>武蔵野市 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は武蔵野市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>武蔵野市内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-ome" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>青梅市 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は青梅市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>青梅市内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-chofu" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>調布市 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は調布市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>調布市内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" id="card-fuchu" data-status="end" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-end">受付終了</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>府中市 自転車乗車用ヘルメット購入補助</h3>
+<p class="sum">東京都の一覧（令和8年4月1日時点）には掲載されていますが、令和7年度の受付は終了し、制度は令和7年度で終了しています。令和8年度の実施状況は、市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>市内在住の方</dd>
+<dt>募集期間</dt><dd>受付終了（令和7年度で終了）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部の一覧（令和8年4月1日時点）。受付終了の状況は2026年10月時点の確認情報による</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+<article class="card" data-status="open" data-deadline="2027-04-09" data-amount="50000" data-area="local" data-aud="child">
+<div class="badges"><span class="bdg">子ども乗せ自転車</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">助成金</span></div>
+<h3><a href="../katsushika-child-bicycle/">葛飾区 子ども2人乗せ自転車等購入費助成</a></h3>
+<p class="sum">葛飾区で小学生未満の子どもを育てる世帯が、子ども2人乗せ自転車や関連製品を買うときに使える助成です。幼児用ヘルメットも対象製品に含まれます。</p>
+<dl>
+<dt>補助上限額</dt><dd>50,000円</dd>
+<dt>補助率</dt><dd>購入金額の2分の1（100円未満切り捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年4月9日（金）</span><span class="remain">あと115日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：葛飾区公式サイト</p>
+<p class="src">参照：<a href="https://www.city.katsushika.lg.jp/kenkou/1000050/1001803/1037956.html" rel="noopener">葛飾区公式「子ども2人乗せ自転車等の購入費を助成します」</a></p>
+</article>
+
+</div>
+
+<h2 id="muni">区市から探す</h2>
+<p>東京都の公式一覧（令和8年4月1日時点）に掲載されている15区市と、子ども乗せ自転車の助成を実施している葛飾区です。府中市は令和7年度で受付を終了しています。</p>
+<div class="chips">
+<a href="#card-nerima">練馬区</a><a href="#card-koto">江東区</a><a href="#card-edogawa">江戸川区</a><a href="#card-chiyoda">千代田区</a><a href="#card-minato">港区</a><a href="#card-sumida">墨田区</a><a href="#card-shibuya">渋谷区</a><a href="#card-nakano">中野区</a><a href="#card-toshima">豊島区</a><a href="#card-adachi">足立区</a><a href="#card-tachikawa">立川市</a><a href="#card-musashino">武蔵野市</a><a href="#card-ome">青梅市</a><a href="#card-chofu">調布市</a><a href="#card-fuchu">府中市</a><a href="../katsushika-child-bicycle/">葛飾区</a>
+</div>
+
+<h2 id="guide">東京のヘルメット補助は「店で割り引く型」が中心</h2>
+
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>東京都にもヘルメットの補助はあるんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>あります。東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、15区市が掲載されています。都が直接出すのではなく、制度を実施するのは区市町村です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>東京の制度は、愛知と仕組みが違うんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>大きな違いは受け取り方です。愛知は「買ってから領収書で申請する型」が中心ですが、東京は「協力店で買うときに、その場で2,000円前後が割り引かれる型」が目立ちます。役所での手続きが不要な区もあります。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>具体例を教えてください。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>練馬区は、区内在住で年齢制限がなく、購入費助成協力店で1個につき2,000円を差し引いた価格で買えます。江東区も事業協力店で最大2,000円引きで、区役所での手続きは不要と案内されています。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>通販で買いたい場合はどうですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>江戸川区は、事業協力店以外や通販で買った分を電子申請で受け付けています。振込は申請受付後1か月程度が目安です。ただし協力店型の区では、協力店以外で買うと対象外になるので、買う前に区の案内を確認してください。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>一覧に載っている区市は、全部いまも受け付けていますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>いいえ。都は「掲載していても予算額の上限に達し受付を終了している場合がある」と注意しています。実際、府中市は令和7年度の受付を終了し、制度は令和7年度で終了しています。年度ごとに変わるので、申請の前に必ず区市の公式ページで最新の状況を確認してください。</p>
+</div>
+
+<h3>葛飾区は自転車本体への助成</h3>
+<p>東京都内では、葛飾区が子ども2人乗せ自転車等の購入費助成（上限5万円）を実施しています。対象は自転車本体だけでなく、幼児用座席、幼児用ヘルメット、メーカー純正バッテリー、防犯登録料まで広くカバーします。詳しくは<a href="../katsushika-child-bicycle/">葛飾区の制度ページ</a>へ。</p>
+
+<h3>まずは区市の公式ページで確認しよう</h3>
+<p>このページでは、練馬区・江東区・江戸川区は各区の公式ページで金額と条件を確認して掲載しています。その他の区市は、東京都の公式一覧で実施を確認した段階のため、金額・期間は「未公表（当サイト未確認）」としています。確認が取れた区市から、順次くわしい情報を追加していきます。</p>
+
+<h2>東京都で条件を絞り込む</h2>
+<p>対象者や金額で探し直したいときは、<a href="#list">このページの制度一覧の絞り込み</a>か、<a href="../../purpose/bicycle/">目的から探すページ</a>をご利用ください。</p>
+
+<h2>東京都で先に見たい公的情報</h2>
+<ul>
+<li><a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></li>
+<li><a href="https://www.city.nerima.tokyo.jp/kurashi/sumai/index/helmet.html" rel="noopener">練馬区「自転車ヘルメットの購入費を一部助成します」</a></li>
+<li><a href="https://www.city.koto.lg.jp/470801/kurashi/kotsu/kotsuanzen/helmet.html" rel="noopener">江東区「自転車用ヘルメット購入費用助成」</a></li>
+<li><a href="https://www.city.edogawa.tokyo.jp/e058/kurashi/kotsu/anzentaisaku/helmetjyosei.html" rel="noopener">江戸川区「自転車用ヘルメットの購入費用を最大2,000円補助します」</a></li>
+</ul>
+
+<div class="cta-band">
+<p>補助金の対象になる製品は、条件に合うものを選ぶことが大切です。</p>
+<a href="https://hb.afl.rakuten.co.jp/ichiba/5aec9f28.b3113630.5aec9f29.c1c972c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyuzo-shop%2Fac-gf008736%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored">認証マーク付きヘルメットを楽天市場で見る</a>
+</div>
+
+<p class="disc">※このページにはアフィリエイト広告が含まれます（楽天アフィリエイト）。商品リンクは、提携プログラムのリンクです。補助金の内容は東京都・各区市の公式情報にもとづいて掲載していますが、制度は変更・終了する場合があります。申請の前に、必ず自治体の公式ページで最新の内容をご確認ください。</p>
+</main>
+<footer class="site"><div class="in">
+<div class="cols">
+<div><h4>目的から探す</h4><ul>
+<li><a href="../../purpose/bicycle/">自転車・ヘルメット購入</a></li>
+<li><a href="./">地域から探す</a></li>
+</ul></div>
+<div><h4>対象者から探す</h4><ul>
+<li><a href="../../purpose/bicycle/#card-saitama">子ども・子育て世帯</a></li>
+<li><a href="../nagoya-helmet/">全年齢</a></li>
+<li><a href="../aichi/">高齢者</a></li>
+</ul></div>
+<div><h4>エリアから探す</h4><ul>
+<li><a href="../aichi/">愛知県の補助金・助成金</a></li>
+<li><a href="./">東京都の補助金・助成金</a></li>
+</ul></div>
+<div><h4>サービス</h4><ul>
+<li><a href="./">補助金・助成金を探す</a></li>
+<li><a href="../../purpose/bicycle/#faq">よくある質問</a></li>
+</ul></div>
+</div>
+<p>自転車補助金データベースは、自治体が公開している自転車・ヘルメット購入の補助金情報を、公式情報にもとづいて整理しているサイトです。掲載内容の正確さには努めていますが、申請の可否は各自治体の公式案内でご確認ください。</p>
+<p>© 2026 自転車補助金データベース</p>
+</div></footer>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+var count=document.getElementById('f-count');
+var chipsBox=document.getElementById('f-chips');
+function val(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:'any';}
+function labOf(el){var l=el.closest('label');return l?l.textContent.trim():el.value;}
+function renderChips(){
+if(!chipsBox)return;
+chipsBox.innerHTML='';
+var items=[];
+document.querySelectorAll('.f-status:checked').forEach(function(e){items.push({t:'状態：'+labOf(e),clear:function(){e.checked=false;}});});
+var dlv=val('f-deadline');if(dlv!=='any'){var r=document.querySelector('input[name="f-deadline"]:checked');items.push({t:'締切：'+labOf(r),clear:function(){document.querySelector('input[name="f-deadline"][value="any"]').checked=true;}});}
+var amv=val('f-amount');if(amv!=='any'){var r2=document.querySelector('input[name="f-amount"]:checked');items.push({t:'補助上限額：'+labOf(r2),clear:function(){document.querySelector('input[name="f-amount"][value="any"]').checked=true;}});}
+var arv=val('f-area');if(arv!=='any'){var r3=document.querySelector('input[name="f-area"]:checked');items.push({t:'地域：'+labOf(r3),clear:function(){document.querySelector('input[name="f-area"][value="any"]').checked=true;}});}
+document.querySelectorAll('.f-aud:checked').forEach(function(e){items.push({t:'対象：'+labOf(e),clear:function(){e.checked=false;}});});
+chipsBox.style.display=items.length?'flex':'none';
+items.forEach(function(it){var b=document.createElement('button');b.type='button';b.className='fchip';b.textContent=it.t+' ×';b.addEventListener('click',function(){it.clear();apply();});chipsBox.appendChild(b);});
+}
+function apply(){
+var st=[].slice.call(document.querySelectorAll('.f-status:checked')).map(function(e){return e.value;});
+var aud=[].slice.call(document.querySelectorAll('.f-aud:checked')).map(function(e){return e.value;});
+var dl=val('f-deadline'),am=val('f-amount'),ar=val('f-area');
+var sort=document.getElementById('f-sort').value;
+var now=new Date('2026-12-15T00:00:00+09:00');
+var vis=cards.filter(function(c){
+if(st.length&&st.indexOf(c.dataset.status)<0)return false;
+if(aud.length){var a=(c.dataset.aud||'').split(' ');if(!aud.some(function(x){return a.indexOf(x)>=0;}))return false;}
+if(ar!=='any'&&c.dataset.area!==ar)return false;
+if(am!=='any'){if(!c.dataset.amount)return false;var v=+c.dataset.amount;if(am==='30001'){if(v<30001)return false;}else if(v>+am)return false;}
+if(dl!=='any'){if(!c.dataset.deadline)return false;var d=(new Date(c.dataset.deadline+'T00:00:00+09:00')-now)/86400000;if(d<0||d>+dl)return false;}
+return true;
+});
+vis.sort(function(a,b){
+if(sort==='amount')return ((+b.dataset.amount)||0)-((+a.dataset.amount)||0);
+if(sort==='deadline'){var da=a.dataset.deadline||'9999',db=b.dataset.deadline||'9999';return da<db?-1:da>db?1:0;}
+return 0;
+});
+var box=document.getElementById('cards');
+cards.forEach(function(c){c.style.display='none';});
+vis.forEach(function(c){c.style.display='';box.appendChild(c);});
+count.textContent=vis.length;
+renderChips();
+}
+document.querySelectorAll('.filter input,.filter select').forEach(function(e){e.addEventListener('change',apply);});
+document.getElementById('f-clear').addEventListener('click',function(){
+document.querySelectorAll('.filter input').forEach(function(e){e.checked=e.defaultChecked;});
+document.getElementById('f-sort').value='rec';apply();
+});
+apply();
+})();
+</script>
+<script>
+/* GA4 affiliate_click measurement (2026-12-12) */
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':null);
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
+</body>
+</html>

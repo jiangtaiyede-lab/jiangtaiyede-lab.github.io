@@ -11,7 +11,7 @@
 body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:#1c2b38;background:#fff;line-height:1.75;font-size:15.5px}
 a{color:var(--acc)}
 header.site{background:var(--navy);color:#fff}
-header.site.in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header.site .in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .logo{color:#fff;text-decoration:none;font-weight:900;font-size:19px}
 .logo span{color:var(--yel)}
 nav.g a{color:#dbe7f3;text-decoration:none;margin-right:14px;font-size:13.5px}
@@ -26,13 +26,13 @@ h3{font-size:17px;margin:22px 0 8px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .tabs a{border:1px solid var(--line);border-radius:999px;padding:5px 14px;text-decoration:none;font-size:13.5px;background:#fff;color:#1c2b38}
 .infocard{border:2px solid var(--navy);border-radius:14px;padding:18px;margin:16px 0}
-.infocard.badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.infocard .badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .bdg{font-size:11.5px;font-weight:900;border-radius:6px;padding:2px 8px;background:#e8f1f8;color:var(--acc)}
 .bdg.st-open{background:#e3f4ea;color:var(--ok)}
 .bdg.area{background:#fff3cf;color:#7a5b00}
 .infocard dl{display:grid;grid-template-columns:130px 1fr;gap:6px 16px;margin:0;font-size:14.5px}
 .infocard dt{font-weight:900;color:var(--mut)}
-.infocard.big{font-size:22px;font-weight:900;color:var(--navy)}
+.infocard .big{font-size:22px;font-weight:900;color:var(--navy)}
 .doc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
 .doc h3{margin-top:14px}
 .doc h3:first-child{margin-top:0}
@@ -41,16 +41,16 @@ h3{font-size:17px;margin:22px 0 8px}
 .slot{border:2px dashed #c9a227;background:#fffbe8;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14px}
 .slot a{font-weight:900}
 .talk{display:flex;gap:12px;margin:12px 0}
-.talk.who{flex:0 0 86px;text-align:center}
-.talk.nm{display:block;font-weight:900;font-size:14px}
-.talk.role{display:block;font-size:11.5px;color:var(--mut)}
-.talk.av{width:52px;height:52px;border-radius:50%;margin:0 auto 4px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;background:var(--acc)}
-.talk.expert.av{background:#e07b00}
+.talk .who{flex:0 0 86px;text-align:center}
+.talk .nm{display:block;font-weight:900;font-size:14px}
+.talk .role{display:block;font-size:11.5px;color:var(--mut)}
+.talk .av{width:52px;height:52px;border-radius:50%;margin:0 auto 4px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;background:var(--acc)}
+.talk.expert .av{background:#e07b00}
 .talk p{background:var(--bg);border-radius:12px;padding:10px 14px;margin:0;flex:1}
 .talk.expert p{background:#fff7ea}
 .feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:14px 0}
-.feat.f{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.feat.f b{display:block;margin-bottom:4px}
+.feat .f{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.feat .f b{display:block;margin-bottom:4px}
 ul.check{list-style:none;padding:0}
 ul.check li{padding-left:26px;position:relative;margin:6px 0}
 ul.check li::before{content:"✓";position:absolute;left:2px;color:var(--ok);font-weight:900}
@@ -62,20 +62,20 @@ th{background:var(--bg);width:150px}
 .faq dd{margin:0 0 14px}
 .points{border:1px solid var(--line);border-radius:12px;padding:14px 18px;background:#fbfcfe}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.rel.r{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
-.rel.r b{display:block;font-size:15px}
+.rel .r{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.rel .r b{display:block;font-size:15px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .chips a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 13px;font-size:13.5px;text-decoration:none;color:#1c2b38}
 .src{font-size:13px;color:var(--mut)}
 .disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
 footer.site{background:var(--navy);padding:32px 16px 24px;font-size:13px;color:#b9c9da}
-footer.site.in{max-width:1080px;margin:0 auto}
+footer.site .in{max-width:1080px;margin:0 auto}
 footer.site a{color:#dbe7f3}
 footer.site h4{color:#fff;margin:16px 0 6px;font-size:13.5px}
-footer.site.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 24px}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 24px}
 footer.site ul{list-style:none;padding:0;margin:0}
 footer.site li{margin:4px 0}
-@media (max-width:640px){nav.g{display:none}h1{font-size:22px}.infocard dl{grid-template-columns:100px 1fr}.talk.who{flex-basis:64px}th{width:110px}}
+@media (max-width:640px){nav.g{display:none}h1{font-size:22px}.infocard dl{grid-template-columns:100px 1fr}.talk .who{flex-basis:64px}th{width:110px}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -178,6 +178,46 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="f"><b>戻るのは購入費の半分</b>税込価格の2分の1、上限2,000円まで補助されます。</div>
 <div class="f"><b>買ってから申請する型</b>先に購入し、領収書等をそろえて申請する事後申請型です。</div>
 </div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>申請は市役所に行かないとできないんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>電子申請フォームでも申請できます。用紙の場合は、郵送か区役所の地域力推進課への提出です。どちらも、先にヘルメットを買ってから申請する流れは同じです。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>愛知県と「一部協調」というのは、どういう意味ですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>県の協調制度の基準は「満7歳以上18歳以下の児童生徒等」と「65歳以上」です。名古屋市は市の判断で対象を全年齢に広げていて、市の公式案内では「愛知県と一部協調して実施」と説明されています。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>名古屋市に引っ越してきたばかりでも使えますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>条件は名古屋市内在住であることです。個別の事情で判断が分かれる場合は、申請の前に地域安全推進課のヘルメット補助金担当へ確認するのが確実です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>ヘルメットは1人で何個まで買えますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>補助の対象は、対象者1人につき1個までです。2個目以降は補助の対象になりません。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>家族4人で買ったら、4人分とも出ますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>使用者ごとに1個までが対象です。ただし、過去にこの補助を受けたことがある使用者は対象外なので、家族でも受けたことのある人は外れます。使用者ごとに分けて申請してください。</p>
+</div>
 
 <h2>いくら受け取れる？補助額と支給の仕組み</h2>
 <div class="talk">
@@ -204,6 +244,46 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
 <p>補助は「対象者1人につき1個まで」です。使用者ごとに分けて申請してください。過去にこの補助を受けたことがある使用者本人は、今回対象外になります。</p>
 </div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>税込2,000円のヘルメットだと、補助はいくらですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>購入費用の2分の1で、1,000円です。上限の2,000円に届くのは、税込4,000円以上のヘルメットを買ったときです。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>税込4,000円ちょうどなら満額ですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>はい。半分がちょうど2,000円で、上限いっぱい受け取れます。税込5,000円でも半分は2,500円ですが、上限で2,000円に止まります。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>税込1,980円の安いヘルメットはどうなりますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>半分の990円が補助額です。金額が小さいヘルメットほど、補助額も小さくなる仕組みです。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>送料は購入費用に入れられますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>入れられません。送料は購入費用から除かれます。値引き分も同じ扱いです。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>レジでポイントをたくさん使うと損ですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>補助額の計算では、ポイント利用分は購入費用から除かれます。実際に負担した金額が計算のもとになるので、全額ポイントで払うと補助額は小さくなります。</p>
+</div>
 
 <h2>誰が申請できる？応募資格と対象条件</h2>
 <div class="talk">
@@ -221,6 +301,46 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="talk expert">
 <div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
 <p>原則は使用者本人の申請ですが、平成20年4月2日以降に生まれた方、つまり令和9年3月31日時点で満18歳以下の方については、保護者が申請することになっています。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>学生でも使えますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>年齢の条件はないので、市内在住であれば学生かどうかは関係ありません。ただし申請者は年齢で決まっていて、令和9年3月31日時点で満18歳以下にあたる方は、保護者が申請します。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>子どものヘルメットを祖父母が買った場合はどうですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>購入者は、使用者本人か保護者に限られます。祖父母が保護者にあたるかどうかは個別の事情で判断が分かれるので、買う前に担当窓口へ確認してください。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>過去に受けたかどうか、自分で分からないときは？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>過去にこの補助を受けた使用者は対象外です。心当たりがある場合は、申請の前にヘルメット補助金担当へ確認するのが確実です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>夫婦で1個ずつ買うのは大丈夫ですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>使用者ごとに1個までなので、それぞれが使用者であれば、それぞれの分が対象になり得ます。申請は使用者ごとに分けてください。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>市外のお店で買ってもいいんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>名古屋市の案内では、購入する店舗の場所は条件に挙がっていません。インターネットでの購入も対象です。ただし個人間売買やフリーマーケットサイトでの購入は対象外です。</p>
 </div>
 
 <h2>どんなヘルメットが対象になる？対象経費・取組</h2>
@@ -242,6 +362,50 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="talk expert">
 <div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
 <p>中古品は未使用でも対象外です。個人間売買やフリーマーケットサイトでの購入も対象外になります。買う時期も決まっていて、令和8年2月28日から令和9年2月26日までに購入したものが対象です。ネット購入の場合は、領収書の注文日で判断されます。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>CEマークなら、どれでも対象ですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>CEマークは、EN1078の規格のものだけが対象です。表示が同じCEでも、規格が違うものは対象になりません。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>マークはどこで確認すればいいですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>ヘルメット本体の表示を確認してください。SG・JCF・CE（EN1078）・GS・CPSCの5つのうち、いずれかのマークが必要です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>未使用の中古品なら大丈夫ですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>対象外です。市の案内では、中古品は未使用品を含めて対象外と明記されています。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>フリマアプリで新品未開封を買ったらどうですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>個人間売買やフリーマーケットサイト等での購入分は対象外です。新品でも対象にはなりません。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>買う時期の条件をもう一度教えてください。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>対象の購入期間は、令和8年2月28日から令和9年2月26日までです。この期間より前に買ったものは対象外です。インターネット購入の場合は、領収書の注文日で判断されます。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>まとめると、対象は「5つの基準のいずれかを満たす新品」で、「本人か保護者が、対象期間内に買ったもの」です。この点を買う前に確認すれば、対象外になる失敗は避けられます。</p>
 </div>
 
 <div class="slot">
@@ -271,6 +435,54 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
 <p>申請期間は令和8年4月1日から令和9年2月26日までで、必着です。加えて、購入日から原則3か月以内に申請することになっています。予算の上限に達すると期間中でも終了することがあるので、買ったら早めの申請が安全です。振込までは約3か月以内が目安で、申請が多いと3か月以上かかる場合もあります。</p>
 </div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>学習テキストは、どこにありますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>市のホームページにある「自転車安全利用テキスト」です。購入前に学習するのが、名古屋市の手順の特徴です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>小さい子どもの場合は、学習はどうしますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>小さなお子さまは、保護者と一緒に学習することになっています。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>用紙で郵送する場合、宛先はどこですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>名古屋市スポーツ市民局地域安全推進課あてです。窓口に出す場合は、区役所の地域力推進課に提出できます。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>期限は2つあると聞きました。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>はい。申請期間の締切は令和9年2月26日必着で、加えて購入日から原則3か月以内に申請することになっています。2つのうち早い方に合わせて動くのが安全です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>申請してから振り込まれるまで、どれくらいですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>申請から約3か月以内が目安です。申請が多数の場合は、3か月以上かかる場合もあると市は案内しています。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>予算がなくなったらどうなりますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>予算の上限に達した場合は、申請期間の途中でも補助を終了することがあります。対象期間内に買っても、申請が遅れると受け付けてもらえない可能性があります。</p>
+</div>
 
 <h2>申請で差し戻されないためのポイント</h2>
 <div class="talk">
@@ -285,6 +497,42 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
 <p>電子申請では、領収証等の画像が鮮明に読めることも大事です。金額や日付が読み取れないと確認が進みません。ここで断言できない個別の事情がある場合は、市の担当窓口に確認するのが確実です。</p>
 </div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>適格請求書では、なぜダメなんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>市が公表している不備の事例に「添付書類が領収書ではなく適格請求書だった」というケースがあります。お店では「領収書」がほしいと伝えてください。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>領収書の宛名は、空欄でもいいですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>空欄は不備の事例として挙げられています。領収書を受け取るときに、宛名欄が空欄でないかをその場で確認してください。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>電子申請で写真がぼやけていたらどうなりますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>領収証等の画像が鮮明に読めることが大事です。金額や日付が読み取れないと、確認が進みません。撮り直してから送ってください。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>不備があったら、補助は受けられないんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>市の案内では不備の事例として公表されている段階で、個別の扱いはケースで異なります。心配な点がある場合は、出す前に担当窓口へ確認するのが確実です。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>差し戻しを避ける要点は3つです。領収書であること、宛名が入っていること、画像が鮮明なこと。申請前の少しの確認で防げます。</p>
+</div>
 
 <h2>申請前に気になる疑問は？よくある質問と相談先</h2>
 <div class="talk">
@@ -295,11 +543,63 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
 <p>名古屋市スポーツ市民局地域安全推進課のヘルメット補助金担当です。電話は052-972-3040。市の公式ページにはQ&amp;AのPDFも用意されています。迷ったら、買う前に一度確認するのがいちばん確実です。</p>
 </div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>相談先の電話番号を、もう一度教えてください。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>名古屋市スポーツ市民局市民生活部地域安全推進課のヘルメット補助金担当で、電話は052-972-3040です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>公式ページに資料はありますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>市の公式ページには、Q&AのPDFが用意されています。よくある疑問は、まずそちらで確認できます。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>相談は、買う前と買った後のどちらがいいですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>迷う点があるなら、買う前です。対象期間や購入先の条件は、買った後では変えられません。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>予算の上限に達して終了していたら、どうなりますか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>その場合は補助を受けられません。終了の有無は市の公式ページと窓口で確認できます。申請期間の終わりが近づいたら、早めに確認してください。</p>
+</div>
 
 <h2>制度の全体像は？基本情報をまとめておさらい</h2>
 <div class="talk expert">
 <div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
 <p>最後に、基本情報を表でおさらいしましょう。数値はすべて市の公式案内どおりです。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>最後に、買うときの順番で気をつけることは？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>対象期間内に、5つの安全基準のいずれかを満たす新品を、使用者本人か保護者が買うこと。そして領収書を受け取ることです。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>申請で一番の落とし穴は何ですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>購入日から原則3か月以内という期限と、領収書まわり（適格請求書・宛名空欄）です。買った月のうちに申請まで済ませるのが安全です。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>基本情報は、この後の表でもおさらいできます。数値はすべて市の公式案内どおりですが、制度は変更されることがあります。申請の前に、公式ページで最新の内容を確認してください。</p>
 </div>
 
 <h2 id="faq">よくある質問：名古屋市のヘルメット補助金</h2>
