@@ -47,17 +47,25 @@ h3{font-size:17px;margin:20px 0 8px}
 .nums .n .hl{background:var(--yel);padding:0 7px;border-radius:4px}
 .nums .l{font-size:12.5px;font-weight:700;color:var(--ink)}
 /* conclusion box (1-A) */
-.kbox{background:#fff;border:3px solid var(--ink);border-radius:16px;margin:13px 0 6px;overflow:hidden;box-shadow:var(--sh)}
-.kbox .kh{color:var(--ink);font-weight:900;font-size:16px;padding:11px 16px 8px;border-bottom:3px solid var(--yel)}
+.kbox{margin:10px 0 6px}
+.kbox .kh{color:var(--ink);font-weight:900;font-size:16.5px;padding:0 2px 6px;border-bottom:3px solid var(--yel)}
+.kbox .kh + .krow{margin-top:6px}
 .kbox .kh small{display:inline-block;background:var(--yel);color:var(--ink);font-size:12px;font-weight:900;border-radius:5px;padding:2px 8px;margin-left:9px;vertical-align:2px}
-.krow{display:flex;align-items:center;gap:12px;padding:11px 14px;color:var(--ink);text-decoration:none;min-height:54px;border-top:1px solid var(--line)}
+.krow{background:#fff;border:1.5px solid #d9d9d3;border-radius:16px;box-shadow:var(--shs);margin-top:10px;overflow:hidden}
+.krow.main{border:2.5px solid var(--ink)}
+.kmain{display:flex;align-items:center;gap:12px;padding:11px 14px;color:var(--ink);text-decoration:none;min-height:76px}
 .krow .th{width:92px;height:69px;object-fit:cover;border-radius:10px;flex:0 0 auto;display:block}
 .krow .tx{display:flex;flex-wrap:wrap;align-items:center;gap:3px 9px;flex:1;min-width:0}
-.krow .sit{font-weight:900;font-size:15px}
-.krow .dst .arr{color:var(--ink);font-size:21px;font-weight:900;line-height:1;margin-right:5px}
-.krow .dst{color:var(--ink);font-weight:900;font-size:16.5px;box-shadow:inset 0 -0.52em 0 var(--yel);padding:0 2px;flex:1 1 100%;order:3}
+.krow .sit{font-weight:900;font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.krow .sit .st{font-size:11.5px;padding:3px 8px}
+.krow .dst{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:900;font-size:16.5px;flex:1 1 100%;order:3;line-height:1.45}
+.krow .dst .arr{color:var(--ink);font-size:21px;font-weight:900;line-height:1}
 .krow .gate{margin-left:auto;border:2px solid var(--ink);border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:900;white-space:nowrap;color:var(--ink);background:#fff;order:2}
-.krow.main .dst{font-size:17.5px}
+.krow.main .dst{font-size:17.5px;box-shadow:inset 0 -0.52em 0 var(--yel);padding:0 2px}
+.kact{border-top:1px dashed #d9d9d3;padding:10px 14px 12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.kact a{display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border:2px solid var(--ink);border-radius:999px;font-weight:900;font-size:14px;text-decoration:none;background:#fff;color:var(--ink);line-height:1.4}
+.kact a.primary{background:var(--yel)}
+.kact .soon{display:inline-flex;align-items:center;min-height:44px;margin-top:0;padding:8px 15px;border-radius:999px;font-size:14px}
 /* main route (yellow goal panel) */
 .route{background:var(--yel);border:3px solid var(--ink);border-radius:16px;padding:18px;margin:18px 0 6px;box-shadow:var(--sh)}
 .route .tag{display:inline-block;background:#fff;color:var(--ink);border:2px solid var(--ink);font-weight:900;font-size:13.5px;border-radius:6px;padding:3px 11px}
@@ -115,6 +123,10 @@ h3{font-size:17px;margin:20px 0 8px}
 .spot .ph figcaption{font-size:12px;color:var(--gray);padding:6px 14px 0;line-height:1.55}
 .svwrap{position:relative;aspect-ratio:4/3;background:var(--bg)}
 .svwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.spot .ph button.svcover{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:var(--bg);cursor:pointer;display:block;font:inherit;text-align:left}
+.spot .ph button.svcover img{width:100%;height:100%;object-fit:cover;display:block}
+.svcover .svtag{position:absolute;top:10px;left:10px;background:#fff;border:1.5px solid var(--ink);border-radius:8px;padding:3px 9px;font-size:13px;font-weight:700;line-height:1.5;max-width:calc(100% - 20px)}
+.svcover .svbtn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--yel);color:var(--ink);font-weight:900;font-size:16.5px;line-height:1.4;padding:13px 20px;border-radius:999px;border:2.5px solid var(--ink);box-shadow:var(--sh);white-space:nowrap}
 .svnote{font-size:12.5px;color:var(--gray);line-height:1.6;padding:6px 14px 0;margin:0}
 .spot .bd{padding:6px 16px 16px}
 .spot .hd{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:8px 0 2px}
@@ -252,12 +264,16 @@ html{scroll-behavior:smooth}
 
 <div class="kbox" aria-label="先に結論：状況ごとの行き先">
 <div class="kh">先に結論：迷ったらここ<small>行き先は1つだけ</small></div>
-<a class="krow main" href="#route-main"><img class="th" src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">新幹線で着いた</span><span class="dst"><span class="arr">→</span>③ 新幹線南のりかえ口の預かり所（改札の目の前）</span><span class="gate">改札内</span></span></a>
-<a class="krow" href="#card-yaesu-south"><img class="th" src="../img/spot1-yaesu-south.jpg" alt="八重洲南口の入口" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">帰りの新幹線に乗る</span><span class="dst"><span class="arr">→</span>① 八重洲南口カウンター</span><span class="gate">改札外</span></span></a>
-<a class="krow" href="#card-yamato-daimaru"><img class="th" src="../img/spot9-grantokyo-north.jpg" alt="大丸東京店が入るビル" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">ホテルをチェックアウトした</span><span class="dst"><span class="arr">→</span>⑨ 大丸東京店3階・ヤマト運輸</span><span class="gate">改札外</span></span></a>
-<a class="krow" href="#card-lockers"><img class="th" src="../img/spot2-gransta-north-gate.jpg" alt="グランスタ地下北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">ロッカーに入れたい</span><span class="dst"><span class="arr">→</span>⑦ グランスタ地下のロッカー</span><span class="gate">改札内</span></span></a>
-<a class="krow" href="#booking"><img class="th" src="../img/spot10-marunouchi-north-gate.jpg" alt="丸の内北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">確実に押さえたい（予約）</span><span class="dst"><span class="arr">→</span>⑥ 予約できるロッカー</span><span class="gate">改札外</span></span></a>
-<a class="krow" href="#card-sagawa"><img class="th" src="../img/spot8-ichibangai-baggage.jpg" alt="佐川急便の手荷物預かり処の店舗" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">荷物を宿へ送りたい</span><span class="dst"><span class="arr">→</span>⑧ 佐川急便・東京駅一番街</span><span class="gate">改札外</span></span></a>
+<div class="krow main"><a class="kmain" href="#route-main"><img class="th" src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit"><span class="st st-walk">窓口で受付</span>新幹線で着いた</span><span class="dst"><span class="num">3</span><span class="arr">→</span>新幹線南のりかえ口の預かり所（改札の目の前）</span><span class="gate">改札内</span></span></a></div>
+<div class="krow"><a class="kmain" href="#card-yaesu-south"><img class="th" src="../img/spot1-yaesu-south.jpg" alt="八重洲南口の入口" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit"><span class="st st-walk">窓口で受付</span>帰りの新幹線に乗る</span><span class="dst"><span class="num">1</span><span class="arr">→</span>八重洲南口カウンター</span><span class="gate">改札外</span></span></a></div>
+<div class="krow"><a class="kmain" href="#card-yamato-daimaru"><img class="th" src="../img/spot9-grantokyo-north.jpg" alt="大丸東京店が入るビル" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit"><span class="st st-walk">窓口で受付</span>ホテルをチェックアウトした</span><span class="dst"><span class="num">9</span><span class="arr">→</span>大丸東京店3階・ヤマト運輸</span><span class="gate">改札外</span></span></a>
+<div class="kact"><a class="aff" data-label="C.jutro スーツケース（結論ボックス・チェックアウト行）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeee8e1.69a2c878.5aeee8e2.de62aaf7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener">お土産で荷物が増えたら：大きめスーツケースを見る（楽天市場）</a></div></div>
+<div class="krow"><a class="kmain" href="#card-lockers"><img class="th" src="../img/spot2-gransta-north-gate.jpg" alt="グランスタ地下北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit"><span class="st st-self">その場で入れる</span>ロッカーに入れたい</span><span class="dst"><span class="num">7</span><span class="arr">→</span>グランスタ地下のロッカー</span><span class="gate">改札内</span></span></a>
+<div class="kact"><a class="aff" data-label="TANOBI スーツケース（結論ボックス・ロッカー行）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeeed49.2b1e9947.5aeeed4a.2f9c33a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbusyman%2Fpp003393%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener">ロッカーに入るサイズのスーツケースを見る（楽天市場）</a></div></div>
+<div class="krow"><a class="kmain" href="#booking"><img class="th" src="../img/spot10-marunouchi-north-gate.jpg" alt="丸の内北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit"><span class="st st-book">予約できる</span>確実に押さえたい（予約）</span><span class="dst"><span class="num">6</span><span class="arr">→</span>予約できるロッカー</span><span class="gate">改札外</span></span></a>
+<div class="kact"><a class="primary" href="https://multiecube.com/location/1422/" target="_blank" rel="noopener">⑥の公式サイトで空きを見る・予約する</a><span class="soon" data-slot="bounce-kbox" aria-disabled="true">Bounceで予約する（準備中）</span></div></div>
+<div class="krow"><a class="kmain" href="#card-sagawa"><img class="th" src="../img/spot8-ichibangai-baggage.jpg" alt="佐川急便の手荷物預かり処の店舗" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit"><span class="st st-book">予約できる</span>荷物を宿へ送りたい</span><span class="dst"><span class="num">8</span><span class="arr">→</span>佐川急便・東京駅一番街</span><span class="gate">改札外</span></span></a>
+<div class="kact"><a class="primary" href="https://www.sagawa-exp.co.jp/hands-freetravel/servicecenter/tokyo_station.html" target="_blank" rel="noopener">佐川急便の公式ページでWeb予約する</a></div></div>
 </div>
 
 <section class="route" id="route-main">
@@ -456,8 +472,8 @@ html{scroll-behavior:smooth}
 </section>
 
 <section class="spot" id="card-lockers">
-<div class="ph"><div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!1m0!4v1797316774102!6m8!1m7!1sdigfws1kDgi6FK5tN0NIJg!2m2!1d35.68095034595014!2d139.7667896858202!3f270!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="グランスタ地下・南側通路のコインロッカーのストリートビュー"></iframe></div>
-<p class="svnote">現地の視界（Google ストリートビュー公式埋め込み）：グランスタ地下・南側通路のロッカー群が写っています。最初にロッカーが見える向きで表示されます。</p></div>
+<div class="ph"><div class="svwrap"><button type="button" class="svcover" data-src="https://www.google.com/maps/embed?pb=!1m0!4v1797316774102!6m8!1m7!1sdigfws1kDgi6FK5tN0NIJg!2m2!1d35.68095034595014!2d139.7667896858202!3f270!4f0!5f0.7820865974627469" data-title="グランスタ地下・南側通路のコインロッカーのストリートビュー" aria-label="コインロッカー（グランスタ地下・南側通路）の360°ビューを開く"><img src="../img/spot5-gransta.jpg" alt="グランスタ東京の通路" width="1280" height="960" loading="lazy"><span class="svtag">コインロッカー（グランスタ地下・南側通路）</span><span class="svbtn">▶ タップで360°ビューを見る</span></button><noscript><p class="svnote"><a href="https://www.google.com/maps/embed?pb=!1m0!4v1797316774102!6m8!1m7!1sdigfws1kDgi6FK5tN0NIJg!2m2!1d35.68095034595014!2d139.7667896858202!3f270!4f0!5f0.7820865974627469">Google マップで360°ビューを見る</a></p></noscript></div>
+<p class="svnote">現地の視界（Google ストリートビュー公式埋め込み）：タップすると、グランスタ地下・南側通路の360°ビューが開きます。ロッカーは、開いた直後は右寄りに見える向きです。ビューを回すと、ロッカーの並びが見えます。（カバー写真：グランスタ東京の通路、MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）</p></div>
 <div class="bd">
 <div class="hd"><span class="num">7</span><h3>コインロッカー（駅各所）</h3><span class="st st-self">その場で入れる</span></div>
 <p class="dir">いちばん台数が多いのは地下1階グランスタ付近（改札内）</p>
@@ -560,8 +576,8 @@ html{scroll-behavior:smooth}
 </figure>
 
 <section class="spot" id="card-multiecube">
-<div class="ph"><div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316705963!6m8!1m7!1sx-J4irO3ClJIrek1HdYUkg!2m2!1d35.68192019694327!2d139.7670593456583!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="マルチエキューブのロッカー壁のストリートビュー"></iframe></div>
-<p class="svnote">現地の視界（Google ストリートビュー公式埋め込み）：写っている緑色のロッカー壁が、マルチエキューブのロッカーです。最初にロッカーが見える向きで表示されます。</p></div>
+<div class="ph"><div class="svwrap"><button type="button" class="svcover" data-src="https://www.google.com/maps/embed?pb=!4v1797316705963!6m8!1m7!1sx-J4irO3ClJIrek1HdYUkg!2m2!1d35.68192019694327!2d139.7670593456583!3f0!4f0!5f0.7820865974627469" data-title="マルチエキューブのロッカー壁のストリートビュー" aria-label="マルチエキューブ（北自由通路）の360°ビューを開く"><img src="../img/spot10-marunouchi-north-gate.jpg" alt="丸の内北口の改札" width="1280" height="960" loading="lazy"><span class="svtag">マルチエキューブ（北自由通路）</span><span class="svbtn">▶ タップで360°ビューを見る</span></button><noscript><p class="svnote"><a href="https://www.google.com/maps/embed?pb=!4v1797316705963!6m8!1m7!1sx-J4irO3ClJIrek1HdYUkg!2m2!1d35.68192019694327!2d139.7670593456583!3f0!4f0!5f0.7820865974627469">Google マップで360°ビューを見る</a></p></noscript></div>
+<p class="svnote">現地の視界（Google ストリートビュー公式埋め込み）：タップすると、北自由通路沿いの360°ビューが開きます。写っている緑色のロッカー壁が、マルチエキューブのロッカーです。（カバー写真：丸の内北口の改札、MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）</p></div>
 <div class="bd">
 <div class="hd"><span class="num">6</span><h3>マルチエキューブ（予約できるロッカー）</h3><span class="st st-book">予約できる</span></div>
 <p class="dir">改札外1F・北自由通路沿いのロッカー壁</p>
@@ -772,6 +788,7 @@ html{scroll-behavior:smooth}
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FXZPJWXX71');
 document.querySelectorAll('a.aff').forEach(function(a){a.addEventListener('click',function(){var u=a.href;var dom='other';if(u.indexOf('rakuten')>-1){dom='rakuten';}gtag('event','affiliate_click',{link_url:u,link_domain:dom,link_text:a.getAttribute('data-label')||a.textContent.trim().slice(0,60),link_zone:document.title,page_location:location.href});});});
+document.querySelectorAll('.svcover').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=b.getAttribute('data-src');f.title=b.getAttribute('data-title');f.setAttribute('allowfullscreen','');f.setAttribute('referrerpolicy','no-referrer-when-downgrade');b.replaceWith(f);});});
 </script>
 </body>
 </html>
