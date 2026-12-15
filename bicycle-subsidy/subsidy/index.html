@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全国の自転車ヘルメット・電動アシスト補助金・助成金一覧</title>
+<meta name="description" content="自転車乗車用ヘルメットや電動アシスト自転車の購入に使える自治体の補助金・助成金を一覧で掲載。締切・金額・地域・対象で絞り込みできます。都道府県からも探せます。">
+<style>
+:root{--navy:#0d2c4f;--acc:#0b6fa4;--yel:#ffd23f;--mut:#5b6b7a;--line:#d7e0e8;--bg:#f4f7fa;--ok:#0a7d43;--end:#8a94a0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:#1c2b38;background:#fff;line-height:1.75;font-size:15.5px}
+a{color:var(--acc)}
+header.site{background:var(--navy);color:#fff}
+header.site .in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{color:#fff;text-decoration:none;font-weight:900;font-size:19px}
+.logo span{color:var(--yel)}
+nav.g a{color:#dbe7f3;text-decoration:none;margin-right:14px;font-size:13.5px}
+main{max-width:1080px;margin:0 auto;padding:18px 16px 40px}
+.crumb{font-size:12.5px;color:var(--mut);margin:4px 0 10px}
+.crumb a{color:var(--mut)}
+h1{font-size:27px;line-height:1.4;margin:6px 0 10px}
+h2{font-size:21px;border-left:6px solid var(--acc);padding-left:10px;margin:34px 0 14px;line-height:1.45}
+h3{font-size:17px;margin:22px 0 8px}
+.count{font-weight:900;color:var(--acc)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs a{border:1px solid var(--line);border-radius:999px;padding:5px 14px;text-decoration:none;font-size:13.5px;background:#fff;color:#1c2b38}
+.filter{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0}
+.filter h2{border:none;padding:0;margin:0 0 10px;font-size:16px}
+.filter .row{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0;font-size:14px}
+.filter .lab{font-weight:900;min-width:52px}
+.filter label{cursor:pointer}
+.filter .ops{margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+select{font-size:14px;padding:4px 8px}
+button.clear{font-size:13px;padding:5px 12px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer}
+.showing{font-weight:900;margin:16px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card .badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.bdg{font-size:11.5px;font-weight:900;border-radius:6px;padding:2px 8px;background:#e8f1f8;color:var(--acc)}
+.bdg.st-open{background:#e3f4ea;color:var(--ok)}
+.bdg.area{background:#fff3cf;color:#7a5b00}
+.card h3{margin:4px 0 6px;font-size:16.5px}
+.card h3 a{text-decoration:none;color:#1c2b38}
+.card .sum{font-size:13.5px;color:var(--mut);margin:0 0 8px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px;margin:0}
+.card dt{font-weight:900;color:var(--mut)}
+.card .dl-note{font-size:12px;color:var(--mut);margin-top:8px}
+.deadline{font-weight:900}
+.remain{background:#c62828;color:#fff;border-radius:6px;padding:1px 7px;font-size:12px;margin-left:6px}
+.talk{display:flex;gap:12px;margin:12px 0}
+.talk .who{flex:0 0 86px;text-align:center}
+.talk .nm{display:block;font-weight:900;font-size:14px}
+.talk .role{display:block;font-size:11.5px;color:var(--mut)}
+.talk .av{width:52px;height:52px;border-radius:50%;margin:0 auto 4px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;background:var(--acc)}
+.talk.expert .av{background:#e07b00}
+.talk p{background:var(--bg);border-radius:12px;padding:10px 14px;margin:0;flex:1}
+.talk.expert p{background:#fff7ea}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips a,.chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 13px;font-size:13.5px;text-decoration:none;color:#1c2b38}
+.fchip{border:1px solid var(--acc);background:#e8f1f8;color:var(--acc);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700;cursor:pointer}
+.cta-band{background:var(--navy);color:#fff;border-radius:12px;padding:18px;margin:26px 0;text-align:center}
+.cta-band a{display:inline-block;background:var(--yel);color:#111;font-weight:900;border-radius:8px;padding:10px 22px;text-decoration:none;margin-top:8px}
+.slot{border:2px dashed #c9a227;background:#fffbe8;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14px}
+.slot a{font-weight:900}
+.src{font-size:13px;color:var(--mut)}
+.disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
+footer.site{background:var(--navy);padding:32px 16px 24px;font-size:13px;color:#b9c9da}
+footer.site .in{max-width:1080px;margin:0 auto}
+footer.site a{color:#dbe7f3}
+footer.site h4{color:#fff;margin:16px 0 6px;font-size:13.5px}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 24px}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin:4px 0}
+@media (max-width:640px){nav.g{display:none}h1{font-size:23px}.talk .who{flex-basis:64px}}
+
+.prefgroups h3{margin:18px 0 6px}
+.pref{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:0 8px 8px 0;font-size:14px}
+.pref img{width:20px;height:20px;flex:0 0 auto}
+.pref a{text-decoration:none;color:#1c2b38;font-weight:700}
+.pref .cnt{color:var(--mut);font-size:12.5px}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-FXZPJWXX71');
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"自転車補助金データベース","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/"},{"@type": "ListItem", "position": 2, "name": "補助金・給付金一覧", "item": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ItemList", "numberOfItems": 68, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "名古屋市 自転車乗車用ヘルメット購入費補助金", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/nagoya-helmet/"}, {"@type": "ListItem", "position": 2, "name": "蒲郡市 電動アシスト自転車購入費補助金", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/gamagori-eassist/"}, {"@type": "ListItem", "position": 3, "name": "葛飾区 子ども2人乗せ自転車等購入費助成", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/katsushika-child-bicycle/"}, {"@type": "ListItem", "position": 4, "name": "蒲郡市 自転車乗車用ヘルメット着用促進事業費補助金", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/purpose/bicycle/#card-gamagori-helmet"}, {"@type": "ListItem", "position": 5, "name": "さいたま市 パパ・ママ自転車安全推進サポーター事業（3人乗り自転車購入費補助）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/purpose/bicycle/#card-saitama"}, {"@type": "ListItem", "position": 6, "name": "守山市 自転車購入補助金", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/purpose/bicycle/#card-moriyama"}, {"@type": "ListItem", "position": 7, "name": "豊橋市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-toyohashi"}, {"@type": "ListItem", "position": 8, "name": "岡崎市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-okazaki"}, {"@type": "ListItem", "position": 9, "name": "一宮市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-ichinomiya"}, {"@type": "ListItem", "position": 10, "name": "瀬戸市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-seto"}, {"@type": "ListItem", "position": 11, "name": "半田市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-handa"}, {"@type": "ListItem", "position": 12, "name": "春日井市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-kasugai"}, {"@type": "ListItem", "position": 13, "name": "豊川市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-toyokawa"}, {"@type": "ListItem", "position": 14, "name": "津島市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-tsushima"}, {"@type": "ListItem", "position": 15, "name": "碧南市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-hekinan"}, {"@type": "ListItem", "position": 16, "name": "刈谷市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-kariya"}, {"@type": "ListItem", "position": 17, "name": "豊田市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-toyota"}, {"@type": "ListItem", "position": 18, "name": "安城市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-anjo"}, {"@type": "ListItem", "position": 19, "name": "西尾市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-nishio"}, {"@type": "ListItem", "position": 20, "name": "犬山市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-inuyama"}, {"@type": "ListItem", "position": 21, "name": "常滑市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-tokoname"}, {"@type": "ListItem", "position": 22, "name": "江南市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-konan"}, {"@type": "ListItem", "position": 23, "name": "小牧市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-komaki"}, {"@type": "ListItem", "position": 24, "name": "稲沢市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-inazawa"}, {"@type": "ListItem", "position": 25, "name": "新城市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-shinshiro"}, {"@type": "ListItem", "position": 26, "name": "東海市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-tokai"}, {"@type": "ListItem", "position": 27, "name": "大府市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-obu"}, {"@type": "ListItem", "position": 28, "name": "知多市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-chita"}, {"@type": "ListItem", "position": 29, "name": "知立市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-chiriyu"}, {"@type": "ListItem", "position": 30, "name": "尾張旭市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-owariasahi"}, {"@type": "ListItem", "position": 31, "name": "高浜市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-takahama"}, {"@type": "ListItem", "position": 32, "name": "豊明市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-toyoake"}, {"@type": "ListItem", "position": 33, "name": "日進市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-nisshin"}, {"@type": "ListItem", "position": 34, "name": "田原市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-tahara"}, {"@type": "ListItem", "position": 35, "name": "愛西市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-aisai"}, {"@type": "ListItem", "position": 36, "name": "清須市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-kiyosu"}, {"@type": "ListItem", "position": 37, "name": "北名古屋市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-kitanagoya"}, {"@type": "ListItem", "position": 38, "name": "弥富市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-yatomi"}, {"@type": "ListItem", "position": 39, "name": "みよし市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-miyoshi"}, {"@type": "ListItem", "position": 40, "name": "あま市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-ama"}, {"@type": "ListItem", "position": 41, "name": "長久手市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-nagakute"}, {"@type": "ListItem", "position": 42, "name": "東郷町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-togo"}, {"@type": "ListItem", "position": 43, "name": "豊山町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-toyoyama"}, {"@type": "ListItem", "position": 44, "name": "大口町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-oguchi"}, {"@type": "ListItem", "position": 45, "name": "扶桑町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-fuso"}, {"@type": "ListItem", "position": 46, "name": "大治町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-oharu"}, {"@type": "ListItem", "position": 47, "name": "蟹江町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-kanie"}, {"@type": "ListItem", "position": 48, "name": "飛島村 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-tobishima"}, {"@type": "ListItem", "position": 49, "name": "阿久比町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-agui"}, {"@type": "ListItem", "position": 50, "name": "東浦町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-higashiura"}, {"@type": "ListItem", "position": 51, "name": "美浜町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-mihama"}, {"@type": "ListItem", "position": 52, "name": "武豊町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-taketoyo"}, {"@type": "ListItem", "position": 53, "name": "幸田町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-kota"}, {"@type": "ListItem", "position": 54, "name": "練馬区 自転車ヘルメット購入費助成", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-nerima"}, {"@type": "ListItem", "position": 55, "name": "江東区 自転車用ヘルメット購入費用助成", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-koto"}, {"@type": "ListItem", "position": 56, "name": "江戸川区 自転車用ヘルメット購入費用補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-edogawa"}, {"@type": "ListItem", "position": 57, "name": "千代田区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-chiyoda"}, {"@type": "ListItem", "position": 58, "name": "港区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-minato"}, {"@type": "ListItem", "position": 59, "name": "墨田区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-sumida"}, {"@type": "ListItem", "position": 60, "name": "渋谷区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-shibuya"}, {"@type": "ListItem", "position": 61, "name": "中野区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-nakano"}, {"@type": "ListItem", "position": 62, "name": "豊島区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-toshima"}, {"@type": "ListItem", "position": 63, "name": "足立区 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-adachi"}, {"@type": "ListItem", "position": 64, "name": "立川市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-tachikawa"}, {"@type": "ListItem", "position": 65, "name": "武蔵野市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-musashino"}, {"@type": "ListItem", "position": 66, "name": "青梅市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-ome"}, {"@type": "ListItem", "position": 67, "name": "調布市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-chofu"}, {"@type": "ListItem", "position": 68, "name": "府中市 自転車乗車用ヘルメット購入補助", "url": "https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/tokyo/#card-fuchu"}]}
+</script>
+</head>
+<body>
+<header class="site"><div class="in">
+<a class="logo" href="../">自転車補助金<span>データベース</span></a>
+<nav class="g">
+<a href="./">補助金・助成金を探す</a>
+<a href="./">地域別</a>
+<a href="../purpose/bicycle/">目的別</a>
+<a href="nagoya-helmet/">対象者別</a>
+<a href="./">都道府県一覧</a>
+<a href="../purpose/bicycle/#faq">よくある質問</a>
+</nav>
+</div></header>
+<main>
+<p class="crumb"><a href="../">ホーム</a> / 補助金・給付金一覧</p>
+<h1>全国の自転車ヘルメット・電動アシスト自転車の購入補助金・助成金一覧</h1>
+<p>現在は、愛知県・東京都・埼玉県・滋賀県の制度を掲載しています（2026年12月15日時点）。国の全国一律の制度はなく、実施しているのは市区町村のため、金額も対象者も自治体ごとに異なります。</p>
+
+<h2 id="list">新着・締切が近い補助金・助成金</h2>
+<p>補助金・助成金を一覧で掲載。締切・金額・地域・対象などで絞り込みできます。</p>
+
+<section class="filter" aria-label="条件で絞り込む">
+<h2>条件で絞り込む</h2>
+<div class="row"><span class="lab">状態</span>
+<label><input type="checkbox" class="f-status" value="open" checked> 募集中</label>
+<label><input type="checkbox" class="f-status" value="soon"> 募集予定</label>
+<label><input type="checkbox" class="f-status" value="end"> 受付終了</label>
+</div>
+<div class="row"><span class="lab">締切</span>
+<label><input type="radio" name="f-deadline" value="any" checked> 指定なし</label>
+<label><input type="radio" name="f-deadline" value="30"> 1ヶ月以内</label>
+<label><input type="radio" name="f-deadline" value="90"> 3ヶ月以内</label>
+<label><input type="radio" name="f-deadline" value="180"> 6ヶ月以内</label>
+</div>
+<div class="row"><span class="lab">補助上限額</span>
+<label><input type="radio" name="f-amount" value="any" checked> 指定なし</label>
+<label><input type="radio" name="f-amount" value="10000"> 〜1万円</label>
+<label><input type="radio" name="f-amount" value="30000"> 〜3万円</label>
+<label><input type="radio" name="f-amount" value="30001"> 3万円〜</label>
+</div>
+<div class="row"><span class="lab">地域</span>
+<label><input type="radio" name="f-area" value="any" checked> すべて</label>
+<label><input type="radio" name="f-area" value="local"> 地域限定</label>
+</div>
+<div class="row"><span class="lab">対象</span>
+<label><input type="checkbox" class="f-aud" value="child"> 子ども・子育て世帯</label>
+<label><input type="checkbox" class="f-aud" value="senior"> 高齢者</label>
+<label><input type="checkbox" class="f-aud" value="all"> 全年齢</label>
+<label><input type="checkbox" class="f-aud" value="adult"> 18歳以上</label>
+</div>
+<div class="ops">
+<label>並び替え：
+<select id="f-sort">
+<option value="rec">おすすめ順</option>
+<option value="deadline">締切が近い順</option>
+<option value="amount">金額が高い順</option>
+</select></label>
+<button type="button" class="clear" id="f-clear">条件をクリア</button>
+</div>
+<div class="chips" id="f-chips" style="display:none"></div>
+</section>
+
+<p class="showing"><span id="f-count">68</span>件表示</p>
+<div class="cards" id="cards">
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="nagoya-helmet/">名古屋市 自転車乗車用ヘルメット購入費補助金</a></h3>
+<p class="sum">名古屋市内在住の方（全年齢）が、安全基準を満たす新品ヘルメットを買うときに使える補助金です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円</dd>
+<dt>補助率</dt><dd>購入費用（税込）の2分の1（10円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：名古屋市公式ウェブサイト</p>
+<p class="src">参照：<a href="https://www.city.nagoya.jp/bousai/anzen/1014355/1014394/1047354.html" rel="noopener">名古屋市公式「自転車乗車用ヘルメットの購入を補助します」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-inuyama">犬山市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-tokoname">常滑市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-konan">江南市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-inazawa">稲沢市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-takahama">高浜市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-tahara">田原市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-aisai">愛西市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-yatomi">弥富市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-nagakute">長久手市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-kanie">蟹江町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している町です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-agui">阿久比町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している町です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-taketoyo">武豊町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている町です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-28" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-handa">半田市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月28日（日）</span><span class="remain">あと75日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-28" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-hekinan">碧南市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月28日（日）</span><span class="remain">あと75日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-02-28" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-ama">あま市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月28日（日）</span><span class="remain">あと75日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-01" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-kasugai">春日井市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月1日（月）</span><span class="remain">あと76日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-01" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-tsushima">津島市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月1日（月）</span><span class="remain">あと76日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-01" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-shinshiro">新城市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月1日（月）</span><span class="remain">あと76日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-01" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-kiyosu">清須市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月1日（月）</span><span class="remain">あと76日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-10" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-nishio">西尾市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月10日（水）</span><span class="remain">あと85日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-12" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-nisshin">日進市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月12日（金）</span><span class="remain">あと87日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-15" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-seto">瀬戸市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月15日（月）</span><span class="remain">あと90日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-15" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-chita">知多市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月15日（月）</span><span class="remain">あと90日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-15" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-kitanagoya">北名古屋市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準に幼児（6歳）を加えて対象を広げている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月15日（月）</span><span class="remain">あと90日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-15" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-oguchi">大口町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している町です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月15日（月）</span><span class="remain">あと90日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-19" data-amount="15000" data-area="local" data-aud="adult">
+<div class="badges"><span class="bdg">電動アシスト購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="gamagori-eassist/">蒲郡市 電動アシスト自転車購入費補助金</a></h3>
+<p class="sum">蒲郡市内の店舗で電動アシスト自転車を買う方への補助金です。購入前の申請手続きが必須です。</p>
+<dl>
+<dt>補助上限額</dt><dd>15,000円</dd>
+<dt>補助率</dt><dd>購入費（本体部分のみ）の3分の1以内（100円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月19日（金）</span><span class="remain">あと94日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：蒲郡市公式案内（令和8年度）</p>
+<p class="src">参照：<a href="https://www.city.gamagori.lg.jp/uploaded/attachment/114871.pdf" rel="noopener">蒲郡市公式案内（令和8年度）</a></p>
+</article>
+
+<article class="card" id="card-gamagori-helmet" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>蒲郡市 自転車乗車用ヘルメット着用促進事業費補助金</h3>
+<p class="sum">蒲郡市内に住民登録のある方（年齢制限なし）が、市内の店舗で安全基準適合の新品ヘルメットを買うときに使えます。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円</dd>
+<dt>補助率</dt><dd>購入に要した費用（本人支払額）の2分の1（10円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：蒲郡市公式案内（令和8年度）・蒲郡市交付要綱</p>
+<p class="src">参照：<a href="https://www.city.gamagori.lg.jp/uploaded/attachment/115173.pdf" rel="noopener">蒲郡市公式案内（令和8年度）</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-toyohashi">豊橋市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">販売事業者に対する補助制度のため、市民は先に市へ申請して割引券を受け取り、市内の指定店舗で購入する仕組みです（県の実施市町村一覧の注記・県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-okazaki">岡崎市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-ichinomiya">一宮市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-toyokawa">豊川市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-kariya">刈谷市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-toyota">豊田市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-anjo">安城市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準に幼児（0〜6歳）を加えて対象を広げている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-komaki">小牧市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior adult">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-tokai">東海市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準に一般（19〜64歳）を加えて対象を広げている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-obu">大府市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-chiriyu">知立市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-owariasahi">尾張旭市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-toyoake">豊明市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準に幼児（0〜6歳）を加えて対象を広げている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-miyoshi">みよし市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている市です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-togo">東郷町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している町です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-toyoyama">豊山町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている町です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-fuso">扶桑町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している町です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-oharu">大治町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している町です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-tobishima">飛島村 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">愛知県と市町村の協調制度を実施している村です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-higashiura">東浦町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている町です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-mihama">美浜町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている町です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="aichi/#card-kota">幸田町 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</a></h3>
+<p class="sum">県の基準より対象を広げ、全年齢を対象としている町です（対象範囲は県のちらしによる）。金額は県の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県ちらし（2026年度）</p>
+<p class="src">参照：<a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県公式「実施市町村一覧（2026年度）」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-nerima">練馬区 自転車ヘルメット購入費助成</a></h3>
+<p class="sum">練馬区内在住の方（年齢制限なし）が、購入費助成協力店で安全基準を満たした新品ヘルメットを買うときに、1個につき2,000円の助成を受けられます。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円</dd>
+<dt>補助率</dt><dd>定額（販売価格が2,000円未満の場合は販売価格まで）</dd>
+<dt>対象者</dt><dd>区内在住の方（年齢制限なし）。1人1個まで</dd>
+<dt>募集期間</dt><dd>2026年4月1日〜2027年3月31日（水）</dd>
+<dt>方式</dt><dd>購入費助成協力店で購入時に割引（店で申請書兼助成券を記入）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：練馬区公式ホームページ</p>
+<p class="src">参照：<a href="https://www.city.nerima.tokyo.jp/kurashi/sumai/index/helmet.html" rel="noopener">練馬区公式「自転車ヘルメットの購入費を一部助成します」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-koto">江東区 自転車用ヘルメット購入費用助成</a></h3>
+<p class="sum">江東区内在住の方が、事業協力店で安全基準を満たした新品ヘルメットを買うときに、1個あたり最大2,000円の助成を受けられます。区役所での手続きは不要です。</p>
+<dl>
+<dt>補助上限額</dt><dd>最大2,000円</dd>
+<dt>補助率</dt><dd>定額（1個あたり最大2,000円引き）</dd>
+<dt>対象者</dt><dd>区内在住の方（法人は対象外）</dd>
+<dt>募集期間</dt><dd>2026年4月1日〜2027年3月31日（水）【予定】</dd>
+<dt>方式</dt><dd>事業協力店で購入時に割引</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：江東区公式サイト</p>
+<p class="src">参照：<a href="https://www.city.koto.lg.jp/470801/kurashi/kotsu/kotsuanzen/helmet.html" rel="noopener">江東区公式「自転車用ヘルメット購入費用助成」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-04-09" data-amount="50000" data-area="local" data-aud="child">
+<div class="badges"><span class="bdg">子ども乗せ自転車</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">助成金</span></div>
+<h3><a href="katsushika-child-bicycle/">葛飾区 子ども2人乗せ自転車等購入費助成</a></h3>
+<p class="sum">葛飾区で小学生未満の子どもを育てる世帯が、子ども2人乗せ自転車や関連製品を買うときに使える助成です。</p>
+<dl>
+<dt>補助上限額</dt><dd>50,000円</dd>
+<dt>補助率</dt><dd>購入金額の2分の1（100円未満切り捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年4月9日（金）</span><span class="remain">あと115日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：葛飾区公式サイト</p>
+<p class="src">参照：<a href="https://www.city.katsushika.lg.jp/kenkou/1000050/1001803/1037956.html" rel="noopener">葛飾区公式「子ども2人乗せ自転車等の購入費を助成します」</a></p>
+</article>
+
+<article class="card" id="card-saitama" data-status="open" data-deadline="" data-amount="30000" data-area="local" data-aud="child">
+<div class="badges"><span class="bdg">子ども乗せ自転車</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>さいたま市 パパ・ママ自転車安全推進サポーター事業（3人乗り自転車購入費補助）</h3>
+<p class="sum">幼児を2人以上育てる方が「自転車安全推進サポーター」に認定されると、3人乗り電動アシスト自転車の購入補助と子ども用ヘルメット2つの進呈を受けられます。</p>
+<dl>
+<dt>補助上限額</dt><dd>30,000円</dd>
+<dt>補助率</dt><dd>3人乗り電動アシスト付自転車本体の購入費の2分の1（100円未満切捨て）</dd>
+<dt>締切</dt><dd>令和8年11・12月分の募集を実施中（今年度の募集は今回が最後）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：さいたま市公式ウェブサイト</p>
+<p class="src">参照：<a href="https://www.city.saitama.lg.jp/001/010/018/001/001/p070228.html" rel="noopener">さいたま市公式「パパ・ママ自転車安全推進サポーター事業」</a></p>
+</article>
+
+<article class="card" id="card-moriyama" data-status="open" data-deadline="" data-amount="15000" data-area="local" data-aud="child senior adult">
+<div class="badges"><span class="bdg">自転車購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>守山市 自転車購入補助金</h3>
+<p class="sum">守山市内の登録店舗で新品の自転車を買うときに使える補助金です。車種ごとに補助率と条件が分かれています。</p>
+<dl>
+<dt>補助上限額</dt><dd>15,000円（電動アシスト自転車・普通自転車・スポーツ用自転車）／7,500円（幼児同乗用自転車）</dd>
+<dt>補助率</dt><dd>購入費の20％</dd>
+<dt>締切</dt><dd>4月1日以降に市内登録店舗で購入した新品が対象（詳細は市に確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：守山市公式（広報もりやま 2026.4.15）</p>
+<p class="src">参照：<a href="https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/014/856/kohor080415_part11low.pdf" rel="noopener">守山市公式（広報もりやま 2026.4.15）</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-edogawa">江戸川区 自転車用ヘルメット購入費用補助</a></h3>
+<p class="sum">江戸川区内在住の方が、安全基準を満たした新品ヘルメットを買うときに、1個あたり最大2,000円の補助を受けられます。事業協力店での購入のほか、通販などで買った場合は電子申請も使えます。</p>
+<dl>
+<dt>補助上限額</dt><dd>最大2,000円</dd>
+<dt>補助率</dt><dd>定額（1個あたり最大2,000円。2,000円未満の商品はその価格まで）</dd>
+<dt>対象者</dt><dd>区内在住の方（法人は対象外）。1人につき1回限り</dd>
+<dt>募集期間</dt><dd>令和8年度の予算額に達するまで</dd>
+<dt>方式</dt><dd>事業協力店で購入時に割引、または電子申請</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：江戸川区公式ホームページ</p>
+<p class="src">参照：<a href="https://www.city.edogawa.tokyo.jp/e058/kurashi/kotsu/anzentaisaku/helmetjyosei.html" rel="noopener">江戸川区公式「自転車用ヘルメットの購入費用を最大2,000円補助します」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-chiyoda">千代田区 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は千代田区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>千代田区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-minato">港区 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は港区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>港区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-sumida">墨田区 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は墨田区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>墨田区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-shibuya">渋谷区 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は渋谷区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>渋谷区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-nakano">中野区 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は中野区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>中野区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-toshima">豊島区 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は豊島区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>豊島区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-adachi">足立区 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は足立区の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>足立区内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-tachikawa">立川市 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は立川市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>立川市内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-musashino">武蔵野市 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は武蔵野市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>武蔵野市内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-ome">青梅市 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は青梅市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>青梅市内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="open" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-chofu">調布市 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都都民安全総合対策本部の公式一覧（令和8年4月1日時点）に、ヘルメット購入補助を実施している区市として掲載されています。金額・対象・期間の詳細は調布市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>調布市内在住の方</dd>
+<dt>募集期間</dt><dd>未公表（区市の公式ページで確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+<article class="card" data-status="end" data-deadline="" data-amount="" data-area="local" data-aud="">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-end">受付終了</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="tokyo/#card-fuchu">府中市 自転車乗車用ヘルメット購入補助</a></h3>
+<p class="sum">東京都の一覧（令和8年4月1日時点）には掲載されていますが、令和7年度の受付は終了し、制度は令和7年度で終了しています。令和8年度の実施状況は、市の公式ページでご確認ください。</p>
+<dl>
+<dt>補助上限額</dt><dd>未公表（当サイト未確認）</dd>
+<dt>対象者</dt><dd>市内在住の方</dd>
+<dt>募集期間</dt><dd>受付終了（令和7年度で終了）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部の一覧（令和8年4月1日時点）。受付終了の状況は2026年10月時点の確認情報による</p>
+<p class="src">参照：<a href="https://www.tomin-anzen.metro.tokyo.lg.jp/kotsu/jitensha/anzennriyou-sokushin/jitensyahelmet/0000002262" rel="noopener">東京都公式「区市町村が実施する自転車乗車用ヘルメット購入補助事業」</a></p>
+</article>
+
+</div>
+
+<h2 id="prefecture">都道府県から探す</h2>
+<p>都道府県を選ぶと、その都道府県の制度をまとめたページへ移動します。括弧内は掲載件数です。</p>
+<div class="prefgroups">
+<h3>関東</h3>
+<div>
+<span class="pref"><img src="../img/emblem-tokyo.svg" alt="東京都の都章" width="20" height="20"><a href="tokyo/">東京都</a><span class="cnt">(16)</span></span><span class="pref"><img src="../img/emblem-saitama.svg" alt="埼玉県の県章" width="20" height="20"><a href="saitama/">埼玉県</a><span class="cnt">(1)</span></span>
+</div>
+<h3>中部</h3>
+<div>
+<span class="pref"><img src="../img/emblem-aichi.svg" alt="愛知県の県章" width="20" height="20"><a href="aichi/">愛知県</a><span class="cnt">(50)</span></span>
+</div>
+<h3>近畿</h3>
+<div>
+<span class="pref"><img src="../img/emblem-shiga.svg" alt="滋賀県の県章" width="20" height="20"><a href="shiga/">滋賀県</a><span class="cnt">(1)</span></span>
+</div>
+</div>
+
+<div class="cta-band">
+<p><strong>あなたの自治体に使える補助金を探しましょう</strong></p>
+<p>補助金・助成金を目的・対象者・地域から簡単検索。公式情報にもとづいて整理しています。</p>
+<a href="../purpose/bicycle/">補助金を探す</a>
+</div>
+
+<p class="disc">※補助金の内容は各自治体の公式情報にもとづいて掲載していますが、制度は変更・終了する場合があります。申請の前に、必ず自治体の公式ページで最新の内容をご確認ください。</p>
+</main>
+<footer class="site"><div class="in">
+<div class="cols">
+<div><h4>目的から探す</h4><ul>
+<li><a href="../purpose/bicycle/">自転車・ヘルメット購入</a></li>
+<li><a href="./">地域から探す</a></li>
+</ul></div>
+<div><h4>対象者から探す</h4><ul>
+<li><a href="../purpose/bicycle/#card-saitama">子ども・子育て世帯</a></li>
+<li><a href="nagoya-helmet/">全年齢</a></li>
+<li><a href="aichi/">高齢者</a></li>
+</ul></div>
+<div><h4>エリアから探す</h4><ul>
+<li><a href="aichi/">愛知県の補助金・助成金</a></li>
+<li><a href="tokyo/">東京都の補助金・助成金</a></li>
+<li><a href="saitama/">埼玉県の補助金・助成金</a></li>
+<li><a href="shiga/">滋賀県の補助金・助成金</a></li>
+</ul></div>
+<div><h4>サービス</h4><ul>
+<li><a href="./">補助金・助成金を探す</a></li>
+<li><a href="../purpose/bicycle/#faq">よくある質問</a></li>
+</ul></div>
+</div>
+<p>自転車補助金データベースは、自治体が公開している自転車・ヘルメット購入の補助金情報を、公式情報にもとづいて整理しているサイトです。掲載内容の正確さには努めていますが、申請の可否は各自治体の公式案内でご確認ください。</p>
+<p>© 2026 自転車補助金データベース</p>
+</div></footer>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+var count=document.getElementById('f-count');
+var chipsBox=document.getElementById('f-chips');
+function val(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:'any';}
+function labOf(el){var l=el.closest('label');return l?l.textContent.trim():el.value;}
+function renderChips(){
+if(!chipsBox)return;
+chipsBox.innerHTML='';
+var items=[];
+document.querySelectorAll('.f-status:checked').forEach(function(e){items.push({t:'状態：'+labOf(e),clear:function(){e.checked=false;}});});
+var dlv=val('f-deadline');if(dlv!=='any'){var r=document.querySelector('input[name="f-deadline"]:checked');items.push({t:'締切：'+labOf(r),clear:function(){document.querySelector('input[name="f-deadline"][value="any"]').checked=true;}});}
+var amv=val('f-amount');if(amv!=='any'){var r2=document.querySelector('input[name="f-amount"]:checked');items.push({t:'補助上限額：'+labOf(r2),clear:function(){document.querySelector('input[name="f-amount"][value="any"]').checked=true;}});}
+var arv=val('f-area');if(arv!=='any'){var r3=document.querySelector('input[name="f-area"]:checked');items.push({t:'地域：'+labOf(r3),clear:function(){document.querySelector('input[name="f-area"][value="any"]').checked=true;}});}
+document.querySelectorAll('.f-aud:checked').forEach(function(e){items.push({t:'対象：'+labOf(e),clear:function(){e.checked=false;}});});
+chipsBox.style.display=items.length?'flex':'none';
+items.forEach(function(it){var b=document.createElement('button');b.type='button';b.className='fchip';b.textContent=it.t+' ×';b.addEventListener('click',function(){it.clear();apply();});chipsBox.appendChild(b);});
+}
+function apply(){
+var st=[].slice.call(document.querySelectorAll('.f-status:checked')).map(function(e){return e.value;});
+var aud=[].slice.call(document.querySelectorAll('.f-aud:checked')).map(function(e){return e.value;});
+var dl=val('f-deadline'),am=val('f-amount'),ar=val('f-area');
+var sort=document.getElementById('f-sort').value;
+var now=new Date('2026-12-15T00:00:00+09:00');
+var vis=cards.filter(function(c){
+if(st.length&&st.indexOf(c.dataset.status)<0)return false;
+if(aud.length){var a=(c.dataset.aud||'').split(' ');if(!aud.some(function(x){return a.indexOf(x)>=0;}))return false;}
+if(ar!=='any'&&c.dataset.area!==ar)return false;
+if(am!=='any'){if(!c.dataset.amount)return false;var v=+c.dataset.amount;if(am==='30001'){if(v<30001)return false;}else if(v>+am)return false;}
+if(dl!=='any'){if(!c.dataset.deadline)return false;var d=(new Date(c.dataset.deadline+'T00:00:00+09:00')-now)/86400000;if(d<0||d>+dl)return false;}
+return true;
+});
+vis.sort(function(a,b){
+if(sort==='amount')return ((+b.dataset.amount)||0)-((+a.dataset.amount)||0);
+if(sort==='deadline'){var da=a.dataset.deadline||'9999',db=b.dataset.deadline||'9999';return da<db?-1:da>db?1:0;}
+return 0;
+});
+var box=document.getElementById('cards');
+cards.forEach(function(c){c.style.display='none';});
+vis.forEach(function(c){c.style.display='';box.appendChild(c);});
+count.textContent=vis.length;
+renderChips();
+}
+document.querySelectorAll('.filter input,.filter select').forEach(function(e){e.addEventListener('change',apply);});
+document.getElementById('f-clear').addEventListener('click',function(){
+document.querySelectorAll('.filter input').forEach(function(e){e.checked=e.defaultChecked;});
+document.getElementById('f-sort').value='rec';apply();
+});
+apply();
+})();
+</script>
+<script>
+/* GA4 affiliate_click measurement (2026-12-12) */
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':null);
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
+</body>
+</html>

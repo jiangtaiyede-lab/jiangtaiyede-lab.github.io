@@ -70,6 +70,15 @@ footer.site h4{color:#fff;margin:16px 0 6px;font-size:13.5px}
 footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 24px}
 footer.site ul{list-style:none;padding:0;margin:0}
 footer.site li{margin:4px 0}
+
+.hero-photo{background-image:linear-gradient(rgba(13,44,79,.80),rgba(13,44,79,.60)),url('img/hero-helmet.jpg');background-size:cover;background-position:center;color:#fff;border:none}
+.hero-photo h1{color:#fff}
+.hero-photo .intro{color:#eef4fa}
+.hero-photo .updated{color:#cfe0ef}
+.hero-photo .cta-btn{background:var(--yel);color:#111}
+.cap{font-size:11.5px;color:#cfe0ef;text-align:right;margin:10px 0 0}
+.prefmap{display:block;width:100%;max-width:430px;height:auto;margin:12px auto}
+.mapcap{font-size:11.5px;color:var(--mut);text-align:center;margin:0 0 6px}
 @media (max-width:640px){nav.g{display:none}h1{font-size:23px}.talk .who{flex-basis:64px}}
 </style>
 <!-- Google tag (gtag.js) -->
@@ -91,17 +100,17 @@ gtag('config', 'G-FXZPJWXX71');
 <header class="site"><div class="in">
 <a class="logo" href="./">自転車補助金<span>データベース</span></a>
 <nav class="g">
-<a href="subsidy/aichi/">補助金・助成金を探す</a>
-<a href="subsidy/aichi/">地域別</a>
+<a href="subsidy/">補助金・助成金を探す</a>
+<a href="subsidy/">地域別</a>
 <a href="purpose/bicycle/">目的別</a>
 <a href="subsidy/nagoya-helmet/">対象者別</a>
-<a href="subsidy/aichi/">都道府県一覧</a>
+<a href="subsidy/">都道府県一覧</a>
 <a href="purpose/bicycle/#faq">よくある質問</a>
 </nav>
 </div></header>
 <main>
 
-<section class="hero">
+<section class="hero hero-photo">
 <h1>自転車ヘルメット・電動アシスト自転車の購入補助金・助成金を検索</h1>
 <p class="intro">自転車乗車用ヘルメットの購入や、電動アシスト自転車・子ども乗せ自転車の購入に使える自治体の補助金・助成金を、公式情報にもとづいて整理したデータベースです。国の全国一律の制度はなく、市区町村が独自に実施しているため、金額も対象者も自治体ごとに異なります。目的・対象者・地域の3つの入口から、自分の自治体の制度を探せます。</p>
 <p class="updated">最終確認日：2026年12月15日</p>
@@ -111,6 +120,7 @@ gtag('config', 'G-FXZPJWXX71');
 <div class="stat"><span class="num">15区市</span><span class="lab">東京都の実施区市（2026年度）</span></div>
 </div>
 <a class="cta-btn" href="#prefecture">補助金・助成金を探す</a>
+<p class="cap">写真：Alextredz「Cyclist putting on helmet for cycling on road」（Wikimedia Commons、CC BY-SA 4.0）</p>
 </section>
 
 <h2>目的から補助金・助成金を探す</h2>
@@ -170,39 +180,6 @@ gtag('config', 'G-FXZPJWXX71');
 <p class="dl-note">2026年12月15日確認｜出典：葛飾区公式サイト</p>
 </article>
 
-<article class="card">
-<div class="badges"><span class="bdg">目的別一覧</span><span class="bdg">比較表つき</span><span class="bdg">対談解説</span></div>
-<h3><a href="purpose/bicycle/">自転車・ヘルメット購入の補助金一覧</a></h3>
-<p class="sum">ヘルメット購入と自転車本体の購入に使える制度を、条件の絞り込みと全体比較テーブル、対談形式の解説でまとめたページです。</p>
-<dl>
-<dt>掲載件数</dt><dd>68件</dd>
-<dt>内容</dt><dd>制度カード一覧／全体比較テーブル／対談解説／申請の7ステップ／FAQ</dd>
-</dl>
-<p class="dl-note">2026年12月15日確認</p>
-</article>
-
-<article class="card">
-<div class="badges"><span class="bdg">都道府県ページ</span><span class="bdg area">愛知県</span><span class="bdg">実施市町村49</span></div>
-<h3><a href="subsidy/aichi/">愛知県の自転車ヘルメット・電動アシスト補助金一覧</a></h3>
-<p class="sum">県と市町村が協調するヘルメット購入補助を中心に、愛知県内の制度をまとめたページです。実施している49市町村の一覧も掲載しています。</p>
-<dl>
-<dt>掲載件数</dt><dd>50件</dd>
-<dt>実施市町村</dt><dd>49市町村（2026年度・愛知県の実施市町村一覧より）</dd>
-</dl>
-<p class="dl-note">2026年12月15日確認｜出典：愛知県公式ウェブサイト</p>
-</article>
-
-<article class="card">
-<div class="badges"><span class="bdg">都道府県ページ</span><span class="bdg area">東京都</span><span class="bdg">実施区市15</span></div>
-<h3><a href="subsidy/tokyo/">東京都の自転車ヘルメット補助金一覧</a></h3>
-<p class="sum">東京都の公式一覧に掲載されている15区市のヘルメット購入補助と、葛飾区の子ども乗せ自転車助成をまとめたページです。協力店で購入時に割り引く型が中心です。</p>
-<dl>
-<dt>掲載件数</dt><dd>16件</dd>
-<dt>実施区市</dt><dd>15区市（2026年度・東京都の公式一覧より）</dd>
-</dl>
-<p class="dl-note">2026年12月15日確認｜出典：東京都都民安全総合対策本部</p>
-</article>
-
 </div>
 <p class="more"><a href="purpose/bicycle/">制度一覧をすべて見る →</a></p>
 
@@ -217,25 +194,13 @@ gtag('config', 'G-FXZPJWXX71');
 
 <h2>制度の解説は、この2人が担当しています</h2>
 <p>このサイトの対談解説は、編集長の高橋と補助金アドバイザーの森田が、自治体の公式情報を読み解きながらお届けしています。金額・条件・期限などの数値は、すべて各自治体の公式案内にもとづいています。</p>
-<div class="talk">
-<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
-<p>聞き手担当です。読者がつまずきやすい「そもそも自分は対象なのか」「買う前に何をするのか」という素朴な疑問をぶつけて、制度の全体像を引き出します。</p>
-</div>
-<div class="talk expert">
-<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
-<p>解説担当です。自治体の要綱や公式案内をもとに、補助額の計算方法、対象製品の条件、申請で失敗しないための勘所を説明します。断言できない点は、自治体の窓口で確認するよう案内します。</p>
-</div>
 
 <h2 id="prefecture">都道府県から補助金・助成金を探す</h2>
 <p>現在は、愛知県・東京都・埼玉県・滋賀県の制度を掲載しています。愛知県では、県と市町村が協調するヘルメット購入補助が県内49市町村で実施され、東京都では15区市がヘルメット購入補助を実施しています（2026年度）。</p>
-<div class="chips">
-<a href="subsidy/aichi/">愛知県の補助金</a>
-<a href="subsidy/tokyo/">東京都の補助金</a>
-<a href="purpose/bicycle/#card-saitama">埼玉県の補助金（さいたま市）</a>
-<a href="purpose/bicycle/#card-moriyama">滋賀県の補助金（守山市）</a>
-</div>
+<img class="prefmap" src="img/japan-map.svg" alt="日本の都道府県地図（地方ごとに色分け）">
+<p class="mapcap">地図：「Regions and Prefectures of Japan」TheOtherJesse（Wikimedia Commons、パブリックドメイン）</p>
 <p>掲載制度総数 <span class="count">68件</span> ※2026年12月15日時点</p>
-<a class="cta-btn" href="subsidy/aichi/">愛知県の補助金を探す</a>
+<a class="cta-btn" href="subsidy/">都道府県から補助金を探す</a>
 
 <p class="disc">※このページにはアフィリエイト広告が含まれます（楽天アフィリエイト）。商品リンクは、提携プログラムのリンクです。補助金の内容は各自治体の公式情報にもとづいて掲載していますが、制度は変更・終了する場合があります。申請の前に、必ず自治体の公式ページで最新の内容をご確認ください。</p>
 </main>
@@ -253,6 +218,8 @@ gtag('config', 'G-FXZPJWXX71');
 <div><h4>エリアから探す</h4><ul>
 <li><a href="subsidy/aichi/">愛知県の補助金・助成金</a></li>
 <li><a href="subsidy/tokyo/">東京都の補助金・助成金</a></li>
+<li><a href="subsidy/saitama/">埼玉県の補助金・助成金</a></li>
+<li><a href="subsidy/shiga/">滋賀県の補助金・助成金</a></li>
 </ul></div>
 <div><h4>サービス</h4><ul>
 <li><a href="subsidy/aichi/">補助金・助成金を探す</a></li>
