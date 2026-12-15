@@ -123,6 +123,7 @@ h3{font-size:17px;margin:20px 0 8px}
 .spot .ph figcaption{font-size:12px;color:var(--gray);padding:6px 14px 0;line-height:1.55}
 .svwrap{position:relative;aspect-ratio:4/3;background:var(--bg)}
 .svwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.svwrap .svclose{position:absolute;top:10px;right:10px;z-index:5;min-width:44px;min-height:44px;padding:9px 15px;background:var(--yel);color:var(--ink);border:2.5px solid var(--ink);border-radius:999px;font:inherit;font-size:15px;font-weight:900;line-height:1.3;cursor:pointer;box-shadow:var(--sh)}
 .spot .ph button.svcover{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:var(--bg);cursor:pointer;display:block;font:inherit;text-align:left}
 .spot .ph button.svcover img{width:100%;height:100%;object-fit:cover;display:block}
 .svcover .svtag{position:absolute;top:10px;left:10px;background:#fff;border:1.5px solid var(--ink);border-radius:8px;padding:3px 9px;font-size:13px;font-weight:700;line-height:1.5;max-width:calc(100% - 20px)}
@@ -788,7 +789,7 @@ html{scroll-behavior:smooth}
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FXZPJWXX71');
 document.querySelectorAll('a.aff').forEach(function(a){a.addEventListener('click',function(){var u=a.href;var dom='other';if(u.indexOf('rakuten')>-1){dom='rakuten';}gtag('event','affiliate_click',{link_url:u,link_domain:dom,link_text:a.getAttribute('data-label')||a.textContent.trim().slice(0,60),link_zone:document.title,page_location:location.href});});});
-document.querySelectorAll('.svcover').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=b.getAttribute('data-src');f.title=b.getAttribute('data-title');f.setAttribute('allowfullscreen','');f.setAttribute('referrerpolicy','no-referrer-when-downgrade');b.replaceWith(f);});});
+document.querySelectorAll('.svcover').forEach(function(b){b.addEventListener('click',function(){var wrap=b.parentNode;var f=document.createElement('iframe');f.src=b.getAttribute('data-src');f.title=b.getAttribute('data-title');f.setAttribute('allowfullscreen','');f.setAttribute('referrerpolicy','no-referrer-when-downgrade');var c=document.createElement('button');c.type='button';c.className='svclose';c.textContent='✕ 閉じる';c.setAttribute('aria-label',(b.getAttribute('data-title')||'360°ビュー')+'を閉じる');c.addEventListener('click',function(){f.replaceWith(b);c.remove();b.focus();});b.replaceWith(f);wrap.appendChild(c);c.focus();});});
 </script>
 </body>
 </html>
