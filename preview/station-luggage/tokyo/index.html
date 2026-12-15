@@ -91,6 +91,9 @@ html{scroll-behavior:smooth}
 .walkstep figure{margin:0}
 .walkstep img{width:100%;height:auto;border-radius:12px;display:block}
 .walkstep figcaption{font-size:12.5px;color:var(--mut);margin-top:6px;line-height:1.6}
+.svwrap{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--bg);margin:0 0 4px}
+.svwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.svnote{font-size:12.5px;color:var(--mut);line-height:1.6;margin:4px 0 2px}
 .steplab{display:inline-block;background:var(--navy);color:#fff;font-weight:900;border-radius:8px;padding:5px 14px;font-size:15px;margin-bottom:8px}
 .steplab.goal{background:var(--ok)}
 .varrow{text-align:center;margin:2px 0}
@@ -169,12 +172,50 @@ html{scroll-behavior:smooth}
 <h2 id="area-picker">まず、どうやって預けますか？</h2>
 <p>タップすると、その預け方に進みます。全10か所の料金・受付時間の一覧は、このページの下部にあります。</p>
 <div class="picker">
-<a class="pick" href="#area-yaesu"><img src="../img/step-ichibangai.jpg" alt="東京駅一番街の入口看板" width="1280" height="960" loading="lazy"><span class="tx"><b>カウンターで預ける</b><span class="d">日本橋口・東京駅一番街の佐川急便。写真で行き方を案内</span></span></a>
+<a class="pick" href="#area-yaesu"><img src="../img/step-ichibangai.jpg" alt="東京駅一番街の入口看板" width="1280" height="960" loading="lazy"><span class="tx"><b>カウンターで預ける</b><span class="d">八重洲・丸の内・改札内・グランスタ地下の窓口を、現地の視界つきで案内</span></span></a>
+<a class="pick" href="#area-gransta"><span class="noimg">ロッカー</span><span class="tx"><b>ロッカーに入れる</b><span class="d">グランスタ地下ほか駅各所。ロッカー壁の視界つきで案内</span></span></a>
 <a class="pick" href="#booking"><span class="noimg">予約</span><span class="tx"><b>ネットで予約して預ける</b><span class="d">予約できる預け先は4つ。空きを見てから行ける</span></span></a>
 <a class="pick" href="#fees"><span class="noimg">詳細</span><span class="tx"><b>全10か所の詳細を見る</b><span class="d">料金・サイズ・受付時間の一覧と、窓口ごとの違い</span></span></a>
 </div>
 
-<h2 id="area-yaesu">カウンターで預ける（日本橋口・東京駅一番街）</h2>
+<h2 id="area-yaesu">八重洲側のカウンターと預け先</h2>
+<p>八重洲側には、有人カウンター・配送カウンター・百貨店のサービスコーナーがあります。各カードの「現地の視界」は、その場所に立ったときに見える景色です。</p>
+<figure class="areamap">
+<svg viewBox="0 0 400 262" role="img" aria-label="八重洲南口と八重洲北口から、預け先へ向かう模式図">
+<rect x="8" y="8" width="384" height="246" rx="10" fill="#f4f7fa"/>
+<rect x="24" y="24" width="150" height="46" rx="8" fill="#0d2c4f"/>
+<text x="99" y="54" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">八重洲南口</text>
+<circle cx="99" cy="94" r="13" fill="#ffd23f" stroke="#0d2c4f" stroke-width="3"/>
+<text x="99" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d2c4f">★</text>
+<text x="122" y="100" font-size="16" font-weight="bold" fill="#0d2c4f">現在地</text>
+<line x1="176" y1="47" x2="240" y2="47" stroke="#0b6fa4" stroke-width="5"/>
+<polygon points="238,39 238,55 254,47" fill="#0b6fa4"/>
+<circle cx="286" cy="47" r="16" fill="#0b6fa4"/>
+<text x="286" y="54" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">1</text>
+<text x="24" y="142" font-size="16" font-weight="bold" fill="#1c2b38">① お荷物サービスカウンター（改札の外）</text>
+<rect x="24" y="158" width="150" height="46" rx="8" fill="#0d2c4f"/>
+<text x="99" y="188" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">八重洲北口</text>
+<line x1="176" y1="181" x2="240" y2="181" stroke="#0b6fa4" stroke-width="5"/>
+<polygon points="238,173 238,189 254,181" fill="#0b6fa4"/>
+<circle cx="286" cy="181" r="16" fill="#0b6fa4"/>
+<text x="286" y="188" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">9</text>
+<text x="24" y="232" font-size="16" font-weight="bold" fill="#1c2b38">⑨ ヤマト運輸は大丸東京店の3階</text>
+</svg>
+<figcaption>模式図（当サイト作成）：八重洲南口の改札外に①、八重洲北口を出てすぐの大丸東京店3階に⑨があります。⑧佐川急便（日本橋口・東京駅一番街）へは、この下の⑧のカードに専用の行き方図があります。</figcaption>
+</figure>
+
+<section class="spot" id="card-yaesu-south">
+<div class="hd"><span class="mk">①</span><h3>東京駅お荷物サービスカウンター（八重洲南口）</h3><span class="bdg">有人窓口</span><span class="bdg">改札外</span></div>
+<p class="dir">八重洲南口の改札を出てすぐ</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316375302!6m8!1m7!1s4C7ztdpewzo5A26XMz2SVg!2m2!1d35.68089761302485!2d139.7678523547409!3f0!4f0!5f0.4000000000000002" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="八重洲中央口付近コンコースのストリートビュー"></iframe></div>
+<p class="svnote">※写っているのは八重洲中央口付近のコンコースで、カウンター自体は写っていません。カウンターは八重洲南口の改札を出たところにあります。</p>
+</div>
+<p class="price">1個 500円〜 <small>S 500円／M 1,000円／L 2,000円（3辺合計で区分）</small></p>
+<div class="facts"><span>預かり受付 9:30〜20:00</span><span>店舗 5:30〜23:15</span><span>最長30日</span><span>改札の外</span></div>
+<p class="src">出典：JR東日本物流 公式ページ</p>
+</section>
 <figure class="areamap">
 <svg viewBox="0 0 400 210" role="img" aria-label="日本橋口から東京駅一番街に入り、佐川急便のサービスセンターへ向かう模式図">
 <rect x="8" y="8" width="384" height="194" rx="10" fill="#f4f7fa"/>
@@ -211,6 +252,191 @@ html{scroll-behavior:smooth}
 <p class="price">料金 <small>未公表（一時預かりの料金内訳は公式ページに掲載がありません）</small></p>
 <div class="facts"><span>7:00〜21:00</span><span>一時預かりはWeb予約可</span><span>ホテル当日配送・空港当日配送あり</span><span>改札の外・1F</span></div>
 <p class="src">出典：佐川急便 東京駅サービスセンター（公式）</p>
+</section>
+
+<section class="spot" id="card-yamato-daimaru">
+<div class="hd"><span class="mk">⑨</span><h3>ヤマト運輸 大丸東京店サービスコーナー</h3><span class="bdg">配送・預かり</span><span class="bdg">八重洲北口</span></div>
+<p class="dir">八重洲北口を出てすぐの大丸東京店、その3階</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316980284!6m8!1m7!1sf6aaKoKwKeZFf-nwnjWgWQ!2m2!1d35.68160716363786!2d139.7698035281893!3f0!4f0!5f0.4000000000000002" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="八重洲地下街のストリートビュー"></iframe></div>
+<p class="svnote">※大丸東京店の店内を写した公式の視界がないため、写っているのは近くの八重洲地下街（地下1階）です。カウンターは大丸東京店の3階にあります。</p>
+</div>
+<p class="price">預かり 1個 700円 <small>税込・現金のみ</small></p>
+<div class="facts"><span>預かり 10:00〜19:30</span><span>当日買上30,000円ごとに1個1日無料</span><span>3辺合計250cm未満・2mまで・30kg未満</span></div>
+<p class="src">出典：大丸東京店 公式サービスガイド</p>
+</section>
+
+<h2 id="area-marunouchi">丸の内側のカウンターとロッカー</h2>
+<p>丸の内北口の外にはヤマト運輸のカウンター、駅を横切る北自由通路沿いには予約できるロッカーがあります。</p>
+<figure class="areamap">
+<svg viewBox="0 0 400 246" role="img" aria-label="丸の内北口からヤマト運輸カウンターと、北自由通路のマルチエキューブへ向かう模式図">
+<rect x="8" y="8" width="384" height="230" rx="10" fill="#f4f7fa"/>
+<rect x="24" y="24" width="150" height="46" rx="8" fill="#0d2c4f"/>
+<text x="99" y="54" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">丸の内北口</text>
+<circle cx="99" cy="94" r="13" fill="#ffd23f" stroke="#0d2c4f" stroke-width="3"/>
+<text x="99" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d2c4f">★</text>
+<text x="122" y="100" font-size="16" font-weight="bold" fill="#0d2c4f">現在地</text>
+<line x1="176" y1="47" x2="240" y2="47" stroke="#0b6fa4" stroke-width="5"/>
+<polygon points="238,39 238,55 254,47" fill="#0b6fa4"/>
+<circle cx="286" cy="47" r="16" fill="#0b6fa4"/>
+<text x="286" y="54" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">10</text>
+<text x="24" y="142" font-size="16" font-weight="bold" fill="#1c2b38">⑩ ヤマト運輸カウンター（改札の外）</text>
+<rect x="24" y="158" width="352" height="42" rx="8" fill="#e8f1f8" stroke="#0b6fa4" stroke-width="2"/>
+<text x="40" y="186" font-size="17" font-weight="bold" fill="#0d2c4f">北自由通路（八重洲方面へ）</text>
+<circle cx="330" cy="179" r="16" fill="#0b6fa4"/>
+<text x="330" y="186" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">6</text>
+<text x="24" y="228" font-size="16" font-weight="bold" fill="#1c2b38">⑥ マルチエキューブは北自由通路沿い</text>
+</svg>
+<figcaption>模式図（当サイト作成）：丸の内北口の改札外に⑩、改札外1Fの北自由通路沿いに⑥があります。</figcaption>
+</figure>
+
+<section class="spot" id="card-multiecube">
+<div class="hd"><span class="mk">⑥</span><h3>マルチエキューブ（予約できるロッカー）</h3><span class="bdg">予約可ロッカー</span><span class="bdg">改札外・1F</span></div>
+<p class="dir">改札外1F・北自由通路沿いのロッカー壁</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316705963!6m8!1m7!1sx-J4irO3ClJIrek1HdYUkg!2m2!1d35.68192019694327!2d139.7670593456583!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="マルチエキューブのロッカー壁のストリートビュー"></iframe></div>
+<p class="svnote">写っている緑色のロッカー壁が、マルチエキューブのロッカーです。</p>
+</div>
+<p class="price">利用料 500円〜 <small>S 500円／M 700円／L 900円／LW 1,400円＋予約料500円</small></p>
+<div class="facts"><span>1か月前から予約可</span><span>プレミアム会員（月額500円）は予約料無料</span><span>当日配送あり（11:00預入→23区内ホテルへ18:00まで）</span></div>
+<p class="src">出典：マルチエキューブ 公式サイト</p>
+</section>
+
+<section class="spot" id="card-yamato-marunouchi">
+<div class="hd"><span class="mk">⑩</span><h3>ヤマト運輸 東京駅丸の内北口 手荷物サービスカウンター</h3><span class="bdg">配送・預かり</span><span class="bdg">改札外</span></div>
+<p class="dir">丸の内北口の改札を出てすぐ</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797317110766!6m8!1m7!1sIGUC2f-RkdlI_jyYYVRQIw!2m2!1d35.68213167463197!2d139.7661605836325!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="丸の内北口改札内コンコースのストリートビュー"></iframe></div>
+<p class="svnote">※写っているのは丸の内北口の改札内コンコースで、カウンター自体は写っていません。カウンターは改札の外側にあります。</p>
+</div>
+<p class="price">料金 <small>未公表（一時預かりの料金は公式FAQに掲載がありません）</small></p>
+<div class="facts"><span>一時預かり 8:30〜20:00（当日限り）</span><span>当日配送の受付 8:30〜11:30</span><span>改札の外</span></div>
+<p class="src">出典：ヤマト運輸 公式FAQ</p>
+</section>
+
+<h2 id="area-inside">改札の中の預かり所</h2>
+<p>改札の中にも、JR東日本物流の有人預かり所が2か所あります。どちらも料金は八重洲南口と同じ区分です。</p>
+<figure class="areamap">
+<svg viewBox="0 0 400 262" role="img" aria-label="改札内の新幹線南のりかえ口と丸の内中央口から、預かり所へ向かう模式図">
+<rect x="8" y="8" width="384" height="246" rx="10" fill="#f4f7fa"/>
+<rect x="24" y="24" width="196" height="46" rx="8" fill="#0d2c4f"/>
+<text x="122" y="54" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">新幹線 南のりかえ口</text>
+<circle cx="122" cy="94" r="13" fill="#ffd23f" stroke="#0d2c4f" stroke-width="3"/>
+<text x="122" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d2c4f">★</text>
+<text x="145" y="100" font-size="16" font-weight="bold" fill="#0d2c4f">現在地</text>
+<line x1="222" y1="47" x2="262" y2="47" stroke="#0b6fa4" stroke-width="5"/>
+<polygon points="260,39 260,55 276,47" fill="#0b6fa4"/>
+<circle cx="308" cy="47" r="16" fill="#0b6fa4"/>
+<text x="308" y="54" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">3</text>
+<text x="24" y="142" font-size="16" font-weight="bold" fill="#1c2b38">③ 預かり所は改札の前</text>
+<rect x="24" y="158" width="150" height="46" rx="8" fill="#0d2c4f"/>
+<text x="99" y="188" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">丸の内中央口</text>
+<line x1="176" y1="181" x2="240" y2="181" stroke="#0b6fa4" stroke-width="5"/>
+<polygon points="238,173 238,189 254,181" fill="#0b6fa4"/>
+<circle cx="286" cy="181" r="16" fill="#0b6fa4"/>
+<text x="286" y="188" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">4</text>
+<text x="24" y="232" font-size="16" font-weight="bold" fill="#1c2b38">④ 預かり所は改札内の南北通路沿い</text>
+</svg>
+<figcaption>模式図（当サイト作成）：③は新幹線南のりかえ口の改札前、④は丸の内中央口の改札内・南北通路沿いにあります。</figcaption>
+</figure>
+
+<section class="spot" id="card-shinkansen-south">
+<div class="hd"><span class="mk">③</span><h3>手荷物預かり所（新幹線南のりかえ口改札前）</h3><span class="bdg">有人窓口</span><span class="bdg">改札内・1F</span></div>
+<p class="dir">新幹線「南のりかえ口」の改札の前</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316499012!6m8!1m7!1sOFtzLEqxP6nFD6kLuU7q7A!2m2!1d35.68100141360623!2d139.766853041795!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="新幹線南のりかえ口へ向かう改札内通路のストリートビュー"></iframe></div>
+<p class="svnote">※写っているのは南のりかえ口へ向かう改札内の通路で、預かり所自体は写っていません。預かり所は改札の前にあります。</p>
+</div>
+<p class="price">1個 500円〜 <small>S 500円／M 1,000円／L 2,000円（3辺合計で区分）</small></p>
+<div class="facts"><span>受付時間は未公表</span><span>最長30日</span><span>改札内・1F</span></div>
+<p class="src">出典：JR東日本物流 公式ページ</p>
+</section>
+
+<section class="spot" id="card-marunouchi-central">
+<div class="hd"><span class="mk">④</span><h3>手荷物預かり所（丸の内中央改札内 南北通路）</h3><span class="bdg">有人窓口</span><span class="bdg">改札内・1F</span></div>
+<p class="dir">丸の内中央口の改札を入って、南北通路沿い</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316563309!6m8!1m7!1sbUo7YTU0OaOEOIi7YxBqCA!2m2!1d35.68153094698565!2d139.7663313965088!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="丸の内中央口改札内コンコースのストリートビュー"></iframe></div>
+<p class="svnote">※写っているのは丸の内中央口の改札内コンコースで、預かり所自体は写っていません。預かり所は改札内の南北通路沿いにあります。</p>
+</div>
+<p class="price">1個 500円〜 <small>S 500円／M 1,000円／L 2,000円（3辺合計で区分）</small></p>
+<div class="facts"><span>受付時間は未公表</span><span>最長30日</span><span>改札内・1F</span></div>
+<p class="src">出典：JR東日本物流 公式ページ</p>
+</section>
+
+<h2 id="area-gransta">グランスタ地下（B1）の預け先とロッカー</h2>
+<p>地下1階のグランスタには、改札内の窓口とクローク、そして駅でいちばん台数の多いロッカーエリアがあります。</p>
+<figure class="areamap">
+<svg viewBox="0 0 400 330" role="img" aria-label="グランスタ地下の地下北口改札と八重洲地下中央口から、預け先とロッカーへ向かう模式図">
+<rect x="8" y="8" width="384" height="314" rx="10" fill="#f4f7fa"/>
+<rect x="24" y="24" width="150" height="46" rx="8" fill="#0d2c4f"/>
+<text x="99" y="54" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">地下北口改札</text>
+<circle cx="99" cy="94" r="13" fill="#ffd23f" stroke="#0d2c4f" stroke-width="3"/>
+<text x="99" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d2c4f">★</text>
+<text x="122" y="100" font-size="16" font-weight="bold" fill="#0d2c4f">現在地</text>
+<line x1="176" y1="47" x2="240" y2="47" stroke="#0b6fa4" stroke-width="5"/>
+<polygon points="238,39 238,55 254,47" fill="#0b6fa4"/>
+<circle cx="286" cy="47" r="16" fill="#0b6fa4"/>
+<text x="286" y="54" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">2</text>
+<text x="24" y="142" font-size="16" font-weight="bold" fill="#1c2b38">② BAGGAGE STORAGE＋（改札を入ってすぐ）</text>
+<rect x="24" y="158" width="196" height="46" rx="8" fill="#0d2c4f"/>
+<text x="122" y="188" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">八重洲地下中央口</text>
+<line x1="222" y1="181" x2="262" y2="181" stroke="#0b6fa4" stroke-width="5"/>
+<polygon points="260,173 260,189 276,181" fill="#0b6fa4"/>
+<circle cx="308" cy="181" r="16" fill="#0b6fa4"/>
+<text x="308" y="188" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">5</text>
+<text x="24" y="232" font-size="16" font-weight="bold" fill="#1c2b38">⑤ クロークはグランスタ東京の中</text>
+<rect x="24" y="248" width="352" height="42" rx="8" fill="#e8f1f8" stroke="#0b6fa4" stroke-width="2"/>
+<text x="40" y="276" font-size="17" font-weight="bold" fill="#0d2c4f">南側の通路（両側にロッカー）</text>
+<circle cx="330" cy="269" r="16" fill="#0b6fa4"/>
+<text x="330" y="276" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">7</text>
+<text x="24" y="314" font-size="16" font-weight="bold" fill="#1c2b38">⑦ コインロッカーは駅の各所にもあります</text>
+</svg>
+<figcaption>模式図（当サイト作成）：地下北口改札の内側に②、八重洲地下中央口の改札内・グランスタ東京の中に⑤、南側の通路沿いに⑦のロッカーエリアがあります。</figcaption>
+</figure>
+
+<section class="spot" id="card-baggage-storage">
+<div class="hd"><span class="mk">②</span><h3>BAGGAGE STORAGE＋（グランスタ地下北口）</h3><span class="bdg">有人窓口</span><span class="bdg">改札内・B1</span></div>
+<p class="dir">グランスタ地下北口の改札を入ってすぐ</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316439388!6m8!1m7!1sJ6U79Y5RBkBIIdFTUoIiPg!2m2!1d35.68190980606533!2d139.7671171420676!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="グランスタ地下北口改札内のストリートビュー"></iframe></div>
+<p class="svnote">※写っているのは地下北口改札内のロッカー壁付近で、窓口自体は写っていません。窓口はこの改札を入ってすぐの場所にあります。</p>
+</div>
+<p class="price">1個 500円〜 <small>S 500円／M 1,000円／L 2,000円（3辺合計で区分）</small></p>
+<div class="facts"><span>受付時間は未公表</span><span>最長30日</span><span>改札内・地下1階</span></div>
+<p class="src">出典：JR東日本物流 公式ページ</p>
+</section>
+
+<section class="spot" id="card-gransta-cloak">
+<div class="hd"><span class="mk">⑤</span><h3>グランスタ内クロークサービス</h3><span class="bdg">クローク</span><span class="bdg">改札内・B1</span></div>
+<p class="dir">グランスタ東京（改札内B1）、八重洲地下中央口の改札近く</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316640204!6m8!1m7!1sLYiP7yJ1yn-itKfeMfPAPQ!2m2!1d35.68119397355782!2d139.767807973408!3f0!4f0!5f0.4000000000000002" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="八重洲地下中央口改札付近・グランスタ通路のストリートビュー"></iframe></div>
+<p class="svnote">※写っているのは八重洲地下中央口の改札付近の通路で、クローク自体は写っていません。クロークはグランスタ東京（改札内・地下1階）の中にあります。</p>
+</div>
+<p class="price">1個 500円〜 <small>S 500円／M 1,000円／L 2,000円（3辺合計で区分）</small></p>
+<div class="facts"><span>8:30〜21:00（受付は20:30まで）</span><span>当日限り</span><span>3辺合計250cm未満・2mまで・30kg未満</span><span>宅配（冷蔵・冷凍）対応</span></div>
+<p class="src">出典：グランスタ東京 公式ページ</p>
+</section>
+
+<section class="spot" id="card-lockers">
+<div class="hd"><span class="mk">⑦</span><h3>コインロッカー（駅各所）</h3><span class="bdg">コインロッカー</span><span class="bdg">駅各所</span></div>
+<p class="dir">いちばん台数が多いのは地下1階グランスタ付近（改札内）</p>
+<div class="walkstep">
+<span class="steplab">現地の視界｜Google ストリートビュー</span>
+<div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316774102!6m8!1m7!1sdigfws1kDgi6FK5tN0NIJg!2m2!1d35.68095034595014!2d139.7667897858202!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="グランスタ地下・南側通路のコインロッカーのストリートビュー"></iframe></div>
+<p class="svnote">写っているのはグランスタ地下・南側通路のロッカー群です。コインロッカーは駅の各所に100か所以上あります（設置エリアと台数の例は下部の詳細にあります）。</p>
+</div>
+<p class="price">300円〜 <small>目安 SS 300円／S 500円／M 700〜800円／L 900〜1,000円</small></p>
+<div class="facts"><span>初電〜終電</span><span>駅の各所に100か所以上</span><span>大きいサイズから埋まります</span></div>
+<p class="src">出典：JREメディア（JR東日本公式メディア）／グランスタ公式</p>
 </section>
 
 <h2 id="booking">ネットで予約できる預け先</h2>
@@ -277,14 +503,16 @@ html{scroll-behavior:smooth}
 <div class="altcard">
 <h3>代替1｜有人カウンターへ行く（ロッカーとは別系統）</h3>
 <figure><img src="../img/spot8-ichibangai-baggage.jpg" alt="佐川急便の東京手ぶら観光手荷物預かり処の店舗" width="1280" height="960" loading="lazy"><figcaption>写真：電車（新幹線）でゴー！「Sagawa Express "Tokyo Hands-Free Travel Baggage Storage"」（Wikimedia Commons、CC BY-SA 4.0）</figcaption></figure>
-<p>有人カウンターはロッカーと別に受け付けています。日本橋口・東京駅一番街の佐川急便（⑧）は7:00〜21:00で、一時預かりはWeb予約もできます。このほかの窓口（八重洲南口・改札内・グランスタ地下など）は、下部の詳細一覧で確認してください。</p>
+<p>有人カウンターはロッカーと別に受け付けています。日本橋口・東京駅一番街の佐川急便（⑧）は7:00〜21:00で、一時預かりはWeb予約もできます。八重洲南口（①）・改札の中（③④）・グランスタ地下（②⑤）にも窓口があり、各カードで現地の視界と行き方を確認できます。</p>
 <a class="biglink" href="#card-sagawa">⑧ 佐川急便の行き方を見る</a>
+<a class="biglink" href="#card-yaesu-south">① 八重洲南口カウンターを見る</a>
 </div>
 <div class="altcard">
 <h3>代替2｜預けずに、宿へ送ってしまう</h3>
 <figure><img src="../img/spot8-ichibangai-baggage.jpg" alt="佐川急便の東京手ぶら観光手荷物預かり処の店舗" width="1280" height="960" loading="lazy"><figcaption>写真：電車（新幹線）でゴー！「Sagawa Express "Tokyo Hands-Free Travel Baggage Storage"」（Wikimedia Commons、CC BY-SA 4.0）</figcaption></figure>
 <p>佐川急便（⑧・東京駅一番街）はホテル当日配送と空港当日配送に対応。ヤマト運輸の丸の内北口（⑩）は当日配送の受付が8:30〜11:30です。締切に注意してください。</p>
 <a class="biglink" href="#card-sagawa">⑧ 佐川急便の窓口を見る</a>
+<a class="biglink" href="#card-yamato-marunouchi">⑩ ヤマト運輸・丸の内北口を見る</a>
 </div>
 <div class="altcard">
 <h3>代替3｜駅の外の店舗に、予約して預ける</h3>
@@ -534,7 +762,7 @@ html{scroll-behavior:smooth}
 <a href="https://hb.afl.rakuten.co.jp/ichiba/5aeee8e1.69a2c878.5aeee8e2.de62aaf7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener">スーツケースを見直す（楽天市場）</a>
 <span class="slotbtn" data-slot="bounce-cta" aria-disabled="true" style="margin-top:14px">Bounceで周辺の店舗を探す（リンク準備中）</span>
 </div>
-<p class="disc">※このページにはアフィリエイト広告が含まれます（Bounce・楽天アフィリエイト）。予約・商品リンクは、提携プログラムのリンクです。預かり場所の内容は各事業者の公式情報にもとづいて掲載していますが、料金・受付時間は変更される場合があります。ご利用の前に、必ず公式ページで最新の内容をご確認ください。模式図は公式情報をもとに当サイトが作成したもので、公式の構内図ではありません。</p>
+<p class="disc">※このページにはアフィリエイト広告が含まれます（Bounce・楽天アフィリエイト）。予約・商品リンクは、提携プログラムのリンクです。預かり場所の内容は各事業者の公式情報にもとづいて掲載していますが、料金・受付時間は変更される場合があります。ご利用の前に、必ず公式ページで最新の内容をご確認ください。模式図は公式情報をもとに当サイトが作成したもので、公式の構内図ではありません。各カードの「現地の視界」は、Google ストリートビューの公式埋め込みを表示しています。</p>
 
 
 </main>
@@ -545,7 +773,7 @@ html{scroll-behavior:smooth}
 </ul></div>
 <div><h4>預け方から探す</h4><ul>
 <li><a href="#area-picker">有人窓口・クローク</a></li>
-<li><a href="#fees">コインロッカー</a></li>
+<li><a href="#card-lockers">コインロッカー</a></li>
 <li><a href="#card-sagawa">配送カウンター</a></li>
 </ul></div>
 <div><h4>エリアから探す</h4><ul>
