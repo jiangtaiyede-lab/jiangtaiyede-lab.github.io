@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>愛知県の自転車ヘルメット・電動アシスト補助金一覧</title>
+<meta name="description" content="愛知県内で使える自転車乗車用ヘルメットの購入補助と電動アシスト自転車の購入補助を、県と市町村の公式情報にもとづいて整理した一覧ページです。">
+<style>
+:root{--navy:#0d2c4f;--acc:#0b6fa4;--yel:#ffd23f;--mut:#5b6b7a;--line:#d7e0e8;--bg:#f4f7fa;--ok:#0a7d43;--end:#8a94a0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:#1c2b38;background:#fff;line-height:1.75;font-size:15.5px}
+a{color:var(--acc)}
+header.site{background:var(--navy);color:#fff}
+header.site .in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{color:#fff;text-decoration:none;font-weight:900;font-size:19px}
+.logo span{color:var(--yel)}
+nav.g a{color:#dbe7f3;text-decoration:none;margin-right:14px;font-size:13.5px}
+main{max-width:1080px;margin:0 auto;padding:18px 16px 40px}
+.crumb{font-size:12.5px;color:var(--mut);margin:4px 0 10px}
+.crumb a{color:var(--mut)}
+h1{font-size:27px;line-height:1.4;margin:6px 0 10px}
+h2{font-size:21px;border-left:6px solid var(--acc);padding-left:10px;margin:34px 0 14px;line-height:1.45}
+h3{font-size:17px;margin:22px 0 8px}
+.count{font-weight:900;color:var(--acc)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs a{border:1px solid var(--line);border-radius:999px;padding:5px 14px;text-decoration:none;font-size:13.5px;background:#fff;color:#1c2b38}
+.filter{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0}
+.filter h2{border:none;padding:0;margin:0 0 10px;font-size:16px}
+.filter .row{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0;font-size:14px}
+.filter .lab{font-weight:900;min-width:52px}
+.filter label{cursor:pointer}
+.filter .ops{margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+select{font-size:14px;padding:4px 8px}
+button.clear{font-size:13px;padding:5px 12px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer}
+.showing{font-weight:900;margin:16px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card .badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.bdg{font-size:11.5px;font-weight:900;border-radius:6px;padding:2px 8px;background:#e8f1f8;color:var(--acc)}
+.bdg.st-open{background:#e3f4ea;color:var(--ok)}
+.bdg.area{background:#fff3cf;color:#7a5b00}
+.card h3{margin:4px 0 6px;font-size:16.5px}
+.card h3 a{text-decoration:none;color:#1c2b38}
+.card .sum{font-size:13.5px;color:var(--mut);margin:0 0 8px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px;margin:0}
+.card dt{font-weight:900;color:var(--mut)}
+.card .dl-note{font-size:12px;color:var(--mut);margin-top:8px}
+.deadline{font-weight:900}
+.remain{background:#c62828;color:#fff;border-radius:6px;padding:1px 7px;font-size:12px;margin-left:6px}
+.talk{display:flex;gap:12px;margin:12px 0}
+.talk .who{flex:0 0 86px;text-align:center}
+.talk .nm{display:block;font-weight:900;font-size:14px}
+.talk .role{display:block;font-size:11.5px;color:var(--mut)}
+.talk .av{width:52px;height:52px;border-radius:50%;margin:0 auto 4px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;background:var(--acc)}
+.talk.expert .av{background:#e07b00}
+.talk p{background:var(--bg);border-radius:12px;padding:10px 14px;margin:0;flex:1}
+.talk.expert p{background:#fff7ea}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips a,.chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 13px;font-size:13.5px;text-decoration:none;color:#1c2b38}
+.cta-band{background:var(--navy);color:#fff;border-radius:12px;padding:18px;margin:26px 0;text-align:center}
+.cta-band a{display:inline-block;background:var(--yel);color:#111;font-weight:900;border-radius:8px;padding:10px 22px;text-decoration:none;margin-top:8px}
+.slot{border:2px dashed #c9a227;background:#fffbe8;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14px}
+.slot a{font-weight:900}
+.src{font-size:13px;color:var(--mut)}
+.disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
+footer.site{background:var(--navy);padding:32px 16px 24px;font-size:13px;color:#b9c9da}
+footer.site .in{max-width:1080px;margin:0 auto}
+footer.site a{color:#dbe7f3}
+footer.site h4{color:#fff;margin:16px 0 6px;font-size:13.5px}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 24px}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin:4px 0}
+@media (max-width:640px){nav.g{display:none}h1{font-size:23px}.talk .who{flex-basis:64px}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-FXZPJWXX71');
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"自転車補助金データベース","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/"},{"@type":"ListItem","position":2,"name":"補助金・給付金一覧","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/"},{"@type":"ListItem","position":3,"name":"愛知県","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","numberOfItems":7,"itemListElement":[{"@type":"ListItem","position":1,"name":"名古屋市 自転車乗車用ヘルメット購入費補助金","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/nagoya-helmet/"},{"@type":"ListItem","position":2,"name":"蒲郡市 自転車乗車用ヘルメット着用促進事業費補助金","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-gamagori-helmet"},{"@type":"ListItem","position":3,"name":"蒲郡市 電動アシスト自転車購入費補助金","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/gamagori-eassist/"},{"@type":"ListItem","position":4,"name":"豊田市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-toyota"},{"@type":"ListItem","position":5,"name":"岡崎市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-okazaki"},{"@type":"ListItem","position":6,"name":"一宮市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-ichinomiya"},{"@type":"ListItem","position":7,"name":"春日井市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/aichi/#card-kasugai"}]}
+</script>
+</head>
+<body>
+<header class="site"><div class="in">
+<a class="logo" href="../../">自転車補助金<span>データベース</span></a>
+<nav class="g">
+<a href="./">補助金・助成金を探す</a>
+<a href="./">地域別</a>
+<a href="../../purpose/bicycle/">目的別</a>
+<a href="../../subsidy/nagoya-helmet/">対象者別</a>
+<a href="./">都道府県一覧</a>
+<a href="../../purpose/bicycle/#faq">よくある質問</a>
+</nav>
+</div></header>
+<main>
+<p class="crumb"><a href="../../">ホーム</a> / <a href="./">補助金・給付金一覧</a> / 愛知県</p>
+<h1>愛知県の自転車ヘルメット・電動アシスト補助金一覧</h1>
+<p>愛知県では、自転車事故で負傷する割合が高い児童生徒等と、亡くなる割合が高い高齢者のヘルメット着用を進めるため、県と市町村が協調する購入補助制度を2021年度から実施しています。2026年度は県内49市町村で実施され、県の基準では、満7歳以上18歳以下の児童生徒等と65歳以上の方が対象で、購入費の2分の1（上限2,000円）が補助されます。対象を全年齢に広げたり金額を上乗せしたりしている市町村もあり、条件は市町村ごとに異なります。このページでは県内の制度を <span class="count">7件</span> 掲載しています（2026年12月15日確認）。</p>
+<div class="tabs">
+<a href="#list">制度一覧</a>
+<a href="#guide">詳しい解説</a>
+<a href="#muni">市区町村から探す</a>
+</div>
+
+<section class="filter" aria-label="条件で絞り込む">
+<h2>条件で絞り込む</h2>
+<div class="row"><span class="lab">状態</span>
+<label><input type="checkbox" class="f-status" value="open" checked> 募集中</label>
+<label><input type="checkbox" class="f-status" value="soon"> 募集予定</label>
+<label><input type="checkbox" class="f-status" value="end"> 受付終了</label>
+</div>
+<div class="row"><span class="lab">締切</span>
+<label><input type="radio" name="f-deadline" value="any" checked> 指定なし</label>
+<label><input type="radio" name="f-deadline" value="30"> 1ヶ月以内</label>
+<label><input type="radio" name="f-deadline" value="90"> 3ヶ月以内</label>
+<label><input type="radio" name="f-deadline" value="180"> 6ヶ月以内</label>
+</div>
+<div class="row"><span class="lab">補助上限額</span>
+<label><input type="radio" name="f-amount" value="any" checked> 指定なし</label>
+<label><input type="radio" name="f-amount" value="10000"> 〜1万円</label>
+<label><input type="radio" name="f-amount" value="30000"> 〜3万円</label>
+<label><input type="radio" name="f-amount" value="30001"> 3万円〜</label>
+</div>
+<div class="row"><span class="lab">地域</span>
+<label><input type="radio" name="f-area" value="any" checked> すべて</label>
+<label><input type="radio" name="f-area" value="local"> 地域限定</label>
+</div>
+<div class="row"><span class="lab">対象</span>
+<label><input type="checkbox" class="f-aud" value="child"> 子ども・子育て世帯</label>
+<label><input type="checkbox" class="f-aud" value="senior"> 高齢者</label>
+<label><input type="checkbox" class="f-aud" value="all"> 全年齢</label>
+<label><input type="checkbox" class="f-aud" value="adult"> 18歳以上</label>
+</div>
+<div class="ops">
+<label>並び替え：
+<select id="f-sort">
+<option value="rec">おすすめ順</option>
+<option value="deadline">締切が近い順</option>
+<option value="amount">金額が高い順</option>
+</select></label>
+<button type="button" class="clear" id="f-clear">条件をクリア</button>
+</div>
+</section>
+
+<h2 id="list">愛知県で使える制度一覧</h2>
+<p class="showing"><span id="f-count">7</span>件表示</p>
+<div class="cards" id="cards">
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="../nagoya-helmet/">名古屋市 自転車乗車用ヘルメット購入費補助金</a></h3>
+<p class="sum">名古屋市内在住の方（全年齢）が、安全基準を満たす新品ヘルメットを買うときに使える補助金です。愛知県との一部協調で実施されています。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円</dd>
+<dt>補助率</dt><dd>購入費用（税込）の2分の1（10円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：名古屋市公式ウェブサイト</p>
+</article>
+
+<article class="card" id="card-gamagori-helmet" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>蒲郡市 自転車乗車用ヘルメット着用促進事業費補助金</h3>
+<p class="sum">蒲郡市内に住民登録のある方（年齢制限なし）が、市内の店舗で安全基準適合の新品ヘルメットを買うときに使えます。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円</dd>
+<dt>補助率</dt><dd>購入に要した費用（本人支払額）の2分の1（10円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：蒲郡市公式案内（令和8年度）・蒲郡市交付要綱</p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-19" data-amount="15000" data-area="local" data-aud="adult">
+<div class="badges"><span class="bdg">電動アシスト購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="../gamagori-eassist/">蒲郡市 電動アシスト自転車購入費補助金</a></h3>
+<p class="sum">蒲郡市内の店舗で電動アシスト自転車を買う方への補助金です。購入前の申請手続きが必須です。</p>
+<dl>
+<dt>補助上限額</dt><dd>15,000円</dd>
+<dt>補助率</dt><dd>購入費（本体部分のみ）の3分の1以内（100円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月19日（金）</span><span class="remain">あと94日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：蒲郡市公式案内（令和8年度）</p>
+</article>
+
+<article class="card" id="card-toyota" data-status="open" data-deadline="" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>豊田市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>対象者</dt><dd>満7歳以上18歳以下の児童生徒等・65歳以上（県の基準）</dd>
+<dt>受付開始</dt><dd>4月1日から（担当：交通安全防犯課 0565-34-6633）</dd>
+<dt>締切</dt><dd>未公表（市町村に確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県発表資料。対象の拡大や上乗せは市町村で異なります</p>
+</article>
+
+<article class="card" id="card-okazaki" data-status="open" data-deadline="" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>岡崎市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>対象者</dt><dd>満7歳以上18歳以下の児童生徒等・65歳以上（県の基準）</dd>
+<dt>受付開始</dt><dd>4月1日から（担当：防犯交通安全課 0564-23-6340）</dd>
+<dt>締切</dt><dd>未公表（市町村に確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県発表資料。対象の拡大や上乗せは市町村で異なります</p>
+</article>
+
+<article class="card" id="card-ichinomiya" data-status="open" data-deadline="" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>一宮市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>対象者</dt><dd>満7歳以上18歳以下の児童生徒等・65歳以上（県の基準）</dd>
+<dt>受付開始</dt><dd>4月1日から（担当：市民協働課 0586-28-8671）</dd>
+<dt>締切</dt><dd>未公表（市町村に確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県発表資料。対象の拡大や上乗せは市町村で異なります</p>
+</article>
+
+<article class="card" id="card-kasugai" data-status="open" data-deadline="" data-amount="2000" data-area="local" data-aud="child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">実施中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>春日井市 自転車乗車用ヘルメット購入費補助（愛知県協調制度）</h3>
+<p class="sum">愛知県と市町村の協調制度を実施している市です。下記は県の協調制度の基準条件です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円（県の基準額）</dd>
+<dt>補助率</dt><dd>購入費の2分の1（県の基準）</dd>
+<dt>対象者</dt><dd>満7歳以上18歳以下の児童生徒等・65歳以上（県の基準）</dd>
+<dt>受付開始</dt><dd>4月1日から（担当：市民安全課 0568-85-6053）</dd>
+<dt>締切</dt><dd>未公表（市町村に確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：愛知県「実施市町村一覧（2026年度）」・愛知県発表資料。対象の拡大や上乗せは市町村で異なります</p>
+</article>
+
+</div>
+
+<h2 id="muni">市区町村から探す</h2>
+<p>2026年度にヘルメット購入補助を実施している愛知県内の49市町村です（愛知県の実施市町村一覧より）。受付の終了日は各市町村にご確認ください。</p>
+<div class="chips">
+<span>名古屋市</span><span>一宮市</span><span>瀬戸市</span><span>春日井市</span><span>犬山市</span><span>江南市</span><span>小牧市</span><span>稲沢市</span><span>尾張旭市</span><span>豊明市</span><span>日進市</span><span>清須市</span><span>北名古屋市</span><span>長久手市</span><span>東郷町</span><span>豊山町</span><span>大口町</span><span>扶桑町</span><span>津島市</span><span>愛西市</span><span>弥富市</span><span>あま市</span><span>大治町</span><span>蟹江町</span><span>飛島村</span><span>半田市</span><span>常滑市</span><span>東海市</span><span>大府市</span><span>知多市</span><span>阿久比町</span><span>東浦町</span><span>美浜町</span><span>武豊町</span><span>岡崎市</span><span>碧南市</span><span>刈谷市</span><span>豊田市</span><span>安城市</span><span>西尾市</span><span>知立市</span><span>高浜市</span><span>みよし市</span><span>幸田町</span><span>豊橋市</span><span>豊川市</span><span>蒲郡市</span><span>新城市</span><span>田原市</span>
+</div>
+<p class="src">※豊橋市は販売事業者に対する補助制度のため、個人向けの手続きが他の市町村と異なります（愛知県の実施市町村一覧の注記より）。</p>
+
+<h2 id="guide">愛知ならではの手厚い制度を、賢く活用しよう</h2>
+
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>愛知県は、ヘルメットの補助をしている市町村が49もあるんですね。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>県と市町村が費用を出し合う「協調補助」の仕組みがあるからです。県の基準は、満7歳以上18歳以下の児童生徒等と65歳以上の方が対象で、購入費の2分の1、上限2,000円。この基準のうえに、市町村が対象を広げたり金額を上乗せしたりしています。</p>
+</div>
+
+<h3>対象を全年齢に広げている市町村</h3>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>県の基準は子どもと高齢者ですが、大人は使えないんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>市町村が独自に対象を広げている場合があります。名古屋市は市内在住の方なら全年齢が対象ですし、蒲郡市も年齢制限を設けていません。お住まいの市の案内を必ず確認してください。</p>
+</div>
+
+<h3>ヘルメットだけじゃない、電動アシスト自転車本体への補助</h3>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>県内では、蒲郡市が電動アシスト自転車の本体価格の3分の1（上限15,000円）を補助しています。ただし申請手続きの前に購入すると対象外になる制度なので、買う順番には注意してください。</p>
+</div>
+
+<h3>市区町村の給付金も見逃せない</h3>
+<p>このページに載せた県基準のカードは、県の発表にもとづく基準条件です。実際の対象者・金額・受付終了日は市町村ごとに異なります。申請の前に、お住まいの市町村の公式ページか担当課で最新の内容を確認してください。県内の実施市町村と担当課の一覧は、愛知県の公式ページにまとまっています。</p>
+
+<h3>まずは市の窓口で確認しよう</h3>
+<p>「自分の市で実施しているか」「対象に入るか」が分からないときは、県の実施市町村一覧に載っている担当課へ電話するのが確実です。このページの各カードには、出典となった公式情報へのリンクと確認日を付けています。</p>
+
+<h2>愛知県で条件を絞り込む</h2>
+<p>対象者や金額で探し直したいときは、<a href="#list">このページの制度一覧の絞り込み</a>か、<a href="../../purpose/bicycle/">目的から探すページ</a>をご利用ください。</p>
+
+<div class="cta-band">
+<p>補助金の対象になる製品は、条件に合うものを選ぶことが大切です。</p>
+<a href="https://hb.afl.rakuten.co.jp/ichiba/5aec9f28.b3113630.5aec9f29.c1c972c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyuzo-shop%2Fac-gf008736%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored">認証マーク付きヘルメットを楽天市場で見る</a>
+</div>
+
+<p class="disc">※このページにはアフィリエイト広告が含まれます（楽天アフィリエイト）。商品リンクは、提携プログラムのリンクです。補助金の内容は愛知県・各市町村の公式情報にもとづいて掲載していますが、制度は変更・終了する場合があります。申請の前に、必ず自治体の公式ページで最新の内容をご確認ください。</p>
+</main>
+<footer class="site"><div class="in">
+<div class="cols">
+<div><h4>目的から探す</h4><ul>
+<li><a href="../../purpose/bicycle/">自転車・ヘルメット購入</a></li>
+<li><a href="./">地域から探す</a></li>
+</ul></div>
+<div><h4>対象者から探す</h4><ul>
+<li><a href="../../purpose/bicycle/#card-saitama">子ども・子育て世帯</a></li>
+<li><a href="../nagoya-helmet/">全年齢</a></li>
+<li><a href="./">高齢者</a></li>
+</ul></div>
+<div><h4>エリアから探す</h4><ul>
+<li><a href="./">愛知県の補助金・助成金</a></li>
+<li><a href="../katsushika-child-bicycle/">東京都の補助金・助成金</a></li>
+</ul></div>
+<div><h4>サービス</h4><ul>
+<li><a href="./">補助金・助成金を探す</a></li>
+<li><a href="../../purpose/bicycle/#faq">よくある質問</a></li>
+</ul></div>
+</div>
+<p>自転車補助金データベースは、自治体が公開している自転車・ヘルメット購入の補助金情報を、公式情報にもとづいて整理しているサイトです。掲載内容の正確さには努めていますが、申請の可否は各自治体の公式案内でご確認ください。</p>
+<p>© 2026 自転車補助金データベース</p>
+</div></footer>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+var count=document.getElementById('f-count');
+function val(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:'any';}
+function apply(){
+var st=[].slice.call(document.querySelectorAll('.f-status:checked')).map(function(e){return e.value;});
+var aud=[].slice.call(document.querySelectorAll('.f-aud:checked')).map(function(e){return e.value;});
+var dl=val('f-deadline'),am=val('f-amount'),ar=val('f-area');
+var sort=document.getElementById('f-sort').value;
+var now=new Date('2026-12-15T00:00:00+09:00');
+var vis=cards.filter(function(c){
+if(st.length&&st.indexOf(c.dataset.status)<0)return false;
+if(aud.length){var a=(c.dataset.aud||'').split(' ');if(!aud.some(function(x){return a.indexOf(x)>=0;}))return false;}
+if(ar!=='any'&&c.dataset.area!==ar)return false;
+if(am!=='any'){var v=+c.dataset.amount;if(am==='30001'){if(v<30001)return false;}else if(v>+am)return false;}
+if(dl!=='any'){if(!c.dataset.deadline)return false;var d=(new Date(c.dataset.deadline+'T00:00:00+09:00')-now)/86400000;if(d<0||d>+dl)return false;}
+return true;
+});
+vis.sort(function(a,b){
+if(sort==='amount')return (+b.dataset.amount)-(+a.dataset.amount);
+if(sort==='deadline'){var da=a.dataset.deadline||'9999',db=b.dataset.deadline||'9999';return da<db?-1:da>db?1:0;}
+return 0;
+});
+var box=document.getElementById('cards');
+cards.forEach(function(c){c.style.display='none';});
+vis.forEach(function(c){c.style.display='';box.appendChild(c);});
+count.textContent=vis.length;
+}
+document.querySelectorAll('.filter input,.filter select').forEach(function(e){e.addEventListener('change',apply);});
+document.getElementById('f-clear').addEventListener('click',function(){
+document.querySelectorAll('.filter input').forEach(function(e){e.checked=e.defaultChecked;});
+document.getElementById('f-sort').value='rec';apply();
+});
+apply();
+})();
+</script>
+<script>
+/* GA4 affiliate_click measurement (2026-12-12) */
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':null);
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
+</body>
+</html>

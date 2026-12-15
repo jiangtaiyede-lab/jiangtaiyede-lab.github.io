@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自転車・ヘルメット購入向け補助金・助成金｜目的から探す</title>
+<meta name="description" content="自転車乗車用ヘルメットや電動アシスト自転車の購入に使える自治体の補助金・助成金を、公式情報にもとづいて整理した一覧ページです。">
+<style>
+:root{--navy:#0d2c4f;--acc:#0b6fa4;--yel:#ffd23f;--mut:#5b6b7a;--line:#d7e0e8;--bg:#f4f7fa;--ok:#0a7d43;--end:#8a94a0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:#1c2b38;background:#fff;line-height:1.75;font-size:15.5px}
+a{color:var(--acc)}
+header.site{background:var(--navy);color:#fff}
+header.site .in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{color:#fff;text-decoration:none;font-weight:900;font-size:19px}
+.logo span{color:var(--yel)}
+nav.g a{color:#dbe7f3;text-decoration:none;margin-right:14px;font-size:13.5px}
+main{max-width:1080px;margin:0 auto;padding:18px 16px 40px}
+.crumb{font-size:12.5px;color:var(--mut);margin:4px 0 10px}
+.crumb a{color:var(--mut)}
+h1{font-size:27px;line-height:1.4;margin:6px 0 10px}
+h2{font-size:21px;border-left:6px solid var(--acc);padding-left:10px;margin:34px 0 14px;line-height:1.45}
+h3{font-size:17px;margin:22px 0 8px}
+.intro{font-size:15.5px}
+.count{font-weight:900;color:var(--acc)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs a{border:1px solid var(--line);border-radius:999px;padding:5px 14px;text-decoration:none;font-size:13.5px;background:#fff;color:#1c2b38}
+.filter{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0}
+.filter h2{border:none;padding:0;margin:0 0 10px;font-size:16px}
+.filter .row{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0;font-size:14px}
+.filter .lab{font-weight:900;min-width:52px}
+.filter label{cursor:pointer}
+.filter .ops{margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+select{font-size:14px;padding:4px 8px}
+button.clear{font-size:13px;padding:5px 12px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer}
+.showing{font-weight:900;margin:16px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card .badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.bdg{font-size:11.5px;font-weight:900;border-radius:6px;padding:2px 8px;background:#e8f1f8;color:var(--acc)}
+.bdg.st-open{background:#e3f4ea;color:var(--ok)}
+.bdg.st-end{background:#eceff2;color:var(--end)}
+.bdg.area{background:#fff3cf;color:#7a5b00}
+.card h3{margin:4px 0 6px;font-size:16.5px}
+.card h3 a{text-decoration:none;color:#1c2b38}
+.card .sum{font-size:13.5px;color:var(--mut);margin:0 0 8px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px;margin:0}
+.card dt{font-weight:900;color:var(--mut)}
+.card .dl-note{font-size:12px;color:var(--mut);margin-top:8px}
+.deadline{font-weight:900}
+.remain{background:#c62828;color:#fff;border-radius:6px;padding:1px 7px;font-size:12px;margin-left:6px}
+.talk{display:flex;gap:12px;margin:12px 0}
+.talk .who{flex:0 0 86px;text-align:center}
+.talk .nm{display:block;font-weight:900;font-size:14px}
+.talk .role{display:block;font-size:11.5px;color:var(--mut)}
+.talk .av{width:52px;height:52px;border-radius:50%;margin:0 auto 4px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;background:var(--acc)}
+.talk.expert .av{background:#e07b00}
+.talk p{background:var(--bg);border-radius:12px;padding:10px 14px;margin:0;flex:1}
+.talk.expert p{background:#fff7ea}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+.tscroll{overflow-x:auto}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0}
+.feat .f{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.feat .f b{display:block;margin-bottom:4px}
+ul.check{list-style:none;padding:0}
+ul.check li{padding-left:26px;position:relative;margin:6px 0}
+ul.check li::before{content:"✓";position:absolute;left:2px;color:var(--ok);font-weight:900}
+ol.steps li{margin:8px 0}
+.faq dt{font-weight:900;margin:14px 0 4px;color:var(--navy)}
+.faq dd{margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 13px;font-size:13.5px;text-decoration:none;color:#1c2b38}
+.cta-band{background:var(--navy);color:#fff;border-radius:12px;padding:18px;margin:26px 0;text-align:center}
+.cta-band a{display:inline-block;background:var(--yel);color:#111;font-weight:900;border-radius:8px;padding:10px 22px;text-decoration:none;margin-top:8px}
+.slot{border:2px dashed #c9a227;background:#fffbe8;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14px}
+.slot a{font-weight:900}
+.src{font-size:13px;color:var(--mut)}
+.disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
+footer.site{background:var(--navy);padding:32px 16px 24px;font-size:13px;color:#b9c9da}
+footer.site .in{max-width:1080px;margin:0 auto}
+footer.site a{color:#dbe7f3}
+footer.site h4{color:#fff;margin:16px 0 6px;font-size:13.5px}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 24px}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin:4px 0}
+@media (max-width:640px){nav.g{display:none}h1{font-size:23px}table{font-size:13px}.talk .who{flex-basis:64px}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-FXZPJWXX71');
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"自転車補助金データベース","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/"},{"@type":"ListItem","position":2,"name":"目的から探す","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/purpose/"},{"@type":"ListItem","position":3,"name":"自転車・ヘルメット購入","item":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/purpose/bicycle/"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"name":"名古屋市 自転車乗車用ヘルメット購入費補助金","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/nagoya-helmet/"},{"@type":"ListItem","position":2,"name":"蒲郡市 電動アシスト自転車購入費補助金","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/gamagori-eassist/"},{"@type":"ListItem","position":3,"name":"葛飾区 子ども2人乗せ自転車等購入費助成","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/subsidy/katsushika-child-bicycle/"},{"@type":"ListItem","position":4,"name":"蒲郡市 自転車乗車用ヘルメット着用促進事業費補助金","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/purpose/bicycle/#card-gamagori-helmet"},{"@type":"ListItem","position":5,"name":"さいたま市 パパ・ママ自転車安全推進サポーター事業（3人乗り自転車購入費補助）","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/purpose/bicycle/#card-saitama"},{"@type":"ListItem","position":6,"name":"守山市 自転車購入補助金","url":"https://jiangtaiyede-lab.github.io/bicycle-subsidy/purpose/bicycle/#card-moriyama"}]}
+</script>
+</head>
+<body>
+<header class="site"><div class="in">
+<a class="logo" href="../../">自転車補助金<span>データベース</span></a>
+<nav class="g">
+<a href="../../subsidy/aichi/">補助金・助成金を探す</a>
+<a href="../../subsidy/aichi/">地域別</a>
+<a href="./">目的別</a>
+<a href="../../subsidy/nagoya-helmet/">対象者別</a>
+<a href="../../subsidy/aichi/">都道府県一覧</a>
+<a href="#faq">よくある質問</a>
+</nav>
+</div></header>
+<main>
+<p class="crumb"><a href="../../">ホーム</a> / <a href="./">目的から探す</a> / 自転車・ヘルメット購入</p>
+<h1>自転車・ヘルメット購入向け補助金・助成金</h1>
+<p class="intro">自転車乗車用ヘルメットの購入や、電動アシスト自転車・子ども乗せ自転車の購入に使える自治体の補助金・助成金を集めたページです。国の全国一律の制度はなく、市区町村が独自に実施しているため、金額も対象者も自治体ごとに異なります。現在 <span class="count">6件掲載中</span>（2026年12月15日確認）。</p>
+<div class="tabs">
+<a href="#list">制度一覧</a>
+<a href="#guide">詳しい解説ガイド</a>
+<a href="#links">関連リンク</a>
+</div>
+
+<div class="slot">
+補助金の対象になるヘルメットは「安全基準の認証マーク付きの新品」が条件の自治体がほとんどです。対象製品を探すときはこちら：<a href="https://hb.afl.rakuten.co.jp/ichiba/5aec9f28.b3113630.5aec9f29.c1c972c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyuzo-shop%2Fac-gf003279%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored">安全基準マーク付き自転車用ヘルメットを楽天市場で探す</a>
+</div>
+
+<section class="filter" aria-label="条件で絞り込む">
+<h2>条件で絞り込む</h2>
+<div class="row"><span class="lab">状態</span>
+<label><input type="checkbox" class="f-status" value="open" checked> 募集中</label>
+<label><input type="checkbox" class="f-status" value="soon"> 募集予定</label>
+<label><input type="checkbox" class="f-status" value="end"> 受付終了</label>
+</div>
+<div class="row"><span class="lab">締切</span>
+<label><input type="radio" name="f-deadline" value="any" checked> 指定なし</label>
+<label><input type="radio" name="f-deadline" value="30"> 1ヶ月以内</label>
+<label><input type="radio" name="f-deadline" value="90"> 3ヶ月以内</label>
+<label><input type="radio" name="f-deadline" value="180"> 6ヶ月以内</label>
+</div>
+<div class="row"><span class="lab">補助上限額</span>
+<label><input type="radio" name="f-amount" value="any" checked> 指定なし</label>
+<label><input type="radio" name="f-amount" value="10000"> 〜1万円</label>
+<label><input type="radio" name="f-amount" value="30000"> 〜3万円</label>
+<label><input type="radio" name="f-amount" value="30001"> 3万円〜</label>
+</div>
+<div class="row"><span class="lab">地域</span>
+<label><input type="radio" name="f-area" value="any" checked> すべて</label>
+<label><input type="radio" name="f-area" value="local"> 地域限定</label>
+</div>
+<div class="row"><span class="lab">対象</span>
+<label><input type="checkbox" class="f-aud" value="child"> 子ども・子育て世帯</label>
+<label><input type="checkbox" class="f-aud" value="senior"> 高齢者</label>
+<label><input type="checkbox" class="f-aud" value="all"> 全年齢</label>
+<label><input type="checkbox" class="f-aud" value="adult"> 18歳以上</label>
+</div>
+<div class="ops">
+<label>並び替え：
+<select id="f-sort">
+<option value="rec">おすすめ順</option>
+<option value="deadline">締切が近い順</option>
+<option value="amount">金額が高い順</option>
+</select></label>
+<button type="button" class="clear" id="f-clear">条件をクリア</button>
+</div>
+</section>
+
+<h2 id="list">自転車・ヘルメット購入で使える制度一覧</h2>
+<p class="showing"><span id="f-count">6</span>件表示</p>
+<div class="cards" id="cards">
+
+<article class="card" data-status="open" data-deadline="2027-02-26" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="../../subsidy/nagoya-helmet/">名古屋市 自転車乗車用ヘルメット購入費補助金</a></h3>
+<p class="sum">名古屋市内在住の方（全年齢）が、安全基準を満たす新品ヘルメットを買うときに使える補助金です。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円</dd>
+<dt>補助率</dt><dd>購入費用（税込）の2分の1（10円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年2月26日（金）</span><span class="remain">あと73日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：名古屋市公式ウェブサイト</p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-03-19" data-amount="15000" data-area="local" data-aud="adult">
+<div class="badges"><span class="bdg">電動アシスト購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3><a href="../../subsidy/gamagori-eassist/">蒲郡市 電動アシスト自転車購入費補助金</a></h3>
+<p class="sum">蒲郡市内の店舗で電動アシスト自転車を買う方への補助金です。購入前の申請手続きが必須です。</p>
+<dl>
+<dt>補助上限額</dt><dd>15,000円</dd>
+<dt>補助率</dt><dd>購入費（本体部分のみ）の3分の1以内（100円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月19日（金）</span><span class="remain">あと94日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：蒲郡市公式案内（令和8年度）</p>
+</article>
+
+<article class="card" data-status="open" data-deadline="2027-04-09" data-amount="50000" data-area="local" data-aud="child">
+<div class="badges"><span class="bdg">子ども乗せ自転車</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">助成金</span></div>
+<h3><a href="../../subsidy/katsushika-child-bicycle/">葛飾区 子ども2人乗せ自転車等購入費助成</a></h3>
+<p class="sum">葛飾区で小学生未満の子どもを育てる世帯が、子ども2人乗せ自転車や関連製品を買うときに使える助成です。</p>
+<dl>
+<dt>補助上限額</dt><dd>50,000円</dd>
+<dt>補助率</dt><dd>購入金額の2分の1（100円未満切り捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年4月9日（金）</span><span class="remain">あと115日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：葛飾区公式サイト</p>
+</article>
+
+<article class="card" id="card-gamagori-helmet" data-status="open" data-deadline="2027-03-31" data-amount="2000" data-area="local" data-aud="all child senior">
+<div class="badges"><span class="bdg">ヘルメット購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>蒲郡市 自転車乗車用ヘルメット着用促進事業費補助金</h3>
+<p class="sum">蒲郡市内に住民登録のある方（年齢制限なし）が、市内の店舗で安全基準適合の新品ヘルメットを買うときに使えます。</p>
+<dl>
+<dt>補助上限額</dt><dd>2,000円</dd>
+<dt>補助率</dt><dd>購入に要した費用（本人支払額）の2分の1（10円未満切捨て）</dd>
+<dt>締切</dt><dd><span class="deadline">2027年3月31日（水）</span><span class="remain">あと106日</span></dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：蒲郡市公式案内（令和8年度）・蒲郡市交付要綱</p>
+</article>
+
+<article class="card" id="card-saitama" data-status="open" data-deadline="" data-amount="30000" data-area="local" data-aud="child">
+<div class="badges"><span class="bdg">子ども乗せ自転車</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>さいたま市 パパ・ママ自転車安全推進サポーター事業（3人乗り自転車購入費補助）</h3>
+<p class="sum">幼児を2人以上育てる方が「自転車安全推進サポーター」に認定されると、3人乗り電動アシスト自転車の購入補助と子ども用ヘルメット2つの進呈を受けられます。</p>
+<dl>
+<dt>補助上限額</dt><dd>30,000円</dd>
+<dt>補助率</dt><dd>3人乗り電動アシスト付自転車本体の購入費の2分の1（100円未満切捨て）</dd>
+<dt>締切</dt><dd>令和8年11・12月分の募集を実施中（今年度の募集は今回が最後）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：さいたま市公式ウェブサイト</p>
+</article>
+
+<article class="card" id="card-moriyama" data-status="open" data-deadline="" data-amount="15000" data-area="local" data-aud="child senior adult">
+<div class="badges"><span class="bdg">自転車購入</span><span class="bdg st-open">募集中</span><span class="bdg area">地域限定</span><span class="bdg">補助金</span></div>
+<h3>守山市 自転車購入補助金</h3>
+<p class="sum">守山市内の登録店舗で新品の自転車を買うときに使える補助金です。車種ごとに補助率と条件が分かれています。</p>
+<dl>
+<dt>補助上限額</dt><dd>15,000円（電動アシスト自転車・普通自転車・スポーツ用自転車）／7,500円（幼児同乗用自転車）</dd>
+<dt>補助率</dt><dd>購入費の20％</dd>
+<dt>締切</dt><dd>4月1日以降に市内登録店舗で購入した新品が対象（詳細は市に確認）</dd>
+</dl>
+<p class="dl-note">2026年12月15日確認｜出典：守山市公式（広報もりやま 2026.4.15）</p>
+</article>
+
+</div>
+
+<h2 id="guide">自転車・ヘルメット購入の補助金、全体像と種類を解説</h2>
+
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>自転車の補助金って、国が出しているものだと思っている人が多いんですが、実際はどうなんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>全国一律の制度はありません。実施しているのは市区町村で、目的も大きく2つに分かれます。1つは交通安全のための「ヘルメット購入補助」、もう1つは子育て支援や環境対策のための「自転車本体の購入補助」です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>ヘルメット補助は、どのくらいの金額が出るんですか？</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>「購入費の2分の1、上限2,000円」という設計が代表的です。愛知県のように、県と市町村が協調して実施している地域もあります。名古屋市のように対象を全年齢に広げている市もあれば、子どもと高齢者に絞る自治体もあります。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>本体の補助は金額が大きそうですね。</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>はい。葛飾区の子ども2人乗せ自転車の助成は上限5万円、さいたま市の3人乗り自転車の補助は上限3万円です。ただし本体の補助は「市内の対象店舗で買うこと」「購入前に手続きが必要な場合があること」など、条件が細かいので注意が必要です。</p>
+</div>
+<div class="talk">
+<div class="who"><div class="av">高</div><span class="nm">高橋</span><span class="role">編集長</span></div>
+<p>なるほど。では、まず全部を並べて比較してほしいです！</p>
+</div>
+<div class="talk expert">
+<div class="who"><div class="av">森</div><span class="nm">森田</span><span class="role">補助金アドバイザー</span></div>
+<p>わかりました。じゃあざっくり比較テーブルを作りますね。</p>
+</div>
+
+<h2>自転車・ヘルメット購入で使える補助金の全体比較テーブル</h2>
+<div class="tscroll">
+<table>
+<tr><th>補助金名</th><th>補助上限</th><th>補助率</th><th>主な用途</th><th>対象者</th></tr>
+<tr><td><a href="../../subsidy/katsushika-child-bicycle/">葛飾区 子ども2人乗せ自転車等購入費助成</a></td><td>50,000円</td><td>購入金額の1/2</td><td>子ども2人乗せ自転車本体・幼児用座席・ヘルメット・バッテリー</td><td>小学生未満の子を育てる区内在住の世帯</td></tr>
+<tr><td>さいたま市 パパ・ママ自転車安全推進サポーター事業</td><td>30,000円</td><td>本体購入費の1/2</td><td>3人乗り電動アシスト自転車本体（子ども用ヘルメット2つ進呈つき）</td><td>幼児を2人以上育てる市内在住の方（サポーター認定が条件）</td></tr>
+<tr><td><a href="../../subsidy/gamagori-eassist/">蒲郡市 電動アシスト自転車購入費補助金</a></td><td>15,000円</td><td>本体購入費の1/3以内</td><td>電動アシスト自転車本体</td><td>市内在住の18歳以上の方</td></tr>
+<tr><td>守山市 自転車購入補助金</td><td>7,500〜15,000円</td><td>購入費の20％</td><td>電動アシスト自転車・幼児同乗用自転車・普通自転車・スポーツ用自転車</td><td>車種ごとに条件あり（幼児と同居、満50歳以上など）</td></tr>
+<tr><td><a href="../../subsidy/nagoya-helmet/">名古屋市 自転車乗車用ヘルメット購入費補助金</a></td><td>2,000円</td><td>購入費用（税込）の1/2</td><td>安全基準適合の新品ヘルメット</td><td>市内在住の方（全年齢）</td></tr>
+<tr><td>蒲郡市 自転車乗車用ヘルメット着用促進事業費補助金</td><td>2,000円</td><td>本人支払額の1/2</td><td>安全基準適合の新品ヘルメット</td><td>市内に住民登録のある方（年齢制限なし）</td></tr>
+</table>
+</div>
+<p class="src">※金額・率は各自治体の公式案内（2026年12月15日確認）にもとづきます。予算の範囲内で実施される制度が多く、受付が早期に終わる場合があります。</p>
+
+<div class="slot">
+比較表で気になった製品を買う前に、対象条件（認証マーク・対象店舗・購入時期）を各制度のページで確認してください：<a href="https://hb.afl.rakuten.co.jp/ichiba/5aecaff2.ff350b38.5aecaff3.fdd4c8b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcyclemall%2F93278%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored">子ども乗せ電動アシスト自転車を楽天市場で探す</a>／<a href="https://hb.afl.rakuten.co.jp/ichiba/5aeca597.eae0d972.5aeca598.b19ba332/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fconspi%2Fa00189%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored">子ども用ヘルメットを楽天市場で探す</a>
+</div>
+
+<h2>全国で使える自転車・ヘルメット購入の補助金を徹底解説</h2>
+
+<h3>名古屋市 自転車乗車用ヘルメット購入費補助金</h3>
+<p>名古屋市内在住の方であれば年齢を問わず使えるヘルメット補助です。愛知県との一部協調で実施され、対象はSG・JCF・CE（EN1078）・GS・CPSCのいずれかの安全基準を満たす新品のヘルメット。購入費用（税込）の2分の1、上限2,000円が補助されます。電子申請フォームと用紙の2つの申請方法があり、購入日から原則3か月以内の申請が必要です。詳しくは<a href="../../subsidy/nagoya-helmet/">名古屋市の制度ページ</a>へ。</p>
+
+<h3>蒲郡市 電動アシスト自転車購入費補助金</h3>
+<p>温室効果ガスの削減を目的に、蒲郡市が実施する電動アシスト自転車本体への補助金です。本体購入費の3分の1以内、上限15,000円。前期（4月1日以降購入分）と後期（10月1日以降購入分）に分けて各50件を募集します。最大の注意点は「申請手続き前に購入すると補助が受けられない」ことで、見積書の取得から始める購入前の手続きが必須です。詳しくは<a href="../../subsidy/gamagori-eassist/">蒲郡市の制度ページ</a>へ。</p>
+
+<h3>葛飾区 子ども2人乗せ自転車等購入費助成</h3>
+<p>子育て家庭の負担軽減が目的の助成で、購入金額の2分の1、上限5万円と、このページの制度の中では上限が最も大きい制度です。対象は自転車本体だけでなく、幼児用座席、幼児用ヘルメット、メーカー純正バッテリー、防犯登録料まで広くカバーします。ただし購入は葛飾区内の自転車販売店に限られ、ネット購入は対象外です。詳しくは<a href="../../subsidy/katsushika-child-bicycle/">葛飾区の制度ページ</a>へ。</p>
+
+<h3>蒲郡市 自転車乗車用ヘルメット着用促進事業費補助金</h3>
+<p>蒲郡市のヘルメット補助は年齢制限がなく、市内に住民登録のある方全員が対象です。市内の店舗で購入した安全基準適合の新品ヘルメットが対象で、本人支払額の2分の1、上限2,000円。申請は令和9年3月31日まで、窓口とインターネットの両方で受け付けています。制度の一部は愛知県の補助を受けて実施されています。</p>
+
+<h3>さいたま市 パパ・ママ自転車安全推進サポーター事業（3人乗り自転車購入費補助）</h3>
+<p>子育て世代に「自転車安全推進サポーター」として安全講習の受講や啓発活動への協力を依頼し、認定された方に3人乗り電動アシスト自転車の購入費の2分の1（上限30,000円）を補助する、さいたま市独自の仕組みです。子ども用ヘルメット2つの進呈もつきます。対象は、1歳以上で小学校就学まで1年以上ある幼児を2人以上育てる市内在住の方。申込人数が募集人数を上回った場合は抽選です。</p>
+
+<h3>守山市 自転車購入補助金</h3>
+<p>守山市内の登録店舗で新品の自転車を買うときに使える補助金で、車種ごとに4つの区分があります。電動アシスト自転車は購入費の20％・上限15,000円、幼児同乗用自転車は20％・上限7,500円（申請時に満6歳未満の幼児と同居していることが条件）、普通自転車は満50歳以上が対象で上限15,000円、スポーツ用自転車は購入費用75,000円以上のものが対象で上限15,000円です。</p>
+
+<h2>都道府県の自転車・ヘルメット補助金：注目5選</h2>
+<div class="chips">
+<a href="../../subsidy/aichi/">愛知県の補助金</a>
+<a href="../../subsidy/katsushika-child-bicycle/">東京都の補助金（葛飾区）</a>
+<a href="#card-saitama">埼玉県の補助金（さいたま市）</a>
+<a href="#card-moriyama">滋賀県の補助金（守山市）</a>
+<a href="../../subsidy/aichi/">中部地方の補助金</a>
+</div>
+<p>このページで掲載している自治体は、愛知県（名古屋市・蒲郡市）、東京都（葛飾区）、埼玉県（さいたま市）、滋賀県（守山市）です。都道府県単位でまとまった一覧は、まず<a href="../../subsidy/aichi/">愛知県のページ</a>から公開しています。</p>
+
+<h2>ヘルメットと自転車本体で使いやすい補助金の違い</h2>
+<p>ヘルメット補助は「買ったあとに領収書で申請する」事後申請型が中心で、手続きが軽い代わりに金額は2,000円前後が中心です。一方、本体の補助は金額が大きい代わりに、「市内の対象店舗で買うこと」「購入前に申請や認定が必要なこと」「世帯で1回まで」などの条件が付くことが多く、買う順番を間違えると対象外になります。まず自分の自治体にどちらの制度があるかを確認し、本体の補助がある場合は必ず購入前に手続きの要否を確認してください。</p>
+
+<h2>申請で失敗しないための7ステップ</h2>
+<ol class="steps">
+<li>住んでいる市区町村に制度があるか、このページと自治体の公式ページで確認する</li>
+<li>対象者（年齢・子どもの年齢・世帯の条件）と、過去に同じ補助を受けていないかを確認する</li>
+<li>対象製品の条件（安全基準の認証マーク、新品、対象店舗）を確認する</li>
+<li>購入「前」の手続きが必要な制度かどうかを確認する（必要な場合は見積書の取得などから始める）</li>
+<li>購入し、領収書（氏名・日付・店舗名・品名・金額が分かるもの）を必ず受け取る</li>
+<li>期限内に、必要書類をそろえて申請する（オンライン／郵送／窓口）</li>
+<li>交付決定と振込を確認する（振込まで1〜3か月かかる制度が多い）</li>
+</ol>
+
+<h2 id="faq">よくある質問：自転車・ヘルメット購入の補助金</h2>
+<dl class="faq">
+<dt>Q. 国の補助金はありますか？</dt>
+<dd>自転車やヘルメットの購入に対する国の全国一律の補助金はありません。実施しているのは市区町村（県と協調する地域もあります）で、制度の有無も金額も自治体ごとに異なります。</dd>
+<dt>Q. インターネットで買った製品は対象になりますか？</dt>
+<dd>自治体によって扱いが分かれます。名古屋市のヘルメット補助はネット購入も対象（注文日で判断）ですが、葛飾区の助成や蒲郡市の電動アシスト補助のように「市内の店舗で購入すること」が条件で、ネット購入が対象外の制度もあります。</dd>
+<dt>Q. ヘルメットはどんなものでも対象ですか？</dt>
+<dd>多くの自治体で、SG・JCF・CE（EN1078）・GS・CPSCなどの安全基準の認証マークが付いた「新品」が条件です。中古品や個人間売買・フリーマーケットでの購入は対象外とされることが一般的です。</dd>
+<dt>Q. 申請はいつまでですか？</dt>
+<dd>年度単位の制度がほとんどで、申請期限は年度末（2〜3月）に集中します。ただし予算の範囲内で実施されるため、期限前でも受付が終わることがあります。最新の受付状況は各自治体の公式ページで確認してください。</dd>
+<dt>Q. 同じ世帯で2回使えますか？</dt>
+<dd>「1人1回まで」「1世帯1回まで」「過去◯年以内に受けた人は対象外」といった制限が付く制度が大半です。名古屋市は過去に補助を受けた使用者本人を対象外とし、葛飾区は過去3年以内、蒲郡市の電動アシスト補助は同一世帯で過去5年以内の受給を対象外としています。</dd>
+</dl>
+
+<h2>まとめ</h2>
+<p>自転車・ヘルメットの購入補助は、市区町村ごとに「ヘルメット型」と「本体型」があり、金額も条件も大きく異なります。ヘルメット型は購入後の申請で手軽に使え、本体型は金額が大きい代わりに購入前の手続きや対象店舗の条件が重要です。まずは自分の住む自治体の制度を確認し、買う前に条件と手続きの順番を押さえることが、失敗しないための一番の近道です。</p>
+
+<div class="slot">
+申請の準備ができたら、対象製品の条件に合う製品を探してください：<a href="https://hb.afl.rakuten.co.jp/ichiba/5aec9f28.b3113630.5aec9f29.c1c972c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyuzo-shop%2Fac-gf008736%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored">認証マーク付きヘルメットを楽天市場で探す</a>／<a href="https://hb.afl.rakuten.co.jp/ichiba/5aecb3f9.3be61efb.5aecb3fa.baf42ae5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhakusen%2Fbabby_yepp%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored">幼児同乗用電動アシスト自転車を楽天市場で探す</a>
+</div>
+
+<h2>自転車購入×テーマで探す</h2>
+<div class="chips">
+<a href="#card-gamagori-helmet">ヘルメット購入の補助金</a>
+<a href="../../subsidy/gamagori-eassist/">電動アシスト自転車の補助金</a>
+<a href="../../subsidy/katsushika-child-bicycle/">子ども乗せ自転車の補助金</a>
+<a href="../../subsidy/aichi/">愛知県で探す</a>
+</div>
+
+<h2>購入前に知っておきたい手続き（防犯登録・TSマーク）</h2>
+<p>自転車本体の補助では、防犯登録を受けていることや、TSマークの登録が条件になっている制度があります（蒲郡市の電動アシスト補助、葛飾区の助成、さいたま市のサポーター事業など）。購入時に販売店で手続きできることが多いので、買うときに店舗で確認してください。</p>
+
+<h2>他の目的から探す</h2>
+<div class="chips">
+<a href="./">自転車・ヘルメット購入</a>
+<a href="../../subsidy/aichi/">地域から探す</a>
+<a href="../../subsidy/nagoya-helmet/">対象者から探す</a>
+</div>
+
+<h2 id="links">自転車・ヘルメット購入で先に見たい公的情報</h2>
+<ul>
+<li><a href="https://www.pref.aichi.jp/soshiki/kenmin-anzen/helmet-sichoson.html" rel="noopener">愛知県「自転車乗車用ヘルメット着用促進事業費補助制度 実施市町村一覧（2026年度）」</a></li>
+<li><a href="https://www.city.nagoya.jp/bousai/anzen/1014355/1014394/1047354.html" rel="noopener">名古屋市「自転車乗車用ヘルメットの購入を補助します」</a></li>
+<li><a href="https://www.city.katsushika.lg.jp/kenkou/1000050/1001803/1037956.html" rel="noopener">葛飾区「子ども2人乗せ自転車等の購入費を助成します」</a></li>
+<li><a href="https://www.city.saitama.lg.jp/001/010/018/001/001/p070228.html" rel="noopener">さいたま市「パパ・ママ自転車安全推進サポーター事業」</a></li>
+</ul>
+
+<p class="disc">※このページにはアフィリエイト広告が含まれます（楽天アフィリエイト）。商品リンクは、提携プログラムのリンクです。補助金の内容は各自治体の公式情報にもとづいて掲載していますが、制度は変更・終了する場合があります。申請の前に、必ず自治体の公式ページで最新の内容をご確認ください。</p>
+</main>
+<footer class="site"><div class="in">
+<div class="cols">
+<div><h4>目的から探す</h4><ul>
+<li><a href="./">自転車・ヘルメット購入</a></li>
+<li><a href="../../subsidy/aichi/">地域から探す</a></li>
+</ul></div>
+<div><h4>対象者から探す</h4><ul>
+<li><a href="#card-saitama">子ども・子育て世帯</a></li>
+<li><a href="../../subsidy/nagoya-helmet/">全年齢</a></li>
+<li><a href="../../subsidy/aichi/">高齢者</a></li>
+</ul></div>
+<div><h4>エリアから探す</h4><ul>
+<li><a href="../../subsidy/aichi/">愛知県の補助金・助成金</a></li>
+<li><a href="../../subsidy/katsushika-child-bicycle/">東京都の補助金・助成金</a></li>
+</ul></div>
+<div><h4>サービス</h4><ul>
+<li><a href="../../subsidy/aichi/">補助金・助成金を探す</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ul></div>
+</div>
+<p>自転車補助金データベースは、自治体が公開している自転車・ヘルメット購入の補助金情報を、公式情報にもとづいて整理しているサイトです。掲載内容の正確さには努めていますが、申請の可否は各自治体の公式案内でご確認ください。</p>
+<p>© 2026 自転車補助金データベース</p>
+</div></footer>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+var count=document.getElementById('f-count');
+function val(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:'any';}
+function apply(){
+var st=[].slice.call(document.querySelectorAll('.f-status:checked')).map(function(e){return e.value;});
+var aud=[].slice.call(document.querySelectorAll('.f-aud:checked')).map(function(e){return e.value;});
+var dl=val('f-deadline'),am=val('f-amount'),ar=val('f-area');
+var sort=document.getElementById('f-sort').value;
+var now=new Date('2026-12-15T00:00:00+09:00');
+var vis=cards.filter(function(c){
+if(st.length&&st.indexOf(c.dataset.status)<0)return false;
+if(aud.length){var a=(c.dataset.aud||'').split(' ');if(!aud.some(function(x){return a.indexOf(x)>=0;}))return false;}
+if(ar!=='any'&&c.dataset.area!==ar)return false;
+if(am!=='any'){var v=+c.dataset.amount;if(am==='30001'){if(v<30001)return false;}else if(v>+am)return false;}
+if(dl!=='any'){if(!c.dataset.deadline)return false;var d=(new Date(c.dataset.deadline+'T00:00:00+09:00')-now)/86400000;if(d<0||d>+dl)return false;}
+return true;
+});
+vis.sort(function(a,b){
+if(sort==='amount')return (+b.dataset.amount)-(+a.dataset.amount);
+if(sort==='deadline'){var da=a.dataset.deadline||'9999',db=b.dataset.deadline||'9999';return da<db?-1:da>db?1:0;}
+return 0;
+});
+var box=document.getElementById('cards');
+cards.forEach(function(c){c.style.display='none';});
+vis.forEach(function(c){c.style.display='';box.appendChild(c);});
+count.textContent=vis.length;
+}
+document.querySelectorAll('.filter input,.filter select').forEach(function(e){e.addEventListener('change',apply);});
+document.getElementById('f-clear').addEventListener('click',function(){
+document.querySelectorAll('.filter input').forEach(function(e){e.checked=e.defaultChecked;});
+document.getElementById('f-sort').value='rec';apply();
+});
+apply();
+})();
+</script>
+<script>
+/* GA4 affiliate_click measurement (2026-12-12) */
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':null);
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
+</body>
+</html>
