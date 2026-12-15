@@ -21,6 +21,11 @@ main{max-width:1080px;margin:0 auto;padding:14px 16px 40px}
 h1{font-size:clamp(28px,6.4vw,40px);line-height:1.35;margin:6px 0 8px;font-weight:900}
 h2{font-size:23px;margin:42px 0 14px;line-height:1.45;padding-bottom:9px;border-bottom:3px solid var(--yel)}
 h2 .sub{display:block;font-size:14px;color:var(--gray);font-weight:700;margin-top:2px}
+/* section category headings (v4.7: same form as the Tokyo page — yellow chip + white bar) */
+.sechead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:42px 0 12px;padding:8px 13px;background:#fff;border:2.5px solid var(--ink);border-radius:12px;box-shadow:var(--shs)}
+.sechead .gk{background:var(--yel);border-radius:6px;padding:2px 9px;font-size:13.5px;font-weight:900;white-space:nowrap}
+.sechead h2{margin:0;padding:0;border-bottom:none;font-size:21px;line-height:1.4}
+.slead{font-size:14px;color:var(--gray);font-weight:700;margin:0 0 12px;line-height:1.65}
 .core{font-size:17.5px;font-weight:900;line-height:1.65;margin:6px 0 4px}
 .core b{background:var(--yel);padding:0 5px;border-radius:3px}
 .cast{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
@@ -100,17 +105,20 @@ footer.site ul{list-style:none;padding:0;margin:0}
 <div class="c"><div class="n">500円〜</div><div class="l">有人窓口（1個）</div></div>
 </div>
 
-<h2>駅から探す<span class="sub">いる駅のページへ進んでください</span></h2>
+<div class="sechead"><span class="gk">駅</span><h2>駅から探す</h2></div>
+<p class="slead">いる駅のページへ進んでください</p>
 <a class="station" href="tokyo/"><img src="img/top-tokyo-plaza.jpg" alt="東京駅丸の内駅前広場" width="1280" height="960" loading="lazy"><span class="tx"><b>東京駅</b><span class="d">新幹線の改札前にも預け先あり／ロッカー300円〜／有人窓口 1個500円〜／コインロッカー100か所以上／予約できるロッカーあり</span><span class="go">東京駅の預け先を見る</span></span></a>
 
-<h2>往復の流れ<span class="sub">行きも帰りも、駅が起点です</span></h2>
+<div class="sechead"><span class="gk">流れ</span><h2>往復の流れ</h2></div>
+<p class="slead">行きも帰りも、駅が起点です</p>
 <div class="steps">
 <div class="step"><img class="ph" src="img/spot3-shinkansen-south-gate.jpg" alt="新幹線の改札" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">1</span><b>着いたら、預ける</b><p>新幹線を降りたら、その駅で預けます。改札の内側にも預け先があります。</p></div></div>
 <div class="step"><img class="ph" src="img/top-tokyo-plaza.jpg" alt="東京駅丸の内駅前広場" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">2</span><b>手ぶらで動く</b><p>観光も買い物も身軽に。帰りの日は、チェックアウト後に預けて最後まで楽しめます。</p></div></div>
 <div class="step"><img class="ph" src="img/spot2-gransta-north-gate.jpg" alt="駅の改札" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">3</span><b>戻って受け取って、帰る</b><p>預けた駅に戻って受け取ったら、そのまま電車へ。受け取り方も各駅のページで案内します。</p></div></div>
 </div>
 
-<h2>預け方の種類<span class="sub">駅のページで、場所と料金を比べられます</span></h2>
+<div class="sechead"><span class="gk">種類</span><h2>預け方の種類</h2></div>
+<p class="slead">駅のページで、場所と料金を比べられます</p>
 <div class="ways">
 <div class="way"><h3>有人窓口・クローク</h3><p>人が受け付ける預かり所。大きな荷物や、数日にわたる預かりに向きます。東京駅では1個500円から、最長30日。</p></div>
 <div class="way"><h3>コインロッカー</h3><p>駅の各所にある定番。サイズと台数は駅で大きく違います。大きいサイズは先に埋まるので、駅のページで台数を先に確認を。</p></div>
@@ -119,7 +127,8 @@ footer.site ul{list-style:none;padding:0;margin:0}
 </div>
 <span class="soon" data-slot="bounce-top" aria-disabled="true">Bounceで予約する（準備中）</span>
 
-<h2>旅の前に：スーツケースを見直す<span class="sub">駅のサイズ区分に合うものを（楽天市場）</span></h2>
+<div class="sechead"><span class="gk">スーツケース</span><h2>旅の前に：スーツケースを見直す</h2></div>
+<p class="slead">駅のサイズ区分に合うものを（楽天市場）</p>
 <div class="prod">
 <a class="aff" data-label="C.jutro スーツケース（トップ）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeee8e1.69a2c878.5aeee8e2.de62aaf7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/euphoric/cabinet/12864130/18.jpg" alt="C.jutroのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>C.jutro スーツケース</b><span class="pr">12,990円〜</span><span class="why">コインロッカーに入るサイズ感の目安に</span></span></a>
 <a class="aff" data-label="innovator 38L（トップ）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeef08f.e8c2fc05.5aeef090.a8857915/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgalleria%2Finn00029%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/galleria/202609_7/inn00029.jpg?_ex=240x240" alt="innovatorのスーツケース38L" width="400" height="400" loading="lazy"><span class="cap"><b>innovator スーツケース 38L</b><span class="pr">23,980円</span><span class="why">機内持ち込みサイズで、窓口のSサイズ・ロッカーにも</span></span></a>

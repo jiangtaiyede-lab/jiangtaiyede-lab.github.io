@@ -24,6 +24,14 @@ h1{font-size:clamp(26px,6.4vw,40px);line-height:1.32;margin:2px 0 4px;font-weigh
 h2{font-size:23px;margin:44px 0 14px;line-height:1.45;padding-bottom:9px;border-bottom:3px solid var(--yel)}
 h2 .sub{display:block;font-size:14px;color:var(--gray);font-weight:700;margin-top:2px}
 h3{font-size:17px;margin:20px 0 8px}
+/* section category headings (v4.7: same form as .kgroup — yellow chip + white bar) */
+.sechead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:44px 0 12px;padding:8px 13px;background:#fff;border:2.5px solid var(--ink);border-radius:12px;box-shadow:var(--shs)}
+.sechead .gk{background:var(--yel);border-radius:6px;padding:2px 9px;font-size:13.5px;font-weight:900;white-space:nowrap}
+.sechead h2{margin:0;padding:0;border-bottom:none;font-size:21px;line-height:1.4}
+.slead{font-size:14px;color:var(--gray);font-weight:700;margin:0 0 12px;line-height:1.65}
+.ghead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:24px 0 0;padding:7px 12px;background:#fff;border:2.5px solid var(--ink);border-radius:12px;font-weight:900;font-size:16.5px;line-height:1.4}
+.ghead .gk{background:var(--yel);border-radius:6px;padding:2px 9px;font-size:13.5px;font-weight:900;white-space:nowrap}
+.book .bh .gk{display:inline-block;background:var(--yel);border-radius:6px;padding:2px 9px;font-size:13.5px;font-weight:900;margin-right:10px}
 .core{font-size:15.5px;font-weight:900;line-height:1.58;margin:3px 0 1px}
 .core b{background:var(--yel);padding:0 5px;border-radius:3px}
 .hero{margin:3px 0 6px}
@@ -308,7 +316,8 @@ html{scroll-behavior:smooth}
 <a class="sub2" href="#g-inside">改札内のほかの預け先（④②⑤⑦）を見る →</a>
 </section>
 
-<h2>今どこにいますか？<span class="sub">いる場所から、いちばん近い預け先へ（近い順）</span></h2>
+<div class="sechead"><span class="gk">現在地</span><h2>今どこにいますか？</h2></div>
+<p class="slead">いる場所から、いちばん近い預け先へ（近い順）</p>
 <div class="place">
 <a class="main" href="#route-main"><img src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="tag">出発点</span><b>新幹線で着いたところ</b><span class="d">改札の目の前に、すぐ預けられる場所があります</span></span></a>
 <a href="#g-gransta"><img src="../img/spot2-gransta-north-gate.jpg" alt="グランスタ地下北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><b>地下・グランスタにいる</b><span class="d">改札内の窓口とクローク、駅でいちばん多いロッカー</span></span></a>
@@ -317,7 +326,7 @@ html{scroll-behavior:smooth}
 </div>
 
 <div class="book" id="booking">
-<div class="bh">ネットで予約できる預け先<small>着く前に予約しておけば、満杯で困りません。手順と締切まで、この中で完結します</small></div>
+<div class="bh"><span class="gk">予約</span>ネットで予約できる預け先<small>着く前に予約しておけば、満杯で困りません。手順と締切まで、この中で完結します</small></div>
 <div class="safe">
 <span>予約は1か月前からOK</span>
 <span>当日配送は 11:00預入 → 18:00到着</span>
@@ -368,9 +377,10 @@ html{scroll-behavior:smooth}
 </div>
 <p class="updated">最終確認日：2026年12月15日（料金・受付時間は各事業者の公式情報で確認）</p>
 
-<h2 id="spots">東京駅の預け先 10か所<span class="sub">近い順に並べています。行きも帰りも、必ず通る場所にあります</span></h2>
+<div class="sechead"><span class="gk">預け先</span><h2 id="spots">東京駅の預け先 10か所</h2></div>
+<p class="slead">近い順に並べています。行きも帰りも、必ず通る場所にあります</p>
 
-<h3 id="g-inside">新幹線で着いたら、そのまま預けられる場所（改札の中）</h3>
+<h3 class="ghead" id="g-inside"><span class="gk">改札内</span>新幹線で着いたら、そのまま預けられる場所（改札の中）</h3>
 <div class="gtags"><span>種別：有人窓口</span><span>改札内・1F</span></div>
 <div class="cast sm">
 <img src="../img/avatar-morita.png" alt="森田">
@@ -423,7 +433,7 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<h3 id="g-gransta">グランスタ地下（B1・改札の中）</h3>
+<h3 class="ghead" id="g-gransta"><span class="gk">改札内</span>グランスタ地下（B1・改札の中）</h3>
 <div class="gtags"><span>種別：有人窓口・クローク・ロッカー</span><span>改札内・B1</span></div>
 <div class="cast sm">
 <img src="../img/avatar-morita.png" alt="森田">
@@ -493,7 +503,7 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<h3 id="g-yaesu">八重洲側のカウンター（改札の外）</h3>
+<h3 class="ghead" id="g-yaesu"><span class="gk">改札外</span>八重洲側のカウンター（改札の外）</h3>
 <div class="gtags"><span>種別：有人窓口・配送</span><span>改札外</span></div>
 <div class="cast sm">
 <img src="../img/avatar-morita.png" alt="森田">
@@ -556,7 +566,7 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<h3 id="g-marunouchi">丸の内側のロッカーとカウンター（改札の外）</h3>
+<h3 class="ghead" id="g-marunouchi"><span class="gk">改札外</span>丸の内側のロッカーとカウンター（改札の外）</h3>
 <div class="gtags"><span>種別：予約ロッカー・配送</span><span>改札外</span></div>
 <div class="cast sm">
 <img src="../img/avatar-morita.png" alt="森田">
@@ -608,7 +618,8 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<h2>人気の預かりエリア<span class="sub">迷ったら、この4つのエリアから探してください</span></h2>
+<div class="sechead"><span class="gk">エリア</span><h2>人気の預かりエリア</h2></div>
+<p class="slead">迷ったら、この4つのエリアから探してください</p>
 <div class="chips">
 <a href="#g-inside">新幹線の改札まわり</a>
 <a href="#g-gransta">グランスタ地下</a>
@@ -616,28 +627,32 @@ html{scroll-behavior:smooth}
 <a href="#g-marunouchi">丸の内</a>
 </div>
 
-<h2>このページの案内<span class="sub">東京駅の荷物は、東京駅に置くのがいちばん自然です</span></h2>
+<div class="sechead"><span class="gk">案内</span><h2>このページの案内</h2></div>
+<p class="slead">東京駅の荷物は、東京駅に置くのがいちばん自然です</p>
 <div class="feat">
 <div class="f"><div class="fh"><img src="../img/avatar-morita.png" alt="森田"><h3>行きも帰りも、東京駅が起点</h3></div><p>着くのも、帰るのも東京駅。荷物をここに置けば、行きはそのまま身軽に、帰りは受け取ってそのまま新幹線に乗れます。途中で荷物を取りに戻る寄り道は、いりません。</p></div>
 <div class="f"><div class="fh"><img src="../img/avatar-takahashi.png" alt="高橋"><h3>料金とサイズが、先に分かります</h3></div><p>有人窓口は3辺合計のサイズで S500円・M1,000円・L2,000円。ロッカーの目安と台数も、このページで先に確認できます。駅に着いてから迷いません。</p></div>
 <div class="f"><div class="fh"><img src="../img/avatar-morita.png" alt="森田"><h3>満杯でも、次の一手があります</h3></div><p>ロッカーが満杯でも、有人窓口は別系統です。予約できるロッカーや、駅周辺のお店に預ける方法、荷物を宿へ送る方法まで、順番に案内します。</p></div>
 </div>
 
-<h2>使い方：行き（新幹線で着いた日）<span class="sub">着いたら預けて、手ぶらで出かける</span></h2>
+<div class="sechead"><span class="gk">使い方</span><h2>使い方：行き（新幹線で着いた日）</h2></div>
+<p class="slead">着いたら預けて、手ぶらで出かける</p>
 <div class="steps">
 <div class="step"><img class="ph" src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">1</span><b>新幹線で東京駅に着く</b><p>降りたら、まず荷物の置き場所を決めます。改札の内側にも預け先があります。</p><div class="who"><img src="../img/avatar-morita.png" alt="森田"><span>森田：南のりかえ口なら、改札の目の前に預かり所があります</span></div></div></div>
 <div class="step"><img class="ph" src="../img/spot8-ichibangai-baggage.jpg" alt="手荷物預かり処の店舗" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">2</span><b>近くの預け先に預ける</b><p>有人窓口・クローク・ロッカーから、いる場所にいちばん近い場所へ。料金はサイズで決まります。</p><div class="who"><img src="../img/avatar-morita.png" alt="森田"><span>森田：窓口は1個500円から。大きい荷物もLサイズで預かります</span></div></div></div>
 <div class="step"><img class="ph" src="../img/top-tokyo-plaza.jpg" alt="東京駅丸の内駅前広場" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">3</span><b>手ぶらで出かける</b><p>観光も、仕事も、買い物も身軽に。荷物は東京駅に置いたままです。</p><div class="who"><img src="../img/avatar-takahashi.png" alt="高橋"><span>高橋：帰りも東京駅に戻るから、受け取りはそのついでです</span></div></div></div>
 </div>
 
-<h2>使い方：帰り（チェックアウトした日）<span class="sub">預けて、最後まで楽しんで、受け取って帰る</span></h2>
+<div class="sechead"><span class="gk">使い方</span><h2>使い方：帰り（チェックアウトした日）</h2></div>
+<p class="slead">預けて、最後まで楽しんで、受け取って帰る</p>
 <div class="steps">
 <div class="step"><img class="ph" src="../img/spot9-grantokyo-north.jpg" alt="大丸東京店が入るビル" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">1</span><b>チェックアウト後に預ける</b><p>ホテルを出たら東京駅へ。改札の外のカウンターにも預けられます（大丸東京店のヤマト運輸は1個700円・現金のみ）。</p><div class="who"><img src="../img/avatar-morita.png" alt="森田"><span>森田：帰りの預け先は、来た方向に近い窓口で大丈夫です</span></div></div></div>
 <div class="step"><img class="ph" src="../img/step-ichibangai.jpg" alt="東京駅一番街の入口看板" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">2</span><b>最後の観光・買い物を楽しむ</b><p>手ぶらで、残りの時間を満喫。おみやげが増えても、駅の窓口でまとめて送れます。</p><div class="who"><img src="../img/avatar-takahashi.png" alt="高橋"><span>高橋：受け取りの受付時間を、先に確認しておきましょう</span></div></div></div>
 <div class="step"><img class="ph" src="../img/spot2-gransta-north-gate.jpg" alt="グランスタ地下北口の改札" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">3</span><b>東京駅に戻って受け取る</b><p>預けた場所で受け取ったら、そのまま新幹線の改札へ。詳しい順番は、下の「帰りの受け取りガイド」にあります。</p><div class="who"><img src="../img/avatar-morita.png" alt="森田"><span>森田：受け取りは、預けた場所に戻るだけです</span></div></div></div>
 </div>
 
-<h2>東京駅に預ける、4つの安心<span class="sub">始まりと終わりが同じ駅だから、迷いません</span></h2>
+<div class="sechead"><span class="gk">安心</span><h2>東京駅に預ける、4つの安心</h2></div>
+<p class="slead">始まりと終わりが同じ駅だから、迷いません</p>
 <div class="feat">
 <div class="f"><div class="fh"><img src="../img/avatar-morita.png" alt="森田"><h3>最長30日、預かれる</h3></div><p>JR東日本物流の有人窓口は最長30日まで。出張や長期の旅でも、そのまま預けて帰れます。</p></div>
 <div class="f"><div class="fh"><img src="../img/avatar-morita.png" alt="森田"><h3>大きな荷物もOK</h3></div><p>3辺合計200cmを超える荷物も、窓口のLサイズ（2,000円）で受け付けます。ロッカーに入らない荷物は窓口へ。</p></div>
@@ -645,7 +660,8 @@ html{scroll-behavior:smooth}
 <div class="f"><div class="fh"><img src="../img/avatar-takahashi.png" alt="高橋"><h3>受け取りは、帰りのついで</h3></div><p>預けた場所は、帰りの新幹線の通り道。受け取りのために遠回りする必要がありません。</p></div>
 </div>
 
-<h2 id="plans">料金プラン<span class="sub">サイズの測り方まで、公式の数字で案内します</span></h2>
+<div class="sechead"><span class="gk">料金</span><h2 id="plans">料金プラン</h2></div>
+<p class="slead">サイズの測り方まで、公式の数字で案内します</p>
 
 <div class="plan">
 <h3>有人窓口・クローク（JR東日本物流）</h3>
@@ -699,7 +715,8 @@ html{scroll-behavior:smooth}
 <div class="bub"><b class="nm">森田</b>：サイズで迷ったら、窓口で測ってもらうのが確実です。3辺の合計が200cmを超えても、窓口ならLサイズで預かります。</div>
 </div>
 
-<h2 id="pickup">帰りの受け取りガイド<span class="sub">東京駅に戻って、受け取って、そのまま新幹線へ</span></h2>
+<div class="sechead"><span class="gk">受け取り</span><h2 id="pickup">帰りの受け取りガイド</h2></div>
+<p class="slead">東京駅に戻って、受け取って、そのまま新幹線へ</p>
 <div class="pickup">
 <h3>受け取りの順番</h3>
 <ol>
@@ -713,7 +730,8 @@ html{scroll-behavior:smooth}
 <div class="cast sm"><img src="../img/avatar-takahashi.png" alt="高橋"><div class="bub"><b class="nm">高橋（編集長）</b>：帰りの新幹線が遅い時間なら、受付が遅くまで開いている場所（①は店舗23:15まで・⑧は21:00まで）を選ぶと安心です。</div></div>
 </div>
 
-<h2>預ける前に、森田さんに聞く<span class="sub">よくある迷いを、先にほどきます</span></h2>
+<div class="sechead"><span class="gk">相談</span><h2>預ける前に、森田さんに聞く</h2></div>
+<p class="slead">よくある迷いを、先にほどきます</p>
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-takahashi.png" alt="高橋"><span class="nm">高橋</span><span class="role">編集長</span></div><p>森田さん、初めて東京駅で預ける人に、まず何を伝えますか？</p></div>
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-morita.png" alt="森田"><span class="nm">森田</span><span class="role">荷物預かりアドバイザー</span></div><p>「行きも帰りも東京駅を通るなら、荷物は東京駅に置くのが自然」ということです。新幹線南のりかえ口なら改札の目の前に預かり所があるので、着いてすぐ預けられます。</p></div>
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-takahashi.png" alt="高橋"><span class="nm">高橋</span><span class="role">編集長</span></div><p>料金の目安は？</p></div>
@@ -723,7 +741,7 @@ html{scroll-behavior:smooth}
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-takahashi.png" alt="高橋"><span class="nm">高橋</span><span class="role">編集長</span></div><p>帰りの受け取りで、気をつけることは？</p></div>
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-morita.png" alt="森田"><span class="nm">森田</span><span class="role">荷物預かりアドバイザー</span></div><p>受付の終わる時間です。八重洲南口は20:00、グランスタのクロークは20:30まで。遅い新幹線の日は、上の「帰りの受け取りガイド」で先に確認してください。</p></div>
 
-<h2 id="faq">よくある質問</h2>
+<div class="sechead"><span class="gk">質問</span><h2 id="faq">よくある質問</h2></div>
 <dl class="faq">
 <dt>Q. 大きなスーツケースでも預けられますか？</dt>
 <dd>預けられます。JR東日本物流の有人窓口では、3辺合計200cmを超える荷物もLサイズ（1個2,000円）で受け付けます。グランスタ内クロークは3辺合計250cm未満・長さ2mまで・30kg未満が条件です。</dd>
@@ -743,7 +761,7 @@ html{scroll-behavior:smooth}
 <dd>グランスタ内クロークは宅配（冷蔵・冷凍含む）に対応し、佐川急便のサービスセンターとヤマト運輸の大丸東京店サービスコーナーも冷蔵・冷凍の宅配便を取り扱います。預かり自体の可否は各窓口でご確認ください。</dd>
 </dl>
 
-<h2>東京駅の荷物預かりについて</h2>
+<div class="sechead"><span class="gk">解説</span><h2>東京駅の荷物預かりについて</h2></div>
 <p>東京駅の荷物預かりは、JR東日本物流の有人窓口・クローク、コインロッカー、予約できるロッカー（マルチエキューブ）、配送事業者のカウンターで構成されています。新幹線の改札の内側にも外側にも預け先があるため、着いたその場で預けて、帰りは同じ駅で受け取る往復の使い方ができます。旅の始まりと終わりが同じ駅だからこそ、荷物の置き場所も同じ駅にそろえるのが自然です。</p>
 <div class="notebox">
 <b>預ける前の注意点（森田）</b>
@@ -755,7 +773,8 @@ html{scroll-behavior:smooth}
 </ul>
 </div>
 
-<h2>サイズで迷ったら：スーツケースを見直す<span class="sub">ロッカーと窓口のサイズ区分に合うものを（楽天市場）</span></h2>
+<div class="sechead"><span class="gk">スーツケース</span><h2>サイズで迷ったら：スーツケースを見直す</h2></div>
+<p class="slead">ロッカーと窓口のサイズ区分に合うものを（楽天市場）</p>
 <div class="prod">
 <a class="aff" data-label="C.jutro スーツケース（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeee8e1.69a2c878.5aeee8e2.de62aaf7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/euphoric/cabinet/12864130/18.jpg" alt="C.jutroのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>C.jutro スーツケース</b><span class="pr">12,990円〜</span><span class="why">コインロッカーに入るサイズ感の目安に</span></span></a>
 <a class="aff" data-label="Libetee スーツケース（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeeeb35.78dd5e52.5aeeeb36.72e5ff6c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibetee%2Fsuitcase01%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/libetee/cabinet/12877121/12977054/imgrc0105049318.jpg" alt="Libeteeのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>Libetee スーツケース</b><span class="pr">29,800円〜</span><span class="why">窓口のMサイズ（3辺合計200cmまで）に収まる旅の相棒に</span></span></a>
@@ -769,7 +788,8 @@ html{scroll-behavior:smooth}
 <span class="soon" data-slot="bounce-cta" aria-disabled="true"><img class="slogo wide" src="../img/logo-bounce.svg" alt="Bounce ロゴ" width="108" height="24" style="vertical-align:-4px"> Bounceで予約する（準備中）</span>
 </div>
 
-<h2>ほかの駅を探す<span class="sub">駅の荷物預かりデータベース</span></h2>
+<div class="sechead"><span class="gk">ほかの駅</span><h2>ほかの駅を探す</h2></div>
+<p class="slead">駅の荷物預かりデータベース</p>
 <div class="chips">
 <a href="../">駅一覧へ戻る</a>
 </div>
