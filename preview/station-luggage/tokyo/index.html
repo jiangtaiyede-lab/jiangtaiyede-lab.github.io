@@ -7,70 +7,106 @@
 <title>東京駅の荷物預かり｜新幹線で着いたら、まず預ける。料金・場所・予約を案内</title>
 <meta name="description" content="旅の始まりも終わりも東京駅。だから荷物はここに置くのが自然で安心です。新幹線の改札からいちばん近い預け先、有人窓口・クローク・コインロッカー・配送カウンターの場所と料金、予約できる預け先、帰りの受け取り方まで案内します。">
 <style>
-:root{--acc:#0b6fa4;--ink:#1f2a33;--gray:#5f6b76;--line:#dde3e8;--bg:#f5f7f9;--soonbg:#eceff2}
+:root{--yel:#ffcc00;--blk:#111111;--ink:#111111;--gray:#555555;--line:#d8d8d8;--bg:#f4f4f4;--soonbg:#ececec}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.75;font-size:15.5px}
-a{color:var(--acc)}
+figure{margin:0}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.75;font-size:15.5px}
+a{color:var(--ink)}
 img{max-width:100%}
-header.site{background:#fff;border-bottom:3px solid var(--acc)}
+header.site{background:#fff;border-bottom:4px solid var(--blk)}
 header.site .in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .logo{color:var(--ink);text-decoration:none;font-weight:900;font-size:18px;padding:10px 0}
-.logo span{color:var(--acc)}
-nav.g{display:flex;flex-wrap:wrap;gap:2px 4px}
-nav.g a{color:var(--ink);text-decoration:none;font-size:14px;padding:12px 10px;display:inline-block;min-height:44px}
+.logo span{background:var(--yel);padding:1px 6px;border-radius:4px}
 main{max-width:1080px;margin:0 auto;padding:14px 16px 40px}
 .crumb{font-size:13px;color:var(--gray);margin:2px 0 8px}
 .crumb a{color:var(--gray);padding:11px 2px;display:inline-block}
 h1{font-size:clamp(28px,6.4vw,40px);line-height:1.35;margin:4px 0 8px;font-weight:900}
-h2{font-size:22px;margin:40px 0 12px;line-height:1.45;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:22px;margin:40px 0 12px;line-height:1.45;padding-bottom:8px;border-bottom:3px solid var(--blk)}
 h2 .sub{display:block;font-size:14px;color:var(--gray);font-weight:700;margin-top:2px}
 h3{font-size:17px;margin:20px 0 8px}
 .core{font-size:17.5px;font-weight:900;line-height:1.65;margin:6px 0 4px}
-.core b{color:var(--acc)}
+.core b{background:var(--yel);padding:0 5px;border-radius:3px}
 .hero{margin:6px 0 10px}
-.hero img{width:100%;height:auto;display:block;border-radius:14px}
+.hero img{width:100%;height:min(36vw,230px);object-fit:cover;display:block;border-radius:10px}
 .hero figcaption{font-size:12.5px;color:var(--gray);margin-top:5px;line-height:1.6}
 .updated{font-size:12.5px;color:var(--gray);margin:4px 0 0}
 /* cast */
 .cast{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
 .cast img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:var(--bg)}
 .cast .bub{background:var(--bg);border-radius:12px;padding:9px 13px;font-size:14.5px;line-height:1.65;flex:1}
-.cast .bub b.nm{color:var(--acc)}
+.cast .bub b.nm{color:var(--ink)}
 .cast.sm img{width:40px;height:40px}
 .cast.sm .bub{font-size:13.5px;padding:7px 11px}
-/* booking block (specimen form seat) */
-.book{border:2px solid var(--acc);border-radius:14px;margin:14px 0 6px;overflow:hidden}
-.book .bh{background:var(--acc);color:#fff;padding:10px 16px;font-weight:900;font-size:17px}
-.book .bh small{display:block;font-weight:700;font-size:13px;opacity:.92}
-.brow{display:flex;gap:12px;align-items:center;padding:13px 16px;border-top:1px solid var(--line);flex-wrap:wrap}
-.brow:first-of-type{border-top:none}
-.brow .inf{flex:1;min-width:210px}
-.brow .nm{font-weight:900;font-size:16.5px}
-.brow .pr{font-size:23px;font-weight:900;color:var(--acc);line-height:1.3}
+.castduo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.castduo .cast{margin:0}
+@media (max-width:640px){.castduo{grid-template-columns:1fr}}
+/* numbers line (1-B) */
+.nums{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.nums .c{flex:1;min-width:100px;border:2.5px solid var(--blk);border-radius:12px;padding:10px 8px;text-align:center;background:#fff}
+.nums .n{font-size:32px;font-weight:900;color:var(--ink);line-height:1.15}
+.nums .n .hl{background:var(--yel);padding:0 7px;border-radius:4px}
+.nums .l{font-size:13px;font-weight:700;color:var(--ink)}
+/* conclusion box (1-A) */
+.kbox{background:var(--blk);border-radius:14px;margin:16px 0 6px;overflow:hidden}
+.kbox .kh{color:#fff;font-weight:900;font-size:17px;padding:13px 16px 5px}
+.kbox .kh small{display:block;color:var(--yel);font-size:13px;font-weight:900}
+.krow{display:flex;align-items:center;gap:11px;padding:13px 16px;color:#fff;text-decoration:none;min-height:54px;border-top:1px solid #3a3a3a}
+.krow .sit{font-weight:900;font-size:16px}
+.krow .arr{color:var(--yel);font-size:27px;font-weight:900;line-height:1}
+.krow .dst{color:var(--yel);font-weight:900;font-size:16.5px}
+.krow .gate{margin-left:auto;border:1.5px solid #fff;border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:900;white-space:nowrap;color:#fff}
+/* main route (yellow goal panel) */
+.route{background:var(--yel);border:3px solid var(--blk);border-radius:14px;padding:16px;margin:16px 0 6px}
+.route .tag{display:inline-block;background:var(--blk);color:var(--yel);font-weight:900;font-size:13.5px;border-radius:6px;padding:3px 11px}
+.route .big{font-size:21px;font-weight:900;line-height:1.5;margin:9px 0 4px}
+.route .big .gatechip{background:var(--blk);color:#fff;border-radius:8px;padding:2px 10px;white-space:nowrap}
+.route .big .arr{font-size:30px;vertical-align:-4px}
+.route p{margin:5px 0;font-size:15px;font-weight:700}
+.route figure{margin:10px 0}
+.route figure img{width:100%;height:auto;display:block;border-radius:10px;border:2px solid var(--blk)}
+.route figcaption{font-size:13.5px;font-weight:700;line-height:1.6;margin-top:6px}
+.route .pfrag{background:#fff}
+.rbtn{display:block;background:var(--blk);color:#fff;text-align:center;padding:14px 18px;border-radius:10px;font-weight:900;text-decoration:none;font-size:16px;min-height:52px;margin-top:10px}
+.route .sub2{display:block;text-align:center;font-weight:900;font-size:14.5px;padding:11px 4px;min-height:44px;color:var(--ink)}
+.route svg{width:100%;height:auto;display:block;background:#fff;border:2px solid var(--blk);border-radius:10px;margin:10px 0}
+/* booking block */
+.book{border:3px solid var(--blk);border-radius:14px;margin:16px 0 6px;overflow:hidden}
+.book .bh{background:var(--blk);color:#fff;padding:11px 16px;font-weight:900;font-size:17.5px}
+.book .bh small{display:block;font-weight:700;font-size:13px;color:var(--yel)}
+.safe{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px 2px}
+.safe span{border:2px solid var(--blk);border-radius:8px;padding:7px 11px;font-size:14px;font-weight:900;background:#fff}
+.safe span::before{content:"✓ ";color:var(--ink)}
+.brow{padding:14px 16px 16px;border-top:1px solid var(--line)}
+.brow .nm{font-weight:900;font-size:16.5px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.slogo{height:34px;width:auto;vertical-align:middle}
+.slogo.tall{height:42px}
+.slogo.wide{height:27px}
+.brow .pr{font-size:23px;font-weight:900;color:var(--ink);line-height:1.35;margin-top:4px}
 .brow .pr small{font-size:13px;color:var(--gray);font-weight:700}
 .brow .ds{font-size:13.5px;color:var(--gray);line-height:1.55}
-.bbtn{display:block;background:var(--acc);color:#fff;text-align:center;padding:13px 18px;border-radius:10px;font-weight:900;text-decoration:none;font-size:15.5px;min-height:48px;min-width:180px}
-.soon{display:block;text-align:center;background:var(--soonbg);color:var(--gray);border:2px dashed #aeb9c2;border-radius:10px;padding:13px 18px;font-weight:900;font-size:15.5px;min-height:48px;min-width:180px}
-/* counts */
-.counts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
-.counts .c{flex:1;min-width:100px;border:1px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center;background:#fff}
-.counts .n{font-size:30px;font-weight:900;color:var(--acc);line-height:1.15}
-.counts .l{font-size:13px;font-weight:700;color:var(--ink)}
+.bstep{list-style:none;counter-reset:bs;margin:10px 0 4px;padding:0}
+.bstep li{counter-increment:bs;margin:7px 0;padding-left:40px;position:relative;font-size:14.5px;line-height:1.6}
+.bstep li::before{content:counter(bs);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--blk);color:#fff;font-weight:900;text-align:center;line-height:28px;font-size:15px}
+.dline{background:var(--bg);border-left:7px solid var(--yel);padding:9px 12px;font-size:14px;font-weight:700;line-height:1.65;margin:9px 0}
+.bbtn{display:block;background:var(--blk);color:#fff;text-align:center;padding:13px 18px;border-radius:10px;font-weight:900;text-decoration:none;font-size:15.5px;min-height:50px;margin-top:10px}
+.soon{display:block;text-align:center;background:var(--soonbg);color:var(--gray);border:2px dashed #a8a8a8;border-radius:10px;padding:13px 18px;font-weight:900;font-size:15.5px;min-height:50px;margin-top:10px}
 /* place picker */
 .place{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:12px 0 4px}
 .place a{display:block;border:2px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff}
-.place a.main{border-color:var(--acc)}
+.place a.main{border:3px solid var(--blk)}
 .place img{width:100%;height:104px;object-fit:cover;display:block}
 .place .tx{display:block;padding:10px 14px 12px}
 .place b{display:block;font-size:16.5px;line-height:1.45}
 .place .d{font-size:13px;color:var(--gray)}
-.place .tag{display:inline-block;background:var(--acc);color:#fff;font-size:12px;font-weight:900;border-radius:5px;padding:2px 8px;margin-bottom:4px}
+.place .tag{display:inline-block;background:var(--yel);color:#000;border:1.5px solid #000;font-size:12px;font-weight:900;border-radius:5px;padding:2px 8px;margin-bottom:4px}
 /* area maps */
 .areamap{margin:12px 0}
-.areamap svg{width:100%;height:auto;border:1.5px solid var(--line);border-radius:12px;background:#fbfcfd;display:block}
+.areamap svg{width:100%;height:auto;border:2px solid var(--blk);border-radius:12px;background:#fff;display:block}
 .areamap figcaption{font-size:12.5px;color:var(--gray);margin-top:5px;line-height:1.6}
-/* spot cards (uniform fragment form) */
-.spot{border:1.5px solid var(--line);border-radius:14px;margin:16px 0;background:#fff;overflow:hidden}
+.gtags{display:flex;gap:7px;flex-wrap:wrap;margin:6px 0 2px}
+.gtags span{font-size:12.5px;font-weight:900;border:2px solid var(--blk);border-radius:6px;padding:3px 9px;background:#fff}
+/* spot cards (uniform fragment form, 3-B) */
+.spot{border:2px solid var(--line);border-radius:14px;margin:16px 0;background:#fff;overflow:hidden}
 .spot .ph{position:relative}
 .spot .ph img{width:100%;height:auto;display:block}
 .spot .ph figcaption{font-size:12px;color:var(--gray);padding:6px 14px 0;line-height:1.55}
@@ -80,51 +116,55 @@ h3{font-size:17px;margin:20px 0 8px}
 .spot .bd{padding:6px 16px 16px}
 .spot .hd{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:8px 0 2px}
 .spot .hd h3{margin:0;font-size:19px}
-.num{display:inline-flex;align-items:center;justify-content:center;background:var(--acc);color:#fff;font-weight:900;border-radius:50%;width:32px;height:32px;font-size:16px;flex:0 0 auto}
-.bdg{font-size:12px;font-weight:900;border-radius:6px;padding:3px 9px;background:var(--bg);color:var(--gray);border:1px solid var(--line)}
-.spot .dir{font-size:16px;font-weight:900;margin:2px 0 6px}
+.num{display:inline-flex;align-items:center;justify-content:center;background:var(--yel);color:#000;border:2.5px solid #000;font-weight:900;border-radius:50%;width:34px;height:34px;font-size:17px;flex:0 0 auto}
+.st{font-size:12.5px;font-weight:900;border-radius:6px;padding:4px 10px;border:2px solid #000}
+.st-book{background:var(--yel);color:#000}
+.st-walk{background:#fff;color:#000}
+.st-self{background:#000;color:#fff}
+.spot .dir{font-size:16.5px;font-weight:900;margin:3px 0 6px}
+.pfrag{border:2.5px solid var(--blk);border-radius:10px;padding:9px 12px;font-size:16px;font-weight:900;line-height:1.65;margin:8px 0;background:#fff}
+.pfrag .sm{font-size:13px;color:var(--gray);font-weight:700}
 .frag{display:flex;gap:8px;flex-wrap:wrap;margin:7px 0}
 .frag span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 11px;font-size:14px;font-weight:700}
-.frag span b{color:var(--acc);font-size:16.5px}
 .spot .src{font-size:12.5px;color:var(--gray);margin:6px 0 0}
-.maplink{display:inline-block;margin-top:8px;font-weight:900;font-size:14.5px;padding:10px 4px;min-height:44px}
 /* chips */
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.chips a{border:1.5px solid var(--acc);color:var(--acc);border-radius:999px;padding:11px 18px;font-weight:900;text-decoration:none;font-size:15px;min-height:44px;display:inline-block;background:#fff}
+.chips a{border:2px solid var(--blk);color:var(--ink);border-radius:999px;padding:11px 18px;font-weight:900;text-decoration:none;font-size:15px;min-height:44px;display:inline-block;background:#fff}
 /* intro / features */
 .feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:12px 0}
-.feat .f{border:1.5px solid var(--line);border-radius:14px;padding:16px;background:#fff}
+.feat .f{border:2px solid var(--line);border-radius:14px;padding:16px;background:#fff}
 .feat .f .fh{display:flex;gap:10px;align-items:center;margin-bottom:6px}
 .feat .f img{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--bg)}
 .feat .f h3{margin:0;font-size:16.5px}
 .feat .f p{margin:4px 0 0;font-size:14.5px;line-height:1.65}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}
-.step{border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.step{border:2px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
 .step img.ph{width:100%;height:130px;object-fit:cover;display:block}
 .step .tx{padding:12px 14px 14px}
-.step .sn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font-weight:900;font-size:15px;margin-bottom:6px}
+.step .sn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--blk);color:#fff;font-weight:900;font-size:15px;margin-bottom:6px}
 .step b{display:block;font-size:16.5px;line-height:1.45;margin-bottom:3px}
 .step p{margin:0;font-size:14px;color:var(--ink);line-height:1.6}
 .step .who{display:flex;gap:8px;align-items:center;margin-top:9px}
 .step .who img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:var(--bg)}
 .step .who span{font-size:13px;color:var(--gray);line-height:1.5}
 /* plans */
-.plan{border:1.5px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;background:#fff}
-.plan h3{margin:0 0 4px;font-size:18px}
+.plan{border:2px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;background:#fff}
+.plan h3{margin:0 0 4px;font-size:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .plan .lead{font-size:14px;color:var(--gray);margin:0 0 8px}
 .prow{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);flex-wrap:wrap}
 .prow .sz{font-weight:900;font-size:15.5px;min-width:118px}
 .prow .df{font-size:13.5px;color:var(--gray);flex:1;min-width:170px}
-.prow .pr{font-size:25px;font-weight:900;color:var(--acc);white-space:nowrap}
+.prow .pr{font-size:25px;font-weight:900;color:var(--ink);white-space:nowrap}
 .prow .pr small{font-size:13px;color:var(--gray);font-weight:700}
 .plan .src{font-size:12.5px;color:var(--gray);margin:8px 0 0}
 /* pickup guide */
-.pickup{border:2px solid var(--acc);border-radius:14px;padding:16px;margin:14px 0;background:#fff}
+.pickup{border:3px solid var(--blk);border-radius:14px;padding:16px;margin:14px 0;background:#fff}
 .pickup h3{margin:0 0 6px;font-size:18px}
 .pickup ol{margin:8px 0;padding-left:22px}
 .pickup li{margin:7px 0;font-size:15px}
 .pickup .frag{margin-top:10px}
+.shotline{background:var(--yel);border-radius:10px;padding:11px 14px;font-weight:900;font-size:15px;line-height:1.65;margin:12px 0}
 /* dialogue (slim) */
 .talk{display:flex;gap:11px;margin:11px 0}
 .talk .who{flex:0 0 74px;text-align:center}
@@ -135,24 +175,23 @@ h3{font-size:17px;margin:20px 0 8px}
 /* faq / notes */
 .faq dt{font-weight:900;margin:15px 0 4px}
 .faq dd{margin:0 0 13px}
-.notebox{border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:10px;padding:12px 16px;background:var(--bg);margin:14px 0}
-.notebox b{color:var(--ink)}
+.notebox{border:2px solid var(--blk);border-left:8px solid var(--yel);border-radius:10px;padding:12px 16px;background:#fff;margin:14px 0}
 .notebox ul{margin:6px 0;padding-left:20px}
 .notebox li{margin:5px 0;font-size:14.5px}
 /* products */
 .prod{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:14px 0}
-.prod a{display:block;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff}
+.prod a{display:block;border:2px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff}
 .prod img{width:100%;height:200px;object-fit:cover;display:block;background:var(--bg)}
 .prod .cap{display:block;padding:10px 14px 14px}
 .prod .cap b{display:block;font-size:15px;line-height:1.5}
-.prod .cap .pr{display:block;font-size:21px;font-weight:900;color:var(--acc);margin-top:3px}
+.prod .cap .pr{display:block;font-size:21px;font-weight:900;color:var(--ink);margin-top:3px}
 .prod .cap .why{display:block;font-size:13px;color:var(--gray);margin-top:3px;line-height:1.6}
-.cta-band{border:2px solid var(--acc);border-radius:14px;padding:20px 16px;margin:26px 0;text-align:center;background:#fff}
+.cta-band{border:3px solid var(--blk);border-radius:14px;padding:20px 16px;margin:26px 0;text-align:center;background:#fff}
 .cta-band p{margin:0 0 6px}
 .cta-band .bbtn{max-width:520px;margin:10px auto 0}
 .cta-band .soon{max-width:520px;margin:10px auto 0}
 .disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
-footer.site{background:var(--bg);border-top:1.5px solid var(--line);padding:28px 16px 22px;font-size:13px;color:var(--gray)}
+footer.site{background:var(--bg);border-top:2px solid var(--blk);padding:28px 16px 22px;font-size:13px;color:var(--gray)}
 footer.site .in{max-width:1080px;margin:0 auto}
 footer.site a{color:var(--ink);padding:11px 2px;display:inline-block;min-height:44px}
 footer.site h4{color:var(--ink);margin:14px 0 4px;font-size:13.5px}
@@ -162,10 +201,13 @@ footer.site li{margin:2px 0}
 html{scroll-behavior:smooth}
 @media (max-width:640px){
  .brow{padding:12px 13px}
- .bbtn,.soon{min-width:0;width:100%}
- .counts .n{font-size:25px}
+ .nums .c{flex:1 1 40%}
+ .nums .n{font-size:24px;white-space:nowrap}
  .spot .bd{padding:4px 13px 14px}
  .prow .pr{font-size:22px}
+ .krow{flex-wrap:wrap}
+ .krow .gate{margin-left:0}
+ .route .big{font-size:19px}
 }
 </style>
 <!-- Google tag (gtag.js) -->
@@ -193,89 +235,156 @@ html{scroll-behavior:smooth}
 <figure class="hero"><img src="../img/hero-tokyo-station.jpg" alt="東京駅丸の内駅舎" width="1280" height="960"><figcaption>写真：東京駅丸の内駅舎（Wikimedia Commons、CC BY-SA 3.0）</figcaption></figure>
 <h1>東京駅の荷物預かり</h1>
 <p class="core">旅の始まりも、終わりも、東京駅。<br>だから荷物は、<b>ここに置くのが自然で安心</b>です。</p>
-<p>新幹線を降りたら、まず預ける。帰りは、ここに戻って受け取って、そのまま新幹線へ。このページは、その往復のための案内です。</p>
+<div class="castduo">
 <div class="cast">
 <img src="../img/avatar-morita.png" alt="森田">
-<div class="bub"><b class="nm">森田（荷物預かりアドバイザー）</b>：着いたら、まず預けましょう。いちばん近い預け先から案内します。帰りの受け取り方も、このページの下にあります。</div>
+<div class="bub"><b class="nm">森田（荷物預かりアドバイザー）</b>：着いたら、まず預けましょう。いちばん近い預け先は、このすぐ下です。</div>
 </div>
 <div class="cast">
 <img src="../img/avatar-takahashi.png" alt="高橋">
-<div class="bub"><b class="nm">高橋（編集長）</b>：行きも帰りも、通るのは東京駅です。預け先と料金は、着く前にこのページで決めておけます。</div>
+<div class="bub"><b class="nm">高橋（編集長）</b>：行きも帰りも、通るのは東京駅。料金と場所は、着く前に決めておけます。</div>
+</div>
 </div>
 
-<h2>今どこにいますか？<span class="sub">いる場所から、いちばん近い預け先へ進めます</span></h2>
+<div class="nums">
+<div class="c"><div class="n">10か所</div><div class="l">東京駅の預け先</div></div>
+<div class="c"><div class="n"><span class="hl">500円〜</span></div><div class="l">預かり料金（1個）</div></div>
+<div class="c"><div class="n">100か所以上</div><div class="l">コインロッカー</div></div>
+<div class="c"><div class="n">最長30日</div><div class="l">有人窓口の預かり</div></div>
+</div>
+
+<div class="kbox" aria-label="先に結論：状況ごとの行き先">
+<div class="kh">先に結論：迷ったらここ<small>あなたの状況 → 行き先は1つだけ</small></div>
+<a class="krow" href="#route-main"><span class="sit">新幹線で着いた</span><span class="arr">→</span><span class="dst">③ 新幹線南のりかえ口の預かり所</span><span class="gate">改札内</span></a>
+<a class="krow" href="#card-yaesu-south"><span class="sit">帰りの新幹線に乗る</span><span class="arr">→</span><span class="dst">① 八重洲南口カウンター</span><span class="gate">改札外</span></a>
+<a class="krow" href="#card-yamato-daimaru"><span class="sit">ホテルをチェックアウトした</span><span class="arr">→</span><span class="dst">⑨ 大丸東京店3階・ヤマト運輸</span><span class="gate">改札外</span></a>
+<a class="krow" href="#card-lockers"><span class="sit">ロッカーに入れたい</span><span class="arr">→</span><span class="dst">⑦ グランスタ地下のロッカー</span><span class="gate">改札内</span></a>
+<a class="krow" href="#booking"><span class="sit">確実に押さえたい（予約）</span><span class="arr">→</span><span class="dst">⑥ 予約できるロッカー</span><span class="gate">改札外</span></a>
+<a class="krow" href="#card-sagawa"><span class="sit">荷物を宿へ送りたい</span><span class="arr">→</span><span class="dst">⑧ 佐川急便・東京駅一番街</span><span class="gate">改札外</span></a>
+</div>
+
+<section class="route" id="route-main">
+<span class="tag">いちばん近い預け先</span>
+<p class="big"><span class="gatechip">新幹線 南のりかえ口</span> <span class="arr">→</span> ③ 手荷物預かり所</p>
+<p>改札の目の前です。降りてすぐ預けて、手ぶらで出かけられます。</p>
+<svg viewBox="0 0 400 150" role="img" aria-label="新幹線南のりかえ口の現在地から、改札前の預かり所へ向かう主ルート図">
+<rect x="6" y="6" width="388" height="138" rx="10" fill="#ffffff"/>
+<rect x="20" y="20" width="170" height="48" rx="8" fill="#111111"/>
+<text x="105" y="52" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">新幹線 南のりかえ口</text>
+<circle cx="52" cy="104" r="19" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="52" y="112" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">★</text>
+<text x="80" y="112" font-size="19" font-weight="bold" fill="#111111">現在地</text>
+<line x1="196" y1="44" x2="292" y2="44" stroke="#111111" stroke-width="7"/>
+<polygon points="290,33 290,55 312,44" fill="#111111"/>
+<circle cx="344" cy="44" r="19" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="344" y="52" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">3</text>
+<text x="196" y="112" font-size="16" font-weight="bold" fill="#111111">③ 預かり所は改札の前</text>
+</svg>
+<figure><img src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><figcaption>写真：新幹線「南のりかえ口」の改札（MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）。預かり所は、この改札の目の前にあります</figcaption></figure>
+<div class="pfrag">料金（1個） S 500円 ／ M 1,000円 ／ L 2,000円 <span class="sm">サイズは3辺合計で区分・最長30日</span></div>
+<a class="rbtn" href="#card-shinkansen-south">③の場所と料金をくわしく見る</a>
+<a class="sub2" href="#g-inside">改札内のほかの預け先（④②⑤⑦）を見る →</a>
+</section>
+
+<h2>今どこにいますか？<span class="sub">いる場所から、いちばん近い預け先へ（近い順）</span></h2>
 <div class="place">
-<a class="main" href="#g-inside"><img src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="tag">出発点</span><b>新幹線で着いたところ</b><span class="d">改札の前に、すぐ預けられる場所があります</span></span></a>
+<a class="main" href="#route-main"><img src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="tag">出発点</span><b>新幹線で着いたところ</b><span class="d">改札の目の前に、すぐ預けられる場所があります</span></span></a>
 <a href="#g-gransta"><img src="../img/spot2-gransta-north-gate.jpg" alt="グランスタ地下北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><b>地下・グランスタにいる</b><span class="d">改札内の窓口とクローク、駅でいちばん多いロッカー</span></span></a>
 <a href="#g-yaesu"><img src="../img/spot1-yaesu-south.jpg" alt="八重洲南口の入口" width="1280" height="960" loading="lazy"><span class="tx"><b>八重洲側にいる</b><span class="d">改札外のカウンターと配送カウンター</span></span></a>
 <a href="#g-marunouchi"><img src="../img/spot10-marunouchi-north-gate.jpg" alt="丸の内北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><b>丸の内側にいる</b><span class="d">予約できるロッカーと、丸の内北口のカウンター</span></span></a>
 </div>
 
 <div class="book" id="booking">
-<div class="bh">ネットで予約できる預け先<small>着く前に予約しておけば、満杯で困りません</small></div>
+<div class="bh">ネットで予約できる預け先<small>着く前に予約しておけば、満杯で困りません。手順と締切まで、この中で完結します</small></div>
+<div class="safe">
+<span>予約は1か月前からOK</span>
+<span>当日配送は 11:00預入 → 18:00到着</span>
+<span>有人窓口は最長30日</span>
+</div>
 <div class="brow">
-<div class="inf"><div class="nm">⑥ マルチエキューブ（予約できるロッカー）</div><div class="pr">利用料 500円〜 <small>＋予約料500円</small></div><div class="ds">改札外1F・北自由通路。利用日の1か月前から、スマホで空き確認と予約ができます。</div></div>
+<div class="nm"><img class="slogo tall" src="../img/logo-multiecube.png" alt="マルチエキューブ ロゴ" width="138" height="170"> ⑥ マルチエキューブ（予約できるロッカー）</div>
+<div class="pr">合計 1,000円〜 <small>利用料500円＋予約料500円（Sサイズ）</small></div>
+<div class="ds">改札外1F・北自由通路。スマホで空き確認と予約ができるロッカーです。手数料（予約料）は合計と並べて表示しています。</div>
+<ol class="bstep">
+<li>公式サイトで、使いたいロッカーの空きを見る</li>
+<li>日時とサイズを選んで予約・決済する</li>
+<li>当日、予約したロッカーに荷物を入れる</li>
+</ol>
+<p class="dline">予約開始：利用日の1か月前のAM2:00から ／ 当日配送：11:00までに預けると → 18:00までに東京23区内のホテルへ届く ／ 利用できる時間：初電〜終電</p>
 <a class="bbtn" href="https://multiecube.com/location/1422/" target="_blank" rel="noopener">公式サイトで空きを見る・予約する</a>
 </div>
 <div class="brow">
-<div class="inf"><div class="nm">⑧ 佐川急便 東京駅サービスセンター</div><div class="pr">Web予約OK <small>7:00〜21:00</small></div><div class="ds">東京駅一番街1F・日本橋口。一時預かりはWeb予約に対応（QRコード発行）。ホテル当日配送・空港配送も同じ窓口です。</div></div>
+<div class="nm"><img class="slogo" src="../img/logo-sagawa.svg" alt="佐川急便 ロゴ" width="141" height="34"> ⑧ 佐川急便 東京駅サービスセンター</div>
+<div class="pr">Web予約OK <small>7:00〜21:00</small></div>
+<div class="ds">東京駅一番街1F・日本橋口。一時預かりはWeb予約に対応します。ホテル当日配送・空港配送も同じ窓口です。</div>
+<ol class="bstep">
+<li>公式ページでWeb予約する（QRコードが発行されます）</li>
+<li>東京駅一番街1Fの窓口で荷物を預ける</li>
+<li>受け取りは21:00まで</li>
+</ol>
+<p class="dline">営業時間：7:00〜21:00 ／ 当日配送の締切は公式ページでご確認ください</p>
 <a class="bbtn" href="https://www.sagawa-exp.co.jp/hands-freetravel/servicecenter/tokyo_station.html" target="_blank" rel="noopener">公式ページで予約する</a>
 </div>
 <div class="brow">
-<div class="inf"><div class="nm">ecbo cloak（駅周辺のお店に預ける）</div><div class="pr">1日 500円／800円</div><div class="ds">サイト・アプリで予約して、駅周辺のお店に預ける仕組み。バッグ500円（最大辺45cm未満）／スーツケース800円（45cm以上）。</div></div>
+<div class="nm"><img class="slogo wide" src="../img/logo-ecbo-cloak.png" alt="ecbo cloak ロゴ" width="593" height="135"> ecbo cloak（駅周辺のお店に預ける）</div>
+<div class="pr">1日 500円／800円</div>
+<div class="ds">サイト・アプリで予約して、駅周辺のお店に預ける仕組み。バッグ500円（最大辺45cm未満）／スーツケース800円（45cm以上）。</div>
+<ol class="bstep">
+<li>サイト・アプリで、預けたいお店を探す</li>
+<li>日時と荷物の個数を指定して、予約・決済する</li>
+<li>お店で荷物を預ける（写真つきの預かり証明メールが届きます）</li>
+<li>お店に戻って受け取る</li>
+</ol>
 <a class="bbtn" href="https://cloak.ecbo.io/ja" target="_blank" rel="noopener">公式サイトでお店を探す</a>
 </div>
 <div class="brow">
-<div class="inf"><div class="nm">Bounce（駅周辺のお店に預ける）</div><div class="pr">準備中</div><div class="ds">提携リンクの準備中です。使えるようになったら、ここから予約できるようになります。</div></div>
+<div class="nm"><img class="slogo wide" src="../img/logo-bounce.svg" alt="Bounce ロゴ" width="108" height="24"> Bounce（駅周辺のお店に預ける）</div>
+<div class="pr">準備中</div>
+<div class="ds">提携リンクの準備中です。使えるようになったら、ここから予約できるようになります。</div>
 <span class="soon" data-slot="bounce-booking" aria-disabled="true">Bounceで予約する（準備中）</span>
 </div>
 </div>
-
-<div class="counts">
-<div class="c"><div class="n">10か所</div><div class="l">東京駅の預け先</div></div>
-<div class="c"><div class="n">500円〜</div><div class="l">有人窓口（1個）</div></div>
-<div class="c"><div class="n">100か所以上</div><div class="l">コインロッカー</div></div>
-<div class="c"><div class="n">最長30日</div><div class="l">有人窓口の預かり</div></div>
-</div>
 <p class="updated">最終確認日：2026年12月15日（料金・受付時間は各事業者の公式情報で確認）</p>
 
-<h2 id="spots">東京駅の預け先 10か所<span class="sub">行きも帰りも、必ず通る場所にあります。だから、ここに置くのが自然です</span></h2>
+<h2 id="spots">東京駅の預け先 10か所<span class="sub">近い順に並べています。行きも帰りも、必ず通る場所にあります</span></h2>
 
 <h3 id="g-inside">新幹線で着いたら、そのまま預けられる場所（改札の中）</h3>
+<div class="gtags"><span>種別：有人窓口</span><span>改札内・1F</span></div>
 <div class="cast sm">
 <img src="../img/avatar-morita.png" alt="森田">
 <div class="bub"><b class="nm">森田</b>：新幹線を降りたら、改札を出る前に預けられます。いちばん近いのは、南のりかえ口の改札前の預かり所です。</div>
 </div>
 <figure class="areamap">
 <svg viewBox="0 0 400 262" role="img" aria-label="改札内の新幹線南のりかえ口と丸の内中央口から、預かり所へ向かう模式図">
-<rect x="8" y="8" width="384" height="246" rx="10" fill="#f5f7f9"/>
-<rect x="24" y="24" width="196" height="46" rx="8" fill="#0b6fa4"/>
-<text x="122" y="54" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">新幹線 南のりかえ口</text>
-<circle cx="122" cy="94" r="13" fill="#ffffff" stroke="#0b6fa4" stroke-width="3"/>
-<text x="122" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0b6fa4">★</text>
-<text x="145" y="100" font-size="16" font-weight="bold" fill="#1f2a33">現在地</text>
-<line x1="222" y1="47" x2="262" y2="47" stroke="#0b6fa4" stroke-width="5"/>
-<polygon points="260,39 260,55 276,47" fill="#0b6fa4"/>
-<circle cx="308" cy="47" r="16" fill="#0b6fa4"/>
-<text x="308" y="54" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">3</text>
-<text x="24" y="142" font-size="16" font-weight="bold" fill="#1f2a33">③ 預かり所は改札の前</text>
-<rect x="24" y="158" width="150" height="46" rx="8" fill="#0b6fa4"/>
-<text x="99" y="188" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">丸の内中央口</text>
-<line x1="176" y1="181" x2="240" y2="181" stroke="#0b6fa4" stroke-width="5"/>
-<polygon points="238,173 238,189 254,181" fill="#0b6fa4"/>
-<circle cx="286" cy="181" r="16" fill="#0b6fa4"/>
-<text x="286" y="188" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">4</text>
-<text x="24" y="232" font-size="16" font-weight="bold" fill="#1f2a33">④ 預かり所は改札内の南北通路沿い</text>
+<rect x="6" y="6" width="388" height="250" rx="10" fill="#ffffff"/>
+<rect x="20" y="20" width="196" height="46" rx="8" fill="#111111"/>
+<text x="118" y="50" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">新幹線 南のりかえ口</text>
+<circle cx="46" cy="92" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="46" y="99" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">★</text>
+<text x="72" y="99" font-size="17" font-weight="bold" fill="#111111">現在地</text>
+<line x1="218" y1="43" x2="282" y2="43" stroke="#111111" stroke-width="6"/>
+<polygon points="280,34 280,52 300,43" fill="#111111"/>
+<circle cx="330" cy="43" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="330" y="51" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">3</text>
+<text x="20" y="140" font-size="16" font-weight="bold" fill="#111111">③ 預かり所は改札の目の前</text>
+<rect x="20" y="156" width="170" height="46" rx="8" fill="#111111"/>
+<text x="105" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">丸の内中央口</text>
+<line x1="192" y1="179" x2="256" y2="179" stroke="#111111" stroke-width="6"/>
+<polygon points="254,170 254,188 274,179" fill="#111111"/>
+<circle cx="304" cy="179" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="304" y="187" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">4</text>
+<text x="20" y="232" font-size="16" font-weight="bold" fill="#111111">④ 預かり所は改札内の南北通路沿い</text>
 </svg>
 <figcaption>模式図（当サイト作成）：③は新幹線南のりかえ口の改札前、④は丸の内中央口の改札内・南北通路沿いです。</figcaption>
 </figure>
 
 <section class="spot" id="card-shinkansen-south">
-<figure class="ph"><img src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><figcaption>写真：新幹線「南のりかえ口」の改札（MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）。預かり所はこの改札の前にあります</figcaption></figure>
+<figure class="ph"><img src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><figcaption>写真：新幹線「南のりかえ口」の改札（MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）。預かり所はこの改札の目の前にあります</figcaption></figure>
 <div class="bd">
-<div class="hd"><span class="num">3</span><h3>手荷物預かり所（新幹線南のりかえ口改札前）</h3><span class="bdg">有人窓口</span><span class="bdg">改札内・1F</span></div>
-<p class="dir">新幹線「南のりかえ口」の改札の前</p>
-<div class="frag"><span>料金 <b>S 500円／M 1,000円／L 2,000円</b>（1個・3辺合計で区分）</span><span>最長30日</span><span>受付時間は未公表</span></div>
+<div class="hd"><span class="num">3</span><h3>手荷物預かり所（新幹線南のりかえ口改札前）</h3><span class="st st-walk">窓口で受付</span></div>
+<p class="dir">新幹線「南のりかえ口」の改札の目の前</p>
+<div class="pfrag">S 500円 ／ M 1,000円 ／ L 2,000円 <span class="sm">（1個・サイズは3辺合計で区分）</span></div>
+<div class="frag"><span>最長30日</span><span>受付時間は未公表</span><span>改札内・1F</span></div>
 <div class="cast sm"><img src="../img/avatar-morita.png" alt="森田"><div class="bub"><b class="nm">森田</b>：新幹線を降りて、いちばん近い預け先です。まずここを見てください。</div></div>
 <p class="src">出典：JR東日本物流 公式ページ</p>
 </div>
@@ -284,43 +393,45 @@ html{scroll-behavior:smooth}
 <section class="spot" id="card-marunouchi-central">
 <figure class="ph"><img src="../img/spot4-marunouchi-central-gate.jpg" alt="丸の内中央口の改札" width="1280" height="960" loading="lazy"><figcaption>写真：丸の内中央口の改札（MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）。預かり所はこの改札内の南北通路沿いにあります</figcaption></figure>
 <div class="bd">
-<div class="hd"><span class="num">4</span><h3>手荷物預かり所（丸の内中央改札内 南北通路）</h3><span class="bdg">有人窓口</span><span class="bdg">改札内・1F</span></div>
+<div class="hd"><span class="num">4</span><h3>手荷物預かり所（丸の内中央改札内 南北通路）</h3><span class="st st-walk">窓口で受付</span></div>
 <p class="dir">丸の内中央口の改札を入って、南北通路沿い</p>
-<div class="frag"><span>料金 <b>S 500円／M 1,000円／L 2,000円</b>（1個・3辺合計で区分）</span><span>最長30日</span><span>受付時間は未公表</span></div>
+<div class="pfrag">S 500円 ／ M 1,000円 ／ L 2,000円 <span class="sm">（1個・サイズは3辺合計で区分）</span></div>
+<div class="frag"><span>最長30日</span><span>受付時間は未公表</span><span>改札内・1F</span></div>
 <p class="src">出典：JR東日本物流 公式ページ</p>
 </div>
 </section>
 
 <h3 id="g-gransta">グランスタ地下（B1・改札の中）</h3>
+<div class="gtags"><span>種別：有人窓口・クローク・ロッカー</span><span>改札内・B1</span></div>
 <div class="cast sm">
 <img src="../img/avatar-morita.png" alt="森田">
 <div class="bub"><b class="nm">森田</b>：地下のグランスタには、窓口とクロークと、駅でいちばん台数の多いロッカーが集まっています。</div>
 </div>
 <figure class="areamap">
 <svg viewBox="0 0 400 330" role="img" aria-label="グランスタ地下の地下北口改札と八重洲地下中央口から、預け先とロッカーへ向かう模式図">
-<rect x="8" y="8" width="384" height="314" rx="10" fill="#f5f7f9"/>
-<rect x="24" y="24" width="150" height="46" rx="8" fill="#0b6fa4"/>
-<text x="99" y="54" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">地下北口改札</text>
-<circle cx="99" cy="94" r="13" fill="#ffffff" stroke="#0b6fa4" stroke-width="3"/>
-<text x="99" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0b6fa4">★</text>
-<text x="122" y="100" font-size="16" font-weight="bold" fill="#1f2a33">現在地</text>
-<line x1="176" y1="47" x2="240" y2="47" stroke="#0b6fa4" stroke-width="5"/>
-<polygon points="238,39 238,55 254,47" fill="#0b6fa4"/>
-<circle cx="286" cy="47" r="16" fill="#0b6fa4"/>
-<text x="286" y="54" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">2</text>
-<text x="24" y="142" font-size="16" font-weight="bold" fill="#1f2a33">② BAGGAGE STORAGE＋（改札を入ってすぐ）</text>
-<rect x="24" y="158" width="196" height="46" rx="8" fill="#0b6fa4"/>
-<text x="122" y="188" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">八重洲地下中央口</text>
-<line x1="222" y1="181" x2="262" y2="181" stroke="#0b6fa4" stroke-width="5"/>
-<polygon points="260,173 260,189 276,181" fill="#0b6fa4"/>
-<circle cx="308" cy="181" r="16" fill="#0b6fa4"/>
-<text x="308" y="188" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">5</text>
-<text x="24" y="232" font-size="16" font-weight="bold" fill="#1f2a33">⑤ クロークはグランスタ東京の中</text>
-<rect x="24" y="248" width="352" height="42" rx="8" fill="#ffffff" stroke="#0b6fa4" stroke-width="2"/>
-<text x="40" y="276" font-size="17" font-weight="bold" fill="#1f2a33">南側の通路（両側にロッカー）</text>
-<circle cx="330" cy="269" r="16" fill="#0b6fa4"/>
-<text x="330" y="276" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">7</text>
-<text x="24" y="314" font-size="16" font-weight="bold" fill="#1f2a33">⑦ コインロッカーは駅の各所にもあります</text>
+<rect x="6" y="6" width="388" height="318" rx="10" fill="#ffffff"/>
+<rect x="20" y="20" width="160" height="46" rx="8" fill="#111111"/>
+<text x="100" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">地下北口改札</text>
+<circle cx="46" cy="92" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="46" y="99" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">★</text>
+<text x="72" y="99" font-size="17" font-weight="bold" fill="#111111">現在地</text>
+<line x1="182" y1="43" x2="246" y2="43" stroke="#111111" stroke-width="6"/>
+<polygon points="244,34 244,52 264,43" fill="#111111"/>
+<circle cx="294" cy="43" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="294" y="51" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">2</text>
+<text x="20" y="140" font-size="16" font-weight="bold" fill="#111111">② BAGGAGE STORAGE＋（改札を入ってすぐ）</text>
+<rect x="20" y="156" width="200" height="46" rx="8" fill="#111111"/>
+<text x="120" y="186" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">八重洲地下中央口</text>
+<line x1="222" y1="179" x2="286" y2="179" stroke="#111111" stroke-width="6"/>
+<polygon points="284,170 284,188 304,179" fill="#111111"/>
+<circle cx="334" cy="179" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="334" y="187" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">5</text>
+<text x="20" y="232" font-size="16" font-weight="bold" fill="#111111">⑤ クロークはグランスタ東京の中</text>
+<rect x="20" y="248" width="356" height="42" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="36" y="276" font-size="17" font-weight="bold" fill="#111111">南側の通路（両側にロッカー）</text>
+<circle cx="338" cy="269" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="338" y="277" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">7</text>
+<text x="20" y="316" font-size="16" font-weight="bold" fill="#111111">⑦ コインロッカーは駅の各所にもあります</text>
 </svg>
 <figcaption>模式図（当サイト作成）：地下北口改札の内側に②、八重洲地下中央口の改札内・グランスタ東京の中に⑤、南側の通路沿いに⑦のロッカーエリアがあります。</figcaption>
 </figure>
@@ -328,9 +439,10 @@ html{scroll-behavior:smooth}
 <section class="spot" id="card-baggage-storage">
 <figure class="ph"><img src="../img/spot2-gransta-north-gate.jpg" alt="グランスタ地下北口の改札" width="1280" height="960" loading="lazy"><figcaption>写真：グランスタ地下北口の改札（MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）。窓口はこの改札を入ってすぐの場所にあります</figcaption></figure>
 <div class="bd">
-<div class="hd"><span class="num">2</span><h3>BAGGAGE STORAGE＋（グランスタ地下北口）</h3><span class="bdg">有人窓口</span><span class="bdg">改札内・B1</span></div>
+<div class="hd"><span class="num">2</span><h3>BAGGAGE STORAGE＋（グランスタ地下北口）</h3><span class="st st-walk">窓口で受付</span></div>
 <p class="dir">グランスタ地下北口の改札を入ってすぐ</p>
-<div class="frag"><span>料金 <b>S 500円／M 1,000円／L 2,000円</b>（1個・3辺合計で区分）</span><span>最長30日</span><span>受付時間は未公表</span></div>
+<div class="pfrag">S 500円 ／ M 1,000円 ／ L 2,000円 <span class="sm">（1個・サイズは3辺合計で区分）</span></div>
+<div class="frag"><span>最長30日</span><span>受付時間は未公表</span><span>改札内・B1</span></div>
 <p class="src">出典：JR東日本物流 公式ページ</p>
 </div>
 </section>
@@ -338,9 +450,10 @@ html{scroll-behavior:smooth}
 <section class="spot" id="card-gransta-cloak">
 <figure class="ph"><img src="../img/spot5-gransta.jpg" alt="グランスタ東京の通路" width="1280" height="960" loading="lazy"><figcaption>写真：グランスタ東京の通路（MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）。クロークはこの施設（改札内B1）の中にあります</figcaption></figure>
 <div class="bd">
-<div class="hd"><span class="num">5</span><h3>グランスタ内クロークサービス</h3><span class="bdg">クローク</span><span class="bdg">改札内・B1</span></div>
+<div class="hd"><span class="num">5</span><h3>グランスタ内クロークサービス</h3><span class="st st-walk">窓口で受付</span></div>
 <p class="dir">グランスタ東京（改札内B1）、八重洲地下中央口の改札近く</p>
-<div class="frag"><span>料金 <b>S 500円／M 1,000円／L 2,000円</b>（1個・3辺合計で区分）</span><span>8:30〜21:00（受付は20:30まで）</span><span>当日限り</span><span>3辺合計250cm未満・2mまで・30kg未満</span><span>宅配（冷蔵・冷凍）対応</span></div>
+<div class="pfrag">S 500円 ／ M 1,000円 ／ L 2,000円 <span class="sm">（1個・サイズは3辺合計で区分）</span></div>
+<div class="frag"><span>8:30〜21:00（受付は20:30まで）</span><span>当日限り</span><span>3辺合計250cm未満・2mまで・30kg未満</span><span>宅配（冷蔵・冷凍）対応</span></div>
 <p class="src">出典：グランスタ東京 公式ページ</p>
 </div>
 </section>
@@ -349,39 +462,41 @@ html{scroll-behavior:smooth}
 <div class="ph"><div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316774102!6m8!1m7!1sdigfws1kDgi6FK5tN0NIJg!2m2!1d35.68095034595014!2d139.7667896858202!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="グランスタ地下・南側通路のコインロッカーのストリートビュー"></iframe></div>
 <p class="svnote">現地の視界（Google ストリートビュー公式埋め込み）：グランスタ地下・南側通路のロッカー群が写っています。最初にロッカーが見える向きで表示されます。</p></div>
 <div class="bd">
-<div class="hd"><span class="num">7</span><h3>コインロッカー（駅各所）</h3><span class="bdg">コインロッカー</span><span class="bdg">駅各所</span></div>
+<div class="hd"><span class="num">7</span><h3>コインロッカー（駅各所）</h3><span class="st st-self">その場で入れる</span></div>
 <p class="dir">いちばん台数が多いのは地下1階グランスタ付近（改札内）</p>
-<div class="frag"><span>目安 <b>SS 300円／S 500円／M 700〜800円／L 900〜1,000円</b></span><span>初電〜終電</span><span>地下グランスタ付近：S 728台／M 152台／L 40台</span><span>駅の各所に100か所以上</span></div>
+<div class="pfrag">グランスタ付近：S 728台・500円 ／ M 152台・700〜800円 ／ L 40台・900〜1,000円 <span class="sm">（1回・目安）</span></div>
+<div class="frag"><span>目安 SS 300円〜</span><span>初電〜終電</span><span>駅の各所に100か所以上</span></div>
 <div class="cast sm"><img src="../img/avatar-morita.png" alt="森田"><div class="bub"><b class="nm">森田</b>：大きいサイズから埋まります。Lサイズがあるのは、地下グランスタ付近の40台だけです。</div></div>
 <p class="src">出典：JREメディア（JR東日本公式メディア）／グランスタ公式</p>
 </div>
 </section>
 
 <h3 id="g-yaesu">八重洲側のカウンター（改札の外）</h3>
+<div class="gtags"><span>種別：有人窓口・配送</span><span>改札外</span></div>
 <div class="cast sm">
 <img src="../img/avatar-morita.png" alt="森田">
 <div class="bub"><b class="nm">森田</b>：八重洲側には、有人カウンター・配送カウンター・百貨店のサービスコーナーがあります。ホテルから歩いて来た日も、ここが近いです。</div>
 </div>
 <figure class="areamap">
 <svg viewBox="0 0 400 262" role="img" aria-label="八重洲南口と八重洲北口から、預け先へ向かう模式図">
-<rect x="8" y="8" width="384" height="246" rx="10" fill="#f5f7f9"/>
-<rect x="24" y="24" width="150" height="46" rx="8" fill="#0b6fa4"/>
-<text x="99" y="54" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">八重洲南口</text>
-<circle cx="99" cy="94" r="13" fill="#ffffff" stroke="#0b6fa4" stroke-width="3"/>
-<text x="99" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0b6fa4">★</text>
-<text x="122" y="100" font-size="16" font-weight="bold" fill="#1f2a33">現在地</text>
-<line x1="176" y1="47" x2="240" y2="47" stroke="#0b6fa4" stroke-width="5"/>
-<polygon points="238,39 238,55 254,47" fill="#0b6fa4"/>
-<circle cx="286" cy="47" r="16" fill="#0b6fa4"/>
-<text x="286" y="54" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">1</text>
-<text x="24" y="142" font-size="16" font-weight="bold" fill="#1f2a33">① お荷物サービスカウンター（改札の外）</text>
-<rect x="24" y="158" width="150" height="46" rx="8" fill="#0b6fa4"/>
-<text x="99" y="188" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">八重洲北口</text>
-<line x1="176" y1="181" x2="240" y2="181" stroke="#0b6fa4" stroke-width="5"/>
-<polygon points="238,173 238,189 254,181" fill="#0b6fa4"/>
-<circle cx="286" cy="181" r="16" fill="#0b6fa4"/>
-<text x="286" y="188" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">9</text>
-<text x="24" y="232" font-size="16" font-weight="bold" fill="#1f2a33">⑨ ヤマト運輸は大丸東京店の3階</text>
+<rect x="6" y="6" width="388" height="250" rx="10" fill="#ffffff"/>
+<rect x="20" y="20" width="150" height="46" rx="8" fill="#111111"/>
+<text x="95" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">八重洲南口</text>
+<circle cx="46" cy="92" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="46" y="99" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">★</text>
+<text x="72" y="99" font-size="17" font-weight="bold" fill="#111111">現在地</text>
+<line x1="172" y1="43" x2="236" y2="43" stroke="#111111" stroke-width="6"/>
+<polygon points="234,34 234,52 254,43" fill="#111111"/>
+<circle cx="284" cy="43" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="284" y="51" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">1</text>
+<text x="20" y="140" font-size="16" font-weight="bold" fill="#111111">① お荷物サービスカウンター（改札の外）</text>
+<rect x="20" y="156" width="150" height="46" rx="8" fill="#111111"/>
+<text x="95" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">八重洲北口</text>
+<line x1="172" y1="179" x2="236" y2="179" stroke="#111111" stroke-width="6"/>
+<polygon points="234,170 234,188 254,179" fill="#111111"/>
+<circle cx="284" cy="179" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="284" y="187" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">9</text>
+<text x="20" y="232" font-size="16" font-weight="bold" fill="#111111">⑨ ヤマト運輸は大丸東京店の3階</text>
 </svg>
 <figcaption>模式図（当サイト作成）：八重洲南口の改札外に①、八重洲北口を出てすぐの大丸東京店3階に⑨があります。⑧佐川急便（日本橋口・東京駅一番街）は、この下の⑧のカードが店舗の場所です。</figcaption>
 </figure>
@@ -389,9 +504,10 @@ html{scroll-behavior:smooth}
 <section class="spot" id="card-yaesu-south">
 <figure class="ph"><img src="../img/spot1-yaesu-south.jpg" alt="八重洲南口の入口" width="1280" height="960" loading="lazy"><figcaption>写真：八重洲南口の入口（MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）。カウンターはこの改札の外側にあります</figcaption></figure>
 <div class="bd">
-<div class="hd"><span class="num">1</span><h3>東京駅お荷物サービスカウンター（八重洲南口）</h3><span class="bdg">有人窓口</span><span class="bdg">改札外</span></div>
+<div class="hd"><span class="num">1</span><h3>東京駅お荷物サービスカウンター（八重洲南口）</h3><span class="st st-walk">窓口で受付</span></div>
 <p class="dir">八重洲南口の改札を出てすぐ</p>
-<div class="frag"><span>料金 <b>S 500円／M 1,000円／L 2,000円</b>（1個・3辺合計で区分）</span><span>預かり受付 9:30〜20:00</span><span>店舗 5:30〜23:15</span><span>最長30日</span><span>はこビュンQuick受付</span></div>
+<div class="pfrag">S 500円 ／ M 1,000円 ／ L 2,000円 <span class="sm">（1個・サイズは3辺合計で区分）</span></div>
+<div class="frag"><span>預かり受付 9:30〜20:00</span><span>店舗 5:30〜23:15</span><span>最長30日</span><span>はこビュンQuick受付</span></div>
 <p class="src">出典：JR東日本物流 公式ページ</p>
 </div>
 </section>
@@ -399,9 +515,10 @@ html{scroll-behavior:smooth}
 <section class="spot" id="card-sagawa">
 <figure class="ph"><img src="../img/spot8-ichibangai-baggage.jpg" alt="佐川急便の東京手ぶら観光手荷物預かり処の店舗" width="1280" height="960" loading="lazy"><figcaption>写真：佐川急便の手荷物預かり処の店舗そのもの（電車（新幹線）でゴー！、Wikimedia Commons、CC BY-SA 4.0）</figcaption></figure>
 <div class="bd">
-<div class="hd"><span class="num">8</span><h3>佐川急便 東京駅サービスセンター（東京駅一番街1F・日本橋口）</h3><span class="bdg">配送・預かり</span><span class="bdg">改札外・1F</span></div>
+<div class="hd"><span class="num">8</span><h3>佐川急便 東京駅サービスセンター（東京駅一番街1F・日本橋口）</h3><span class="st st-book">予約できる</span></div>
 <p class="dir">日本橋口から「東京駅一番街」へ入ってすぐ</p>
-<div class="frag"><span>料金は未公表（一時預かりの料金内訳は公式ページに掲載がありません）</span><span>7:00〜21:00</span><span>一時預かりはWeb予約可</span><span>ホテル当日配送・空港当日配送あり</span></div>
+<div class="pfrag">一時預かりはWeb予約可 <span class="sm">料金は公式未公表（公式ページに料金内訳の掲載がありません）</span></div>
+<div class="frag"><span><img class="slogo" src="../img/logo-sagawa.svg" alt="佐川急便 ロゴ" width="141" height="34" style="height:22px"></span><span>7:00〜21:00</span><span>ホテル当日配送・空港当日配送あり</span><span>改札外・1F</span></div>
 <p class="src">出典：佐川急便 東京駅サービスセンター（公式）</p>
 </div>
 </section>
@@ -409,36 +526,38 @@ html{scroll-behavior:smooth}
 <section class="spot" id="card-yamato-daimaru">
 <figure class="ph"><img src="../img/spot9-grantokyo-north.jpg" alt="大丸東京店が入るグラントウキョウ ノースタワー" width="1280" height="960" loading="lazy"><figcaption>写真：大丸東京店が入るグラントウキョウ ノースタワー（Tokumeigakarinoaoshima、Wikimedia Commons、CC BY-SA 4.0）。コーナーはこのビルの3階です</figcaption></figure>
 <div class="bd">
-<div class="hd"><span class="num">9</span><h3>ヤマト運輸 大丸東京店サービスコーナー</h3><span class="bdg">配送・預かり</span><span class="bdg">八重洲北口</span></div>
+<div class="hd"><span class="num">9</span><h3>ヤマト運輸 大丸東京店サービスコーナー</h3><span class="st st-walk">窓口で受付</span></div>
 <p class="dir">八重洲北口を出てすぐの大丸東京店、その3階</p>
-<div class="frag"><span>預かり <b>1個 700円</b>（税込）</span><span>支払いは現金のみ</span><span>預かり 10:00〜19:30</span><span>当日買上30,000円ごとに1個1日無料</span><span>3辺合計250cm未満・2mまで・30kg未満</span></div>
+<div class="pfrag">預かり 1個 700円 <span class="sm">（税込）</span></div>
+<div class="frag"><span>支払いは現金のみ</span><span>預かり 10:00〜19:30</span><span>当日買上30,000円ごとに1個1日無料</span><span>3辺合計250cm未満・2mまで・30kg未満</span></div>
 <p class="src">出典：大丸東京店 公式サービスガイド</p>
 </div>
 </section>
 
 <h3 id="g-marunouchi">丸の内側のロッカーとカウンター（改札の外）</h3>
+<div class="gtags"><span>種別：予約ロッカー・配送</span><span>改札外</span></div>
 <div class="cast sm">
 <img src="../img/avatar-morita.png" alt="森田">
 <div class="bub"><b class="nm">森田</b>：丸の内北口の外にはヤマト運輸のカウンター、駅を横切る北自由通路沿いには予約できるロッカーがあります。</div>
 </div>
 <figure class="areamap">
 <svg viewBox="0 0 400 246" role="img" aria-label="丸の内北口からヤマト運輸カウンターと、北自由通路のマルチエキューブへ向かう模式図">
-<rect x="8" y="8" width="384" height="230" rx="10" fill="#f5f7f9"/>
-<rect x="24" y="24" width="150" height="46" rx="8" fill="#0b6fa4"/>
-<text x="99" y="54" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">丸の内北口</text>
-<circle cx="99" cy="94" r="13" fill="#ffffff" stroke="#0b6fa4" stroke-width="3"/>
-<text x="99" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0b6fa4">★</text>
-<text x="122" y="100" font-size="16" font-weight="bold" fill="#1f2a33">現在地</text>
-<line x1="176" y1="47" x2="240" y2="47" stroke="#0b6fa4" stroke-width="5"/>
-<polygon points="238,39 238,55 254,47" fill="#0b6fa4"/>
-<circle cx="286" cy="47" r="16" fill="#0b6fa4"/>
-<text x="286" y="54" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">10</text>
-<text x="24" y="142" font-size="16" font-weight="bold" fill="#1f2a33">⑩ ヤマト運輸カウンター（改札の外）</text>
-<rect x="24" y="158" width="352" height="42" rx="8" fill="#ffffff" stroke="#0b6fa4" stroke-width="2"/>
-<text x="40" y="186" font-size="17" font-weight="bold" fill="#1f2a33">北自由通路（八重洲方面へ）</text>
-<circle cx="330" cy="179" r="16" fill="#0b6fa4"/>
-<text x="330" y="186" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">6</text>
-<text x="24" y="228" font-size="16" font-weight="bold" fill="#1f2a33">⑥ マルチエキューブは北自由通路沿い</text>
+<rect x="6" y="6" width="388" height="234" rx="10" fill="#ffffff"/>
+<rect x="20" y="20" width="150" height="46" rx="8" fill="#111111"/>
+<text x="95" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">丸の内北口</text>
+<circle cx="46" cy="92" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="46" y="99" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">★</text>
+<text x="72" y="99" font-size="17" font-weight="bold" fill="#111111">現在地</text>
+<line x1="172" y1="43" x2="236" y2="43" stroke="#111111" stroke-width="6"/>
+<polygon points="234,34 234,52 254,43" fill="#111111"/>
+<circle cx="284" cy="43" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="284" y="51" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">10</text>
+<text x="20" y="140" font-size="16" font-weight="bold" fill="#111111">⑩ ヤマト運輸カウンター（改札の外）</text>
+<rect x="20" y="156" width="356" height="42" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="36" y="184" font-size="17" font-weight="bold" fill="#111111">北自由通路（八重洲方面へ）</text>
+<circle cx="338" cy="177" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
+<text x="338" y="185" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">6</text>
+<text x="20" y="226" font-size="16" font-weight="bold" fill="#111111">⑥ マルチエキューブは北自由通路沿い</text>
 </svg>
 <figcaption>模式図（当サイト作成）：丸の内北口の改札外に⑩、改札外1Fの北自由通路沿いに⑥があります。</figcaption>
 </figure>
@@ -447,9 +566,10 @@ html{scroll-behavior:smooth}
 <div class="ph"><div class="svwrap"><iframe src="https://www.google.com/maps/embed?pb=!4v1797316705963!6m8!1m7!1sx-J4irO3ClJIrek1HdYUkg!2m2!1d35.68192019694327!2d139.7670593456583!3f0!4f0!5f0.7820865974627469" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="マルチエキューブのロッカー壁のストリートビュー"></iframe></div>
 <p class="svnote">現地の視界（Google ストリートビュー公式埋め込み）：写っている緑色のロッカー壁が、マルチエキューブのロッカーです。最初にロッカーが見える向きで表示されます。</p></div>
 <div class="bd">
-<div class="hd"><span class="num">6</span><h3>マルチエキューブ（予約できるロッカー）</h3><span class="bdg">予約可ロッカー</span><span class="bdg">改札外・1F</span></div>
+<div class="hd"><span class="num">6</span><h3>マルチエキューブ（予約できるロッカー）</h3><span class="st st-book">予約できる</span></div>
 <p class="dir">改札外1F・北自由通路沿いのロッカー壁</p>
-<div class="frag"><span>利用料 <b>S 500円／M 700円／L 900円／LW 1,400円</b>＋予約料500円</span><span>1か月前から予約可</span><span>プレミアム会員（月額500円）は予約料無料</span><span>当日配送あり（11:00預入→23区内ホテルへ18:00まで）</span></div>
+<div class="pfrag">S 利用料500円＋予約料500円＝合計 1,000円 ／ M 700円＋500円＝1,200円 ／ L 900円＋500円＝1,400円 ／ LW 1,400円＋500円＝1,900円</div>
+<div class="frag"><span><img class="slogo" src="../img/logo-multiecube.png" alt="マルチエキューブ ロゴ" width="138" height="170" style="height:26px"></span><span>1か月前から予約可</span><span>プレミアム会員（月額500円）は予約料無料</span><span>当日配送あり（11:00預入→23区内ホテルへ18:00まで）</span></div>
 <div class="cast sm"><img src="../img/avatar-morita.png" alt="森田"><div class="bub"><b class="nm">森田</b>：帰りの受け取りも、予約したロッカーに戻るだけ。北自由通路は丸の内と八重洲をつなぐ通路です。</div></div>
 <p class="src">出典：マルチエキューブ 公式サイト</p>
 </div>
@@ -458,9 +578,10 @@ html{scroll-behavior:smooth}
 <section class="spot" id="card-yamato-marunouchi">
 <figure class="ph"><img src="../img/spot10-marunouchi-north-gate.jpg" alt="丸の内北口の改札" width="1280" height="960" loading="lazy"><figcaption>写真：丸の内北口の改札（MaedaAkihiko、Wikimedia Commons、CC BY-SA 4.0）。カウンターはこの改札の外側にあります</figcaption></figure>
 <div class="bd">
-<div class="hd"><span class="num">10</span><h3>ヤマト運輸 東京駅丸の内北口 手荷物サービスカウンター</h3><span class="bdg">配送・預かり</span><span class="bdg">改札外</span></div>
+<div class="hd"><span class="num">10</span><h3>ヤマト運輸 東京駅丸の内北口 手荷物サービスカウンター</h3><span class="st st-walk">窓口で受付</span></div>
 <p class="dir">丸の内北口の改札を出てすぐ</p>
-<div class="frag"><span>料金は未公表（一時預かりの料金は公式FAQに掲載がありません）</span><span>一時預かり 8:30〜20:00（当日限り）</span><span>当日配送の受付 8:30〜11:30</span></div>
+<div class="pfrag">料金は公式未公表 <span class="sm">（一時預かりの料金は公式FAQに掲載がありません）</span></div>
+<div class="frag"><span>一時預かり 8:30〜20:00（当日限り）</span><span>当日配送の受付 8:30〜11:30</span><span>改札外</span></div>
 <p class="src">出典：ヤマト運輸 公式FAQ</p>
 </div>
 </section>
@@ -482,7 +603,7 @@ html{scroll-behavior:smooth}
 
 <h2>使い方：行き（新幹線で着いた日）<span class="sub">着いたら預けて、手ぶらで出かける</span></h2>
 <div class="steps">
-<div class="step"><img class="ph" src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">1</span><b>新幹線で東京駅に着く</b><p>降りたら、まず荷物の置き場所を決めます。改札の内側にも預け先があります。</p><div class="who"><img src="../img/avatar-morita.png" alt="森田"><span>森田：南のりかえ口なら、改札の前に預かり所があります</span></div></div></div>
+<div class="step"><img class="ph" src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">1</span><b>新幹線で東京駅に着く</b><p>降りたら、まず荷物の置き場所を決めます。改札の内側にも預け先があります。</p><div class="who"><img src="../img/avatar-morita.png" alt="森田"><span>森田：南のりかえ口なら、改札の目の前に預かり所があります</span></div></div></div>
 <div class="step"><img class="ph" src="../img/spot8-ichibangai-baggage.jpg" alt="手荷物預かり処の店舗" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">2</span><b>近くの預け先に預ける</b><p>有人窓口・クローク・ロッカーから、いる場所にいちばん近い場所へ。料金はサイズで決まります。</p><div class="who"><img src="../img/avatar-morita.png" alt="森田"><span>森田：窓口は1個500円から。大きい荷物もLサイズで預かります</span></div></div></div>
 <div class="step"><img class="ph" src="../img/top-tokyo-plaza.jpg" alt="東京駅丸の内駅前広場" width="1280" height="960" loading="lazy"><div class="tx"><span class="sn">3</span><b>手ぶらで出かける</b><p>観光も、仕事も、買い物も身軽に。荷物は東京駅に置いたままです。</p><div class="who"><img src="../img/avatar-takahashi.png" alt="高橋"><span>高橋：帰りも東京駅に戻るから、受け取りはそのついでです</span></div></div></div>
 </div>
@@ -515,7 +636,7 @@ html{scroll-behavior:smooth}
 
 <div class="plan">
 <h3>コインロッカー</h3>
-<p class="lead">利用は初電から終電まで。料金は設置場所により異なります（下記は公式メディアの目安）。</p>
+<p class="lead">利用は初電から終電まで。料金は設置場所により異なります（下記は公式メディアの目安）。混む日は現地の表示料金が上がることがあります。</p>
 <div class="prow"><span class="sz">SSサイズ</span><span class="df">小さな荷物・おみやげ袋</span><span class="pr">300円 <small>目安</small></span></div>
 <div class="prow"><span class="sz">Sサイズ</span><span class="df">機内持ち込みサイズのスーツケース</span><span class="pr">500円 <small>目安</small></span></div>
 <div class="prow"><span class="sz">Mサイズ</span><span class="df">中型のスーツケース</span><span class="pr">700〜800円 <small>目安</small></span></div>
@@ -525,7 +646,7 @@ html{scroll-behavior:smooth}
 </div>
 
 <div class="plan">
-<h3>マルチエキューブ（予約できるロッカー）</h3>
+<h3><img class="slogo tall" src="../img/logo-multiecube.png" alt="マルチエキューブ ロゴ" width="138" height="170"> マルチエキューブ（予約できるロッカー）</h3>
 <p class="lead">表示価格は「利用料＋予約料500円」の合計です。プレミアム会員（月額500円）は予約料が無料になります。</p>
 <div class="prow"><span class="sz">Sサイズ</span><span class="df">利用料500円＋予約料500円</span><span class="pr">1,000円</span></div>
 <div class="prow"><span class="sz">Mサイズ</span><span class="df">利用料700円＋予約料500円</span><span class="pr">1,200円</span></div>
@@ -535,7 +656,7 @@ html{scroll-behavior:smooth}
 </div>
 
 <div class="plan">
-<h3>駅周辺のお店に預ける（ecbo cloak）</h3>
+<h3><img class="slogo wide" src="../img/logo-ecbo-cloak.png" alt="ecbo cloak ロゴ" width="593" height="135"> 駅周辺のお店に預ける（ecbo cloak）</h3>
 <p class="lead">スマホで予約して、駅周辺のお店に預ける仕組み。料金は1日単位です。</p>
 <div class="prow"><span class="sz">バッグサイズ</span><span class="df">最大辺 45cm未満</span><span class="pr">500円 <small>/日</small></span></div>
 <div class="prow"><span class="sz">スーツケースサイズ</span><span class="df">最大辺 45cm以上</span><span class="pr">800円 <small>/日</small></span></div>
@@ -565,13 +686,14 @@ html{scroll-behavior:smooth}
 <li><b>受け取る</b>——受付が終わると受け取れません。時間だけ先に確認してください（下の目安）。</li>
 <li><b>新幹線の改札へ</b>——受け取ったら、あとは乗るだけです。</li>
 </ol>
+<p class="shotline">預けた場所は、番号だけでなく「丸の内／八重洲」「階」「改札の内・外」が分かる案内板と一緒に写真に撮っておきましょう。帰りの受け取りで迷いません。</p>
 <div class="frag"><span>①八重洲南口：受付 20:00まで</span><span>⑤グランスタクローク：受付 20:30まで</span><span>⑨ヤマト大丸：19:30まで</span><span>⑩ヤマト丸の内北口：20:00まで</span><span>⑧佐川：21:00まで</span><span>⑦ロッカー：終電まで</span></div>
 <div class="cast sm"><img src="../img/avatar-takahashi.png" alt="高橋"><div class="bub"><b class="nm">高橋（編集長）</b>：帰りの新幹線が遅い時間なら、受付が遅くまで開いている場所（①は店舗23:15まで・⑧は21:00まで）を選ぶと安心です。</div></div>
 </div>
 
 <h2>預ける前に、森田さんに聞く<span class="sub">よくある迷いを、先にほどきます</span></h2>
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-takahashi.png" alt="高橋"><span class="nm">高橋</span><span class="role">編集長</span></div><p>森田さん、初めて東京駅で預ける人に、まず何を伝えますか？</p></div>
-<div class="talk"><div class="who"><img class="av" src="../img/avatar-morita.png" alt="森田"><span class="nm">森田</span><span class="role">荷物預かりアドバイザー</span></div><p>「行きも帰りも東京駅を通るなら、荷物は東京駅に置くのが自然」ということです。新幹線南のりかえ口なら改札の前に預かり所があるので、着いてすぐ預けられます。</p></div>
+<div class="talk"><div class="who"><img class="av" src="../img/avatar-morita.png" alt="森田"><span class="nm">森田</span><span class="role">荷物預かりアドバイザー</span></div><p>「行きも帰りも東京駅を通るなら、荷物は東京駅に置くのが自然」ということです。新幹線南のりかえ口なら改札の目の前に預かり所があるので、着いてすぐ預けられます。</p></div>
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-takahashi.png" alt="高橋"><span class="nm">高橋</span><span class="role">編集長</span></div><p>料金の目安は？</p></div>
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-morita.png" alt="森田"><span class="nm">森田</span><span class="role">荷物預かりアドバイザー</span></div><p>有人窓口は1個 S500円・M1,000円・L2,000円で、サイズは3辺の合計で決まります。コインロッカーの目安は SS300円からL900〜1,000円です。</p></div>
 <div class="talk"><div class="who"><img class="av" src="../img/avatar-takahashi.png" alt="高橋"><span class="nm">高橋</span><span class="role">編集長</span></div><p>ロッカーが満杯だったら？</p></div>
@@ -613,16 +735,16 @@ html{scroll-behavior:smooth}
 
 <h2>サイズで迷ったら：スーツケースを見直す<span class="sub">ロッカーと窓口のサイズ区分に合うものを（楽天市場）</span></h2>
 <div class="prod">
-<a class="aff" data-label="C.jutro スーツケース（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/508b8110.124fb203.508b8111.e9d94cea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fc-jutro%2Fjutro-015%2F&amp;link_type=picttext&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIweDAiLCJuYW0iOjEsIm5hbWUiOiJyaHQiLCJjb20iOjEsImNvbSI6InJodCIsInByaWNlIjoxLCJib3IiOjEsImNvbCI6MSwiYmJ0biI6MSwicHJvZCI6MCwiYW1wIjpmYWxzZSwidGgtc2l0ZSI6MSwidGgtd2lkdGgiOjAsInRoLWhlaWdodCI6MCwidGgtb3BhY2l0eSI6MCwidGgtb3BlbiI6MCwidGgtb3V0ZXIiOjAsInRoLXRyYW5zcGFyZW5jeSI6MCwidGgtYmciOiMwMDAiLCJ0aC1zaXplIjoiMTI4IiwiY3AiOnRydWUsInByaSI6MCwicHJpX3MiOiIwIiwicHJpX2MiOiIwIiwicHJpX2RlYyI6MCwicHJpX2RpcyI6MCwiYnRuIjoxLCJiYmciOiIjMDAwMDAwIiwiYmNvbCI6IiNmZmYiLCJiYmciOiIxIiwiYnNpZ2UiOiIxMDAiLCJiZHMiOiIxMDAiLCJiYnMiOiIxMDAlIiwiYmJ0IjoiIiwiYmNvIjoiIiwiYnR5cGUiOiIwIiwic2tpbiI6MCwiYmIiOjEsImIiOiIwIiwicGoiOjMsInBnIjoiaXRlbSIsImNwYSI6ZmFsc2UsImNwMSI6MH0%3D" target="_blank" rel="sponsored nofollow noopener"><img src="https://hbb.afl.rakuten.co.jp/hgb/508b8110.124fb203.508b8111.e9d94cea/?me_id=1395186&item_id=10000000&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fc-jutro%2Fcabinet%2Fimgrc0103573887.jpg%3F_ex%3D128x128&s=128x128&t=picttext" alt="C.jutroのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>C.jutro スーツケース</b><span class="pr">12,990円〜</span><span class="why">コインロッカーに入るサイズ感の目安に</span></span></a>
-<a class="aff" data-label="Libetee スーツケース（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/508b8189.aa8a2dfd.508b818a.2be37b97/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibetee%2Fjt-02%2F&amp;link_type=picttext&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIweDAiLCJuYW0iOjEsIm5hbWUiOiJyaHQiLCJjb20iOjEsImNvbSI6InJodCIsInByaWNlIjoxLCJib3IiOjEsImNvbCI6MSwiYmJ0biI6MSwicHJvZCI6MCwiYW1wIjpmYWxzZSwidGgtc2l0ZSI6MSwidGgtd2lkdGgiOjAsInRoLWhlaWdodCI6MCwidGgtb3BhY2l0eSI6MCwidGgtb3BlbiI6MCwidGgtb3V0ZXIiOjAsInRoLXRyYW5zcGFyZW5jeSI6MCwidGgtYmciOiMwMDAiLCJ0aC1zaXplIjoiMTI4IiwiY3AiOnRydWUsInByaSI6MCwicHJpX3MiOiIwIiwicHJpX2MiOiIwIiwicHJpX2RlYyI6MCwicHJpX2RpcyI6MCwiYnRuIjoxLCJiYmciOiIjMDAwMDAwIiwiYmNvbCI6IiNmZmYiLCJiYmciOiIxIiwiYnNpZ2UiOiIxMDAiLCJiZHMiOiIxMDAiLCJiYmciOiIxMDAlIiwiYmJ0IjoiIiwiYmNvIjoiIiwiYnR5cGUiOiIwIiwic2tpbiI6MCwiYmIiOjEsImIiOiIwIiwicGoiOjMsInBnIjoiaXRlbSIsImNwYSI6ZmFsc2UsImNwMSI6MH0%3D" target="_blank" rel="sponsored nofollow noopener"><img src="https://hbb.afl.rakuten.co.jp/hgb/508b8189.aa8a2dfd.508b818a.2be37b97/?me_id=1414870&item_id=10000074&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flibetee%2Fcabinet%2F10675662%2Fimgrc0106216869.jpg%3F_ex%3D128x128&s=128x128&t=picttext" alt="Libeteeのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>Libetee スーツケース</b><span class="pr">29,800円〜</span><span class="why">窓口のMサイズ（3辺合計200cmまで）に収まる旅の相棒に</span></span></a>
-<a class="aff" data-label="TANOBI スーツケース（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/508b8236.8f4f7dde.508b8237.0ffebc7e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbusyman%2Ftanobi-1011%2F&amp;link_type=picttext&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIweDAiLCJuYW0iOjEsIm5hbWUiOiJyaHQiLCJjb20iOjEsImNvbSI6InJodCIsInByaWNlIjoxLCJib3IiOjEsImNvbCI6MSwiYmJ0biI6MSwicHJvZCI6MCwiYW1wIjpmYWxzZSwidGgtc2l0ZSI6MSwidGgtd2lkdGgiOjAsInRoLWhlaWdodCI6MCwidGgtb3BhY2l0eSI6MCwidGgtb3BlbiI6MCwidGgtb3V0ZXIiOjAsInRoLXRyYW5zcGFyZW5jeSI6MCwidGgtYmciOiMwMDAiLCJ0aC1zaXplIjoiMTI4IiwiY3AiOnRydWUsInByaSI6MCwicHJpX3MiOiIwIiwicHJpX2MiOiIwIiwicHJpX2RlYyI6MCwicHJpX2RpcyI6MCwiYnRuIjoxLCJiYmciOiIjMDAwMDAwIiwiYmNvbCI6IiNmZmYiLCJiYmciOiIxIiwiYnNpZ2UiOiIxMDAiLCJiZHMiOiIxMDAiLCJiYmciOiIxMDAlIiwiYmJ0IjoiIiwiYmNvIjoiIiwiYnR5cGUiOiIwIiwic2tpbiI6MCwiYmIiOjEsImIiOiIwIiwicGoiOjMsInBnIjoiaXRlbSIsImNwYSI6ZmFsc2UsImNwMSI6MH0%3D" target="_blank" rel="sponsored nofollow noopener"><img src="https://hbb.afl.rakuten.co.jp/hgb/508b8236.8f4f7dde.508b8237.0ffebc7e/?me_id=1420338&item_id=10000001&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbusyman%2Ftanobi-1011%2Fcabinet%2Fimgrc0105300584.jpg%3F_ex%3D128x128&s=128x128&t=picttext" alt="busyman TANOBIのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>busyman TANOBI スーツケース</b><span class="pr">3,980円〜</span><span class="why">まずは手頃な1台から、という人に</span></span></a>
-<a class="aff" data-label="innovator 38L（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/508b82e6.f3f1c5b2.508b82e7.2ae4afa5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbranders%2Finv50-38l%2F&amp;link_type=picttext&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIweDAiLCJuYW0iOjEsIm5hbWUiOiJyaHQiLCJjb20iOjEsImNvbSI6InJodCIsInByaWNlIjoxLCJib3IiOjEsImNvbCI6MSwiYmJ0biI6MSwicHJvZCI6MCwiYW1wIjpmYWxzZSwidGgtc2l0ZSI6MSwidGgtd2lkdGgiOjAsInRoLWhlaWdodCI6MCwidGgtb3BhY2l0eSI6MCwidGgtb3BlbiI6MCwidGgtb3V0ZXIiOjAsInRoLXRyYW5zcGFyZW5jeSI6MCwidGgtYmciOiMwMDAiLCJ0aC1zaXplIjoiMTI4IiwiY3AiOnRydWUsInByaSI6MCwicHJpX3MiOiIwIiwicHJpX2MiOiIwIiwicHJpX2RlYyI6MCwicHJpX2RpcyI6MCwiYnRuIjoxLCJiYmciOiIjMDAwMDAwIiwiYmNvbCI6IiNmZmYiLCJiYmciOiIxIiwiYnNpZ2UiOiIxMDAiLCJiZHMiOiIxMDAiLCJiYmciOiIxMDAlIiwiYmJ0IjoiIiwiYmNvIjoiIiwiYnR5cGUiOiIwIiwic2tpbiI6MCwiYmIiOjEsImIiOiIwIiwicGoiOjMsInBnIjoiaXRlbSIsImNwYSI6ZmFsc2UsImNwMSI6MH0%3D" target="_blank" rel="sponsored nofollow noopener"><img src="https://hbb.afl.rakuten.co.jp/hgb/508b82e6.f3f1c5b2.508b82e7.2ae4afa5/?me_id=1409952&item_id=10000130&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbranders%2Finv50-38l%2Fcabinet%2Fimgrc0105019144.jpg%3F_ex%3D128x128&s=128x128&t=picttext" alt="innovatorのスーツケース38L" width="400" height="400" loading="lazy"><span class="cap"><b>innovator スーツケース 38L</b><span class="pr">23,980円〜</span><span class="why">機内持ち込みサイズで、窓口のSサイズ・ロッカーにも</span></span></a>
+<a class="aff" data-label="C.jutro スーツケース（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeee8e1.69a2c878.5aeee8e2.de62aaf7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/euphoric/cabinet/12864130/18.jpg" alt="C.jutroのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>C.jutro スーツケース</b><span class="pr">12,990円〜</span><span class="why">コインロッカーに入るサイズ感の目安に</span></span></a>
+<a class="aff" data-label="Libetee スーツケース（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeeeb35.78dd5e52.5aeeeb36.72e5ff6c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibetee%2Fsuitcase01%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/libetee/cabinet/12877121/12977054/imgrc0105049318.jpg" alt="Libeteeのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>Libetee スーツケース</b><span class="pr">29,800円〜</span><span class="why">窓口のMサイズ（3辺合計200cmまで）に収まる旅の相棒に</span></span></a>
+<a class="aff" data-label="TANOBI スーツケース（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeeed49.2b1e9947.5aeeed4a.2f9c33a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbusyman%2Fpp003393%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/busyman/cabinet/shangpinpage/05136642/06214436/9088-2601-sssml.jpg?_ex=240x240" alt="busyman TANOBIのスーツケース" width="400" height="400" loading="lazy"><span class="cap"><b>busyman TANOBI スーツケース</b><span class="pr">3,980円〜</span><span class="why">まずは手頃な1台から、という人に</span></span></a>
+<a class="aff" data-label="innovator 38L（東京駅ページ下部）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeef08f.e8c2fc05.5aeef090.a8857915/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgalleria%2Finn00029%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/galleria/202609_7/inn00029.jpg?_ex=240x240" alt="innovatorのスーツケース38L" width="400" height="400" loading="lazy"><span class="cap"><b>innovator スーツケース 38L</b><span class="pr">23,980円</span><span class="why">機内持ち込みサイズで、窓口のSサイズ・ロッカーにも</span></span></a>
 </div>
 
 <div class="cta-band">
 <p><b>着く前に、予約で押さえておくと安心です。</b><br>旅の始まりも終わりも東京駅。荷物は、ここに置いて出かけましょう。</p>
-<a class="bbtn aff" data-label="C.jutro スーツケース（東京駅ページ末尾CTA）" href="https://hb.afl.rakuten.co.jp/ichiba/508b8110.124fb203.508b8111.e9d94cea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fc-jutro%2Fjutro-015%2F&amp;link_type=picttext&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIweDAiLCJuYW0iOjEsIm5hbWUiOiJyaHQiLCJjb20iOjEsImNvbSI6InJodCIsInByaWNlIjoxLCJib3IiOjEsImNvbCI6MSwiYmJ0biI6MSwicHJvZCI6MCwiYW1wIjpmYWxzZSwidGgtc2l0ZSI6MSwidGgtd2lkdGgiOjAsInRoLWhlaWdodCI6MCwidGgtb3BhY2l0eSI6MCwidGgtb3BlbiI6MCwidGgtb3V0ZXIiOjAsInRoLXRyYW5zcGFyZW5jeSI6MCwidGgtYmciOiMwMDAiLCJ0aC1zaXplIjoiMTI4IiwiY3AiOnRydWUsInByaSI6MCwicHJpX3MiOiIwIiwicHJpX2MiOiIwIiwicHJpX2RlYyI6MCwicHJpX2RpcyI6MCwiYnRuIjoxLCJiYmciOiIjMDAwMDAwIiwiYmNvbCI6IiNmZmYiLCJiYmciOiIxIiwiYnNpZ2UiOiIxMDAiLCJiZHMiOiIxMDAiLCJiYmciOiIxMDAlIiwiYmJ0IjoiIiwiYmNvIjoiIiwiYnR5cGUiOiIwIiwic2tpbiI6MCwiYmIiOjEsImIiOiIwIiwicGoiOjMsInBnIjoiaXRlbSIsImNwYSI6ZmFsc2UsImNwMSI6MH0%3D" target="_blank" rel="sponsored nofollow noopener">旅の前にスーツケースを見直す（楽天市場）</a>
-<span class="soon" data-slot="bounce-cta" aria-disabled="true">Bounceで予約する（準備中）</span>
+<a class="bbtn aff" data-label="C.jutro スーツケース（東京駅ページ末尾CTA）" href="https://hb.afl.rakuten.co.jp/ichiba/5aeee8e1.69a2c878.5aeee8e2.de62aaf7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener">旅の前にスーツケースを見直す（楽天市場）</a>
+<span class="soon" data-slot="bounce-cta" aria-disabled="true"><img class="slogo wide" src="../img/logo-bounce.svg" alt="Bounce ロゴ" width="108" height="24" style="vertical-align:-4px"> Bounceで予約する（準備中）</span>
 </div>
 
 <h2>ほかの駅を探す<span class="sub">駅の荷物預かりデータベース</span></h2>
@@ -630,7 +752,7 @@ html{scroll-behavior:smooth}
 <a href="../">駅一覧へ戻る</a>
 </div>
 
-<p class="disc">※本ページにはアフィリエイトリンク（楽天市場）が含まれます。Bounceは提携リンクの準備中です。料金・受付時間は各事業者の公式情報に基づき、2026年12月15日に確認したものです。ご利用前に各公式ページで最新の情報をご確認ください。ロッカーのストリートビューはGoogleの公式埋め込みで表示しています（ロッカーそのものが写る地点のみ）。駅構内の模式図は当サイト作成のイメージです。</p>
+<p class="disc">※本ページにはアフィリエイトリンク（楽天市場）が含まれます。Bounceは提携リンクの準備中です。各サービスのロゴは、各事業者の公式サイトで配布・掲載されている公式ロゴを、サービス識別の目的で表示しています。料金・受付時間は各事業者の公式情報に基づき、2026年12月15日に確認したものです。ご利用前に各公式ページで最新の情報をご確認ください。ロッカーのストリートビューはGoogleの公式埋め込みで表示しています（ロッカーそのものが写る地点のみ）。駅構内の模式図は当サイト作成のイメージです。</p>
 </main>
 <footer class="site"><div class="in">
 <h4>駅の荷物預かりデータベース</h4>
