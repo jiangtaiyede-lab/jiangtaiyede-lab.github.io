@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>駅の荷物預かりデータベース｜駅ごとに預かり場所・料金・予約の可否を案内</title>
+<meta name="description" content="駅でスーツケースや大きな荷物を預けたい人のためのデータベース。駅ごとに、有人窓口・クローク・コインロッカー・予約できる預け先の場所と料金、サイズ、受付時間を公式情報でまとめます。">
+<style>
+:root{--navy:#0d2c4f;--acc:#0b6fa4;--yel:#ffd23f;--mut:#5b6b7a;--line:#d7e0e8;--bg:#f4f7fa;--ok:#0a7d43;--end:#8a94a0;--red:#c62828}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:#1c2b38;background:#fff;line-height:1.75;font-size:15.5px}
+a{color:var(--acc)}
+header.site{background:var(--navy);color:#fff}
+header.site .in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{color:#fff;text-decoration:none;font-weight:900;font-size:19px;padding:8px 0}
+.logo span{color:var(--yel)}
+nav.g{display:flex;flex-wrap:wrap;gap:4px 6px}
+nav.g a{color:#dbe7f3;text-decoration:none;font-size:14px;padding:11px 10px;display:inline-block}
+main{max-width:1080px;margin:0 auto;padding:18px 16px 40px}
+.crumb{font-size:13px;color:var(--mut);margin:4px 0 10px}
+.crumb a{color:var(--mut);padding:11px 2px;display:inline-block}
+h1{font-size:27px;line-height:1.4;margin:6px 0 10px}
+h2{font-size:22px;border-left:6px solid var(--acc);padding-left:10px;margin:36px 0 14px;line-height:1.45}
+h3{font-size:17px;margin:22px 0 8px}
+.updated{font-size:13px;color:var(--mut)}
+.slot{border:2px dashed #c9a227;background:#fffbe8;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14px}
+.talk{display:flex;gap:12px;margin:12px 0}
+.talk .who{flex:0 0 86px;text-align:center}
+.talk .nm{display:block;font-weight:900;font-size:14px}
+.talk .role{display:block;font-size:11.5px;color:var(--mut)}
+.talk .av{width:52px;height:52px;border-radius:50%;margin:0 auto 4px;display:block;object-fit:cover;background:var(--acc)}
+.talk.expert .av{background:#e07b00}
+.talk p{background:var(--bg);border-radius:12px;padding:10px 14px;margin:0;flex:1}
+.talk.expert p{background:#fff7ea}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg);width:150px}
+.tscroll{overflow-x:auto}
+.tscroll table{min-width:820px}
+.tscroll th{width:auto;white-space:nowrap}
+.faq dt{font-weight:900;margin:14px 0 4px;color:var(--navy)}
+.faq dd{margin:0 0 14px}
+.points{border:1px solid var(--line);border-radius:12px;padding:14px 18px;background:#fbfcfe}
+.cta-band{background:var(--navy);color:#fff;border-radius:12px;padding:20px;margin:26px 0;text-align:center}
+.cta-band a{display:block;background:var(--yel);color:#111;font-weight:900;border-radius:10px;padding:16px 22px;text-decoration:none;margin:10px auto 0;font-size:17px;max-width:520px}
+.src{font-size:13px;color:var(--mut)}
+.disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
+footer.site{background:var(--navy);padding:32px 16px 24px;font-size:13px;color:#b9c9da}
+footer.site .in{max-width:1080px;margin:0 auto}
+footer.site a{color:#dbe7f3;padding:11px 2px;display:inline-block}
+footer.site h4{color:#fff;margin:16px 0 6px;font-size:13.5px}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 24px}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin:2px 0}
+.mk{display:inline-block;background:var(--acc);color:#fff;font-weight:900;border-radius:50%;width:22px;height:22px;line-height:22px;text-align:center;font-size:13px;margin-right:4px}
+.mk.lk{background:#fff;color:var(--acc);border:2px solid var(--acc);border-radius:4px}
+@media (max-width:640px){h1{font-size:22px}.talk .who{flex-basis:64px}th{width:110px}}
+html{scroll-behavior:smooth}
+
+/* ===== v3: image-first / walking guide ===== */
+.bigh1{font-size:clamp(34px,9.5vw,54px);line-height:1.25;font-weight:900;margin:10px 0 8px;color:var(--navy)}
+.lead-big{font-size:17px;font-weight:700;line-height:1.7;margin:6px 0 10px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.quick span{background:var(--navy);color:#fff;font-weight:900;border-radius:999px;padding:7px 14px;font-size:13.5px}
+.quick span.y{background:var(--yel);color:#111}
+.heroimg{margin:12px 0 4px}
+.heroimg img{width:100%;height:auto;border-radius:14px;display:block}
+.heroimg figcaption{font-size:12px;color:var(--mut);margin-top:6px}
+.picker{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:14px 0 6px}
+.pick{display:block;border:3px solid var(--acc);border-radius:16px;overflow:hidden;text-decoration:none;color:#1c2b38;background:#fff;min-height:120px}
+.pick img{width:100%;height:130px;object-fit:cover;display:block}
+.pick .tx{display:block;padding:14px 18px 16px}
+.pick b{display:block;font-size:21px;color:var(--navy);margin-bottom:2px}
+.pick span.d{font-size:14px;color:var(--mut)}
+.pick .noimg{display:flex;align-items:center;justify-content:center;height:130px;background:var(--navy);color:#fff;font-size:30px;font-weight:900}
+.areamap{margin:12px 0}
+.areamap svg{width:100%;height:auto;border:2px solid var(--line);border-radius:14px;background:#fbfcfe;display:block}
+.areamap figcaption{font-size:12.5px;color:var(--mut);margin-top:6px;line-height:1.6}
+.spot{border:2px solid var(--line);border-radius:16px;padding:16px;margin:20px 0;background:#fff}
+.spot .hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.spot .hd h3{margin:0;font-size:20px}
+.spot .mk{width:34px;height:34px;line-height:34px;font-size:17px;margin-right:0;flex:0 0 auto}
+.bdg{font-size:12px;font-weight:900;border-radius:6px;padding:3px 9px;background:#e8f1f8;color:var(--acc)}
+.spot .dir{font-size:17px;font-weight:900;color:var(--navy);margin:4px 0 8px}
+.price{font-size:32px;font-weight:900;color:var(--navy);line-height:1.3;margin:8px 0 2px}
+.price small{font-size:15px;font-weight:700;color:var(--mut)}
+.facts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.facts span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:700}
+.walkstep{margin:12px 0}
+.walkstep figure{margin:0}
+.walkstep img{width:100%;height:auto;border-radius:12px;display:block}
+.walkstep figcaption{font-size:12.5px;color:var(--mut);margin-top:6px;line-height:1.6}
+.steplab{display:inline-block;background:var(--navy);color:#fff;font-weight:900;border-radius:8px;padding:5px 14px;font-size:15px;margin-bottom:8px}
+.steplab.goal{background:var(--ok)}
+.varrow{text-align:center;margin:2px 0}
+.varrow span{display:inline-flex;width:52px;height:52px;border-radius:50%;background:var(--acc);color:#fff;font-size:28px;font-weight:900;align-items:center;justify-content:center;line-height:1}
+.goalnone{border:3px dashed #c9a227;background:#fffbe8;border-radius:14px;padding:20px 16px;text-align:center;margin:12px 0}
+.goalnone .big{font-size:21px;font-weight:900;color:var(--navy);display:block;margin-bottom:6px}
+.goalnone p{margin:4px 0;font-size:14.5px}
+.slotbtn{display:block;text-align:center;background:#eceff2;color:#5b6b7a;border:2px dashed #aeb9c2;border-radius:12px;padding:17px 16px;font-weight:900;font-size:16px;margin:16px 0}
+.bookgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:14px 0}
+.bookcard{border:2px solid var(--acc);border-radius:16px;padding:18px;background:#fff}
+.bookcard h3{margin:0 0 6px;font-size:19px;color:var(--navy)}
+.bookcard .fee{font-size:24px;font-weight:900;color:var(--navy)}
+.bookcard ul{margin:8px 0;padding-left:20px}
+.bookcard li{margin:5px 0}
+.bookbtn{display:block;background:var(--acc);color:#fff;text-align:center;padding:15px 14px;border-radius:10px;font-weight:900;text-decoration:none;font-size:17px;margin-top:12px}
+.stepsmini{list-style:none;padding:0;margin:10px 0}
+.stepsmini li{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
+.stepsmini .n{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:900;text-align:center;line-height:30px;font-size:15px}
+.notebox{border:1px solid var(--line);border-left:6px solid var(--yel);border-radius:10px;padding:12px 16px;background:#fffdf4;margin:14px 0}
+.notebox b{color:var(--navy)}
+.prod{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:14px 0}
+.prod a{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:#1c2b38;background:#fff}
+.prod img{width:100%;height:210px;object-fit:cover;display:block;background:var(--bg)}
+.prod .cap{display:block;padding:10px 14px 14px}
+.prod .cap b{display:block;font-size:15.5px;color:var(--navy);line-height:1.5}
+.prod .cap .pr{display:block;font-size:21px;font-weight:900;color:var(--navy);margin-top:4px}
+.prod .cap .why{display:block;font-size:13px;color:var(--mut);margin-top:4px;line-height:1.6}
+.altcard{border:2px solid var(--line);border-radius:16px;padding:16px;margin:16px 0}
+.altcard h3{margin-top:0;font-size:19px}
+.altcard figure{margin:10px 0}
+.altcard figure img{width:100%;height:auto;border-radius:12px;display:block}
+.altcard figcaption{font-size:12px;color:var(--mut);margin-top:6px}
+.biglink{display:block;background:var(--navy);color:#fff;text-align:center;padding:16px;border-radius:10px;font-weight:900;text-decoration:none;font-size:17px;margin-top:12px}
+.secondary{font-size:14.5px}
+.secondary h2{font-size:19px;border-left-color:#b9c4ce;color:#40536a}
+.secondary h3{font-size:16px}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"駅の荷物預かりデータベース","url":"https://jiangtaiyede-lab.github.io/station-luggage/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://jiangtaiyede-lab.github.io/station-luggage/"}]}
+</script>
+</head>
+<body>
+<header class="site"><div class="in">
+<a class="logo" href="./">駅の荷物預かり<span>データベース</span></a>
+<nav class="g">
+<a href="tokyo/">東京駅ガイド</a>
+<a href="tokyo/#booking">予約できる預け先</a>
+<a href="tokyo/#fees">料金の詳細</a>
+</nav>
+</div></header>
+<main>
+<p class="crumb">ホーム</p>
+
+<h1 class="bigh1">駅の荷物預かりデータベース</h1>
+<p class="lead-big">スーツケースは、スマホで予約して預けられる時代になりました。駅ごとに、預かり場所・料金・予約の可否を公式情報でまとめます。</p>
+<div class="quick"><span>掲載駅 1駅（順次拡大）</span><span>預かり場所 10か所</span><span class="y">料金・受付時間は公式確認済み</span></div>
+<p class="updated">最終確認日：2026年12月15日</p>
+<figure class="heroimg">
+<img src="img/top-tokyo-plaza.jpg" alt="東京駅丸の内駅舎と駅前広場の写真" width="1280" height="853">
+<figcaption>写真：Basile Morin「Marunouchi Central Plaza, Tokyo station」（Wikimedia Commons、CC BY-SA 4.0）</figcaption>
+</figure>
+<span class="slotbtn" data-slot="bounce-hero" aria-disabled="true">Bounceで駅周辺の店舗に予約する（リンク準備中）</span>
+
+<h2>駅から探す</h2>
+<div class="picker">
+<a class="pick" href="tokyo/"><img src="img/hero-tokyo-station.jpg" alt="東京駅丸の内駅舎" width="1280" height="853"><span class="tx"><b>東京駅の荷物預かり攻略</b><span class="d">預かり場所 全10か所／有人窓口 500円〜／写真で行き方を案内</span></span></a>
+</div>
+
+<h2>預け方の基本は3つ</h2>
+<div class="bookgrid">
+<div class="bookcard"><h3>1｜カウンターで預ける</h3><p>有人窓口に持って行く方法。大きな荷物や、数日単位の預かりに向きます。東京駅の窓口は最長30日まで対応。</p><a class="bookbtn" href="tokyo/#area-yaesu">東京駅のカウンターを見る</a></div>
+<div class="bookcard"><h3>2｜ロッカーに入れる</h3><p>駅のコインロッカーを使う方法。当日だけ・小さめの荷物に向きます。満杯のときは窓口や予約への切り替えを。</p><a class="bookbtn" href="tokyo/#fees">料金の目安を見る</a></div>
+<div class="bookcard"><h3>3｜ネットで予約して預ける</h3><p>スマホで予約してから行く方法。空きが事前に分かるので、満杯で困ることが減ります。</p><a class="bookbtn" href="tokyo/#booking">予約できる預け先を見る</a></div>
+</div>
+
+<h2>スーツケースの買い替え・買い足し</h2>
+<p>預ける荷物が大きい・重いと感じたら、ケース自体の見直しも手です。楽天市場で買えるものから2点。</p>
+<div class="prod">
+<a href="https://hb.afl.rakuten.co.jp/ichiba/5aeee8e1.69a2c878.5aeee8e2.de62aaf7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/euphoric/cabinet/12864130/18.jpg" alt="C.jutro スーツケースの商品画像" loading="lazy"><span class="cap"><b>C.jutro スーツケース（SS・S・M・L）</b><span class="pr">12,990円〜</span><span class="why">SSからLまで全サイズ展開。いちばん大きいLは95L</span></span></a>
+<a href="https://hb.afl.rakuten.co.jp/ichiba/5aeef08f.e8c2fc05.5aeef090.a8857915/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgalleria%2Finn00029%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/galleria/cabinet/202609_7/inn00029.jpg?_ex=240x240" alt="innovator Extreme Journey 38L スーツケースの商品画像" loading="lazy"><span class="cap"><b>innovator Extreme Journey 38L Cabin</b><span class="pr">23,980円</span><span class="why">38Lの機内持ち込みサイズ。預けずにそのまま乗れる大きさで、重さは約3.3kg</span></span></a>
+</div>
+<span class="slotbtn" data-slot="bounce-top-cta" aria-disabled="true">Bounceで周辺の店舗を探す（リンク準備中）</span>
+<p class="disc">※このページにはアフィリエイト広告が含まれます（Bounce・楽天アフィリエイト）。予約・商品リンクは、提携プログラムのリンクです。預かり場所の内容は各事業者の公式情報にもとづいて掲載していますが、料金・受付時間は変更される場合があります。ご利用の前に、必ず公式ページで最新の内容をご確認ください。</p>
+
+</main>
+<footer class="site"><div class="in">
+<div class="cols">
+<div><h4>駅から探す</h4><ul>
+<li><a href="tokyo/">東京駅の荷物預かり</a></li>
+</ul></div>
+<div><h4>預け方から探す</h4><ul>
+<li><a href="tokyo/#area-picker">有人窓口・クローク</a></li>
+<li><a href="tokyo/#area-picker">コインロッカー</a></li>
+<li><a href="tokyo/#area-picker">配送カウンター</a></li>
+</ul></div>
+<div><h4>エリアから探す</h4><ul>
+<li><a href="tokyo/">東京都の荷物預かり</a></li>
+</ul></div>
+<div><h4>サービス</h4><ul>
+<li><a href="tokyo/">荷物預かりを探す</a></li>
+<li><a href="tokyo/#faq">よくある質問</a></li>
+</ul></div>
+</div>
+<p>駅の荷物預かりデータベースは、駅の手荷物預かり所・コインロッカー・配送カウンターの情報を、事業者の公式情報にもとづいて整理しているサイトです。掲載内容の正確さには努めていますが、ご利用の可否は各事業者の公式案内でご確認ください。</p>
+<p>© 2026 駅の荷物預かりデータベース</p>
+</div></footer>
+<script>
+/* GA4 affiliate_click measurement (2026-12-12) */
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':(h.indexOf('bounce.com')>=0?'bounce.com':null));
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
+</body>
+</html>
