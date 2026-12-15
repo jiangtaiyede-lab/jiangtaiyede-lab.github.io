@@ -7,60 +7,60 @@
 <title>駅の荷物預かりデータベース｜旅の始まりも終わりも駅。だから荷物は駅に置く</title>
 <meta name="description" content="旅の始まりも、終わりも、駅。だから荷物は駅に置くのが自然で安心です。駅ごとの有人窓口・クローク・コインロッカー・配送カウンターの場所と料金、予約できる預け先を、公式情報で案内します。">
 <style>
-:root{--acc:#111111;--yel:#ffcc00;--ink:#111111;--gray:#555555;--line:#d8d8d8;--bg:#f4f4f4;--soonbg:#ececec}
+:root{--acc:#111111;--yel:#ffcc00;--ink:#111111;--gray:#555555;--line:#e2e2de;--bg:#f4f4f1;--soonbg:#ececec;--sh:0 1px 2px rgba(17,17,17,.05),0 10px 26px rgba(17,17,17,.07);--shs:0 1px 2px rgba(17,17,17,.06),0 4px 12px rgba(17,17,17,.06)}
 *{box-sizing:border-box}
 figure{margin:0}
-body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.75;font-size:15.5px}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:15.5px}
 a{color:var(--acc)}
 img{max-width:100%}
-header.site{background:#fff;border-bottom:4px solid var(--acc)}
+header.site{background:#fff;border-bottom:3px solid var(--yel)}
 header.site .in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .logo{color:var(--ink);text-decoration:none;font-weight:900;font-size:18px;padding:10px 0}
 .logo span{background:var(--yel);padding:1px 6px;border-radius:4px}
 main{max-width:1080px;margin:0 auto;padding:14px 16px 40px}
 h1{font-size:clamp(28px,6.4vw,40px);line-height:1.35;margin:6px 0 8px;font-weight:900}
-h2{font-size:22px;margin:38px 0 12px;line-height:1.45;padding-bottom:8px;border-bottom:3px solid var(--acc)}
+h2{font-size:23px;margin:42px 0 14px;line-height:1.45;padding-bottom:9px;border-bottom:3px solid var(--yel)}
 h2 .sub{display:block;font-size:14px;color:var(--gray);font-weight:700;margin-top:2px}
 .core{font-size:17.5px;font-weight:900;line-height:1.65;margin:6px 0 4px}
 .core b{background:var(--yel);padding:0 5px;border-radius:3px}
 .cast{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
-.cast img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:var(--bg)}
-.cast .bub{background:var(--bg);border-radius:12px;padding:9px 13px;font-size:14.5px;line-height:1.65;flex:1}
+.cast img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:#fff;border:1px solid var(--line)}
+.cast .bub{background:#fff;border:1px solid var(--line);box-shadow:var(--shs);border-radius:12px;padding:9px 13px;font-size:14.5px;line-height:1.65;flex:1}
 .cast .bub b.nm{color:var(--acc)}
-.hero img{width:100%;height:auto;display:block;border-radius:14px}
+.hero img{width:100%;height:auto;display:block;border-radius:16px;box-shadow:var(--sh)}
 .hero figcaption{font-size:12.5px;color:var(--gray);margin-top:5px;line-height:1.6}
 .counts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
-.counts .c{flex:1;min-width:100px;border:2.5px solid var(--acc);border-radius:12px;padding:10px 8px;text-align:center;background:#fff}
-.counts .n{font-size:30px;font-weight:900;color:var(--ink);line-height:1.15}
+.counts .c{flex:1;min-width:100px;border:2px solid var(--acc);border-radius:14px;padding:9px 8px;text-align:center;background:#fff;box-shadow:var(--shs)}
+.counts .n{font-size:28px;font-weight:900;color:var(--ink);line-height:1.15}
 .counts .n .hl{background:var(--yel);padding:0 7px;border-radius:4px}
-.counts .l{font-size:13px;font-weight:700}
-.station{display:block;border:2px solid var(--acc);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff;margin:14px 0}
+.counts .l{font-size:12.5px;font-weight:700}
+.station{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff;margin:14px 0;box-shadow:var(--sh)}
 .station img{width:100%;height:auto;display:block}
 .station .tx{display:block;padding:14px 18px 16px}
 .station b{display:block;font-size:21px}
 .station .d{display:block;font-size:14.5px;color:var(--gray);margin-top:2px}
-.station .go{display:inline-block;margin-top:10px;background:var(--acc);color:#fff;font-weight:900;border-radius:10px;padding:12px 22px;min-height:48px}
+.station .go{display:inline-block;margin-top:10px;background:var(--yel);color:var(--ink);border:2.5px solid var(--ink);font-weight:900;border-radius:12px;padding:12px 22px;min-height:48px;box-shadow:var(--shs)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}
-.step{border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.step{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:var(--sh)}
 .step img.ph{width:100%;height:130px;object-fit:cover;display:block}
 .step .tx{padding:12px 14px 14px}
-.step .sn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font-weight:900;font-size:15px;margin-bottom:6px}
+.step .sn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--yel);color:var(--ink);border:2px solid var(--ink);font-weight:900;font-size:15px;margin-bottom:6px}
 .step b{display:block;font-size:16.5px;line-height:1.45;margin-bottom:3px}
 .step p{margin:0;font-size:14px;line-height:1.6}
 .ways{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin:12px 0}
-.way{border:1.5px solid var(--line);border-radius:14px;padding:16px;background:#fff}
+.way{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;box-shadow:var(--sh)}
 .way h3{margin:0 0 5px;font-size:16.5px}
 .way p{margin:0;font-size:14.5px;line-height:1.65}
 .soon{display:block;text-align:center;background:var(--soonbg);color:var(--gray);border:2px dashed #aeb9c2;border-radius:10px;padding:13px 18px;font-weight:900;font-size:15.5px;min-height:48px;max-width:520px;margin:12px 0}
 .prod{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:14px 0}
-.prod a{display:block;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff}
+.prod a{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff;box-shadow:var(--sh)}
 .prod img{width:100%;height:200px;object-fit:cover;display:block;background:var(--bg)}
 .prod .cap{display:block;padding:10px 14px 14px}
 .prod .cap b{display:block;font-size:15px;line-height:1.5}
 .prod .cap .pr{display:block;font-size:21px;font-weight:900;color:var(--acc);margin-top:3px}
 .prod .cap .why{display:block;font-size:13px;color:var(--gray);margin-top:3px;line-height:1.6}
 .disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
-footer.site{background:var(--bg);border-top:1.5px solid var(--line);padding:28px 16px 22px;font-size:13px;color:var(--gray)}
+footer.site{background:#fff;border-top:1px solid var(--line);padding:28px 16px 22px;font-size:13px;color:var(--gray)}
 footer.site .in{max-width:1080px;margin:0 auto}
 footer.site a{color:var(--ink);padding:11px 2px;display:inline-block;min-height:44px}
 footer.site h4{color:var(--ink);margin:14px 0 4px;font-size:13.5px}
@@ -96,11 +96,12 @@ footer.site ul{list-style:none;padding:0;margin:0}
 <div class="counts">
 <div class="c"><div class="n">1駅</div><div class="l">公開中の駅（順次追加）</div></div>
 <div class="c"><div class="n">10か所</div><div class="l">東京駅の預け先</div></div>
-<div class="c"><div class="n"><span class="hl">500円〜</span></div><div class="l">有人窓口（1個）</div></div>
+<div class="c"><div class="n"><span class="hl">300円〜</span></div><div class="l">コインロッカー</div></div>
+<div class="c"><div class="n">500円〜</div><div class="l">有人窓口（1個）</div></div>
 </div>
 
 <h2>駅から探す<span class="sub">いる駅のページへ進んでください</span></h2>
-<a class="station" href="tokyo/"><img src="img/top-tokyo-plaza.jpg" alt="東京駅丸の内駅前広場" width="1280" height="960" loading="lazy"><span class="tx"><b>東京駅</b><span class="d">新幹線の改札前にも預け先あり／有人窓口 1個500円〜／コインロッカー100か所以上／予約できるロッカーあり</span><span class="go">東京駅の預け先を見る</span></span></a>
+<a class="station" href="tokyo/"><img src="img/top-tokyo-plaza.jpg" alt="東京駅丸の内駅前広場" width="1280" height="960" loading="lazy"><span class="tx"><b>東京駅</b><span class="d">新幹線の改札前にも預け先あり／ロッカー300円〜／有人窓口 1個500円〜／コインロッカー100か所以上／予約できるロッカーあり</span><span class="go">東京駅の預け先を見る</span></span></a>
 
 <h2>往復の流れ<span class="sub">行きも帰りも、駅が起点です</span></h2>
 <div class="steps">

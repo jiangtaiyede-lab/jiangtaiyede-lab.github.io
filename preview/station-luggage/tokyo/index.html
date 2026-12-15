@@ -7,33 +7,33 @@
 <title>東京駅の荷物預かり｜新幹線で着いたら、まず預ける。料金・場所・予約を案内</title>
 <meta name="description" content="旅の始まりも終わりも東京駅。だから荷物はここに置くのが自然で安心です。新幹線の改札からいちばん近い預け先、有人窓口・クローク・コインロッカー・配送カウンターの場所と料金、予約できる預け先、帰りの受け取り方まで案内します。">
 <style>
-:root{--yel:#ffcc00;--blk:#111111;--ink:#111111;--gray:#555555;--line:#d8d8d8;--bg:#f4f4f4;--soonbg:#ececec}
+:root{--yel:#ffcc00;--ink:#111111;--gray:#555555;--line:#e2e2de;--bg:#f4f4f1;--soonbg:#ececec;--sh:0 1px 2px rgba(17,17,17,.05),0 10px 26px rgba(17,17,17,.07);--shs:0 1px 2px rgba(17,17,17,.06),0 4px 12px rgba(17,17,17,.06)}
 *{box-sizing:border-box}
 figure{margin:0}
-body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.75;font-size:15.5px}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:15.5px}
 a{color:var(--ink)}
 img{max-width:100%}
-header.site{background:#fff;border-bottom:4px solid var(--blk)}
-header.site .in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.logo{color:var(--ink);text-decoration:none;font-weight:900;font-size:18px;padding:10px 0}
+header.site{background:#fff;border-bottom:3px solid var(--yel)}
+header.site .in{max-width:1080px;margin:0 auto;padding:5px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{color:var(--ink);text-decoration:none;font-weight:900;font-size:17.5px;padding:7px 0}
 .logo span{background:var(--yel);padding:1px 6px;border-radius:4px}
-main{max-width:1080px;margin:0 auto;padding:14px 16px 40px}
-.crumb{font-size:13px;color:var(--gray);margin:2px 0 8px}
-.crumb a{color:var(--gray);padding:11px 2px;display:inline-block}
-h1{font-size:clamp(28px,6.4vw,40px);line-height:1.35;margin:4px 0 8px;font-weight:900}
-h2{font-size:22px;margin:40px 0 12px;line-height:1.45;padding-bottom:8px;border-bottom:3px solid var(--blk)}
+main{max-width:1080px;margin:0 auto;padding:12px 16px 44px}
+.crumb{font-size:12.5px;color:var(--gray);margin:0 0 4px}
+.crumb a{color:var(--gray);padding:11px 2px;display:inline-block;min-height:44px}
+h1{font-size:clamp(26px,6.4vw,40px);line-height:1.32;margin:2px 0 6px;font-weight:900}
+h2{font-size:23px;margin:44px 0 14px;line-height:1.45;padding-bottom:9px;border-bottom:3px solid var(--yel)}
 h2 .sub{display:block;font-size:14px;color:var(--gray);font-weight:700;margin-top:2px}
 h3{font-size:17px;margin:20px 0 8px}
-.core{font-size:17.5px;font-weight:900;line-height:1.65;margin:6px 0 4px}
+.core{font-size:15.5px;font-weight:900;line-height:1.58;margin:4px 0 2px}
 .core b{background:var(--yel);padding:0 5px;border-radius:3px}
-.hero{margin:6px 0 10px}
-.hero img{width:100%;height:min(36vw,230px);object-fit:cover;display:block;border-radius:10px}
-.hero figcaption{font-size:12.5px;color:var(--gray);margin-top:5px;line-height:1.6}
+.hero{margin:4px 0 8px}
+.hero img{width:100%;height:min(26vw,190px);object-fit:cover;display:block;border-radius:16px;box-shadow:var(--sh)}
+.hero figcaption{font-size:12px;color:var(--gray);margin-top:4px;line-height:1.55}
 .updated{font-size:12.5px;color:var(--gray);margin:4px 0 0}
 /* cast */
-.cast{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
-.cast img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:var(--bg)}
-.cast .bub{background:var(--bg);border-radius:12px;padding:9px 13px;font-size:14.5px;line-height:1.65;flex:1}
+.cast{display:flex;gap:10px;align-items:flex-start;margin:10px 0}
+.cast img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:#fff;border:1px solid var(--line)}
+.cast .bub{background:#fff;border:1px solid var(--line);box-shadow:var(--shs);border-radius:12px;padding:9px 13px;font-size:14.5px;line-height:1.65;flex:1}
 .cast .bub b.nm{color:var(--ink)}
 .cast.sm img{width:40px;height:40px}
 .cast.sm .bub{font-size:13.5px;padding:7px 11px}
@@ -41,40 +41,43 @@ h3{font-size:17px;margin:20px 0 8px}
 .castduo .cast{margin:0}
 @media (max-width:640px){.castduo{grid-template-columns:1fr}}
 /* numbers line (1-B) */
-.nums{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
-.nums .c{flex:1;min-width:100px;border:2.5px solid var(--blk);border-radius:12px;padding:10px 8px;text-align:center;background:#fff}
-.nums .n{font-size:32px;font-weight:900;color:var(--ink);line-height:1.15}
+.nums{display:flex;gap:9px;flex-wrap:wrap;margin:11px 0 2px}
+.nums .c{flex:1;min-width:100px;border:2px solid var(--ink);border-radius:14px;padding:8px 6px;text-align:center;background:#fff;box-shadow:var(--shs)}
+.nums .n{font-size:27px;font-weight:900;color:var(--ink);line-height:1.15}
 .nums .n .hl{background:var(--yel);padding:0 7px;border-radius:4px}
-.nums .l{font-size:13px;font-weight:700;color:var(--ink)}
+.nums .l{font-size:12.5px;font-weight:700;color:var(--ink)}
 /* conclusion box (1-A) */
-.kbox{background:var(--blk);border-radius:14px;margin:16px 0 6px;overflow:hidden}
-.kbox .kh{color:#fff;font-weight:900;font-size:17px;padding:13px 16px 5px}
-.kbox .kh small{display:block;color:var(--yel);font-size:13px;font-weight:900}
-.krow{display:flex;align-items:center;gap:11px;padding:13px 16px;color:#fff;text-decoration:none;min-height:54px;border-top:1px solid #3a3a3a}
-.krow .sit{font-weight:900;font-size:16px}
-.krow .arr{color:var(--yel);font-size:27px;font-weight:900;line-height:1}
-.krow .dst{color:var(--yel);font-weight:900;font-size:16.5px}
-.krow .gate{margin-left:auto;border:1.5px solid #fff;border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:900;white-space:nowrap;color:#fff}
+.kbox{background:#fff;border:3px solid var(--ink);border-radius:16px;margin:13px 0 6px;overflow:hidden;box-shadow:var(--sh)}
+.kbox .kh{color:var(--ink);font-weight:900;font-size:16px;padding:11px 16px 8px;border-bottom:3px solid var(--yel)}
+.kbox .kh small{display:inline-block;background:var(--yel);color:var(--ink);font-size:12px;font-weight:900;border-radius:5px;padding:2px 8px;margin-left:9px;vertical-align:2px}
+.krow{display:flex;align-items:center;gap:12px;padding:11px 14px;color:var(--ink);text-decoration:none;min-height:54px;border-top:1px solid var(--line)}
+.krow .th{width:92px;height:69px;object-fit:cover;border-radius:10px;flex:0 0 auto;display:block}
+.krow .tx{display:flex;flex-wrap:wrap;align-items:center;gap:3px 9px;flex:1;min-width:0}
+.krow .sit{font-weight:900;font-size:15px}
+.krow .dst .arr{color:var(--ink);font-size:21px;font-weight:900;line-height:1;margin-right:5px}
+.krow .dst{color:var(--ink);font-weight:900;font-size:16.5px;box-shadow:inset 0 -0.52em 0 var(--yel);padding:0 2px;flex:1 1 100%;order:3}
+.krow .gate{margin-left:auto;border:2px solid var(--ink);border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:900;white-space:nowrap;color:var(--ink);background:#fff;order:2}
+.krow.main .dst{font-size:17.5px}
 /* main route (yellow goal panel) */
-.route{background:var(--yel);border:3px solid var(--blk);border-radius:14px;padding:16px;margin:16px 0 6px}
-.route .tag{display:inline-block;background:var(--blk);color:var(--yel);font-weight:900;font-size:13.5px;border-radius:6px;padding:3px 11px}
+.route{background:var(--yel);border:3px solid var(--ink);border-radius:16px;padding:18px;margin:18px 0 6px;box-shadow:var(--sh)}
+.route .tag{display:inline-block;background:#fff;color:var(--ink);border:2px solid var(--ink);font-weight:900;font-size:13.5px;border-radius:6px;padding:3px 11px}
 .route .big{font-size:21px;font-weight:900;line-height:1.5;margin:9px 0 4px}
-.route .big .gatechip{background:var(--blk);color:#fff;border-radius:8px;padding:2px 10px;white-space:nowrap}
+.route .big .gatechip{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:8px;padding:2px 10px;white-space:nowrap}
 .route .big .arr{font-size:30px;vertical-align:-4px}
 .route p{margin:5px 0;font-size:15px;font-weight:700}
 .route figure{margin:10px 0}
-.route figure img{width:100%;height:auto;display:block;border-radius:10px;border:2px solid var(--blk)}
+.route figure img{width:100%;height:auto;display:block;border-radius:12px;border:2px solid var(--ink)}
 .route figcaption{font-size:13.5px;font-weight:700;line-height:1.6;margin-top:6px}
 .route .pfrag{background:#fff}
-.rbtn{display:block;background:var(--blk);color:#fff;text-align:center;padding:14px 18px;border-radius:10px;font-weight:900;text-decoration:none;font-size:16px;min-height:52px;margin-top:10px}
+.rbtn{display:block;background:#fff;color:var(--ink);border:3px solid var(--ink);text-align:center;padding:14px 18px;border-radius:12px;font-weight:900;text-decoration:none;font-size:16px;min-height:52px;margin-top:10px;box-shadow:var(--shs)}
 .route .sub2{display:block;text-align:center;font-weight:900;font-size:14.5px;padding:11px 4px;min-height:44px;color:var(--ink)}
-.route svg{width:100%;height:auto;display:block;background:#fff;border:2px solid var(--blk);border-radius:10px;margin:10px 0}
+.route svg{width:100%;height:auto;display:block;background:#fff;border:2px solid var(--ink);border-radius:12px;margin:10px 0}
 /* booking block */
-.book{border:3px solid var(--blk);border-radius:14px;margin:16px 0 6px;overflow:hidden}
-.book .bh{background:var(--blk);color:#fff;padding:11px 16px;font-weight:900;font-size:17.5px}
-.book .bh small{display:block;font-weight:700;font-size:13px;color:var(--yel)}
+.book{border:3px solid var(--ink);border-radius:16px;margin:18px 0 6px;overflow:hidden;background:#fff;box-shadow:var(--sh)}
+.book .bh{background:#fff;color:var(--ink);padding:13px 18px 11px;font-weight:900;font-size:17.5px;border-bottom:3px solid var(--yel)}
+.book .bh small{display:block;font-weight:700;font-size:13px;color:var(--gray)}
 .safe{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px 2px}
-.safe span{border:2px solid var(--blk);border-radius:8px;padding:7px 11px;font-size:14px;font-weight:900;background:#fff}
+.safe span{border:2px solid var(--ink);border-radius:8px;padding:7px 11px;font-size:14px;font-weight:900;background:#fff}
 .safe span::before{content:"✓ ";color:var(--ink)}
 .brow{padding:14px 16px 16px;border-top:1px solid var(--line)}
 .brow .nm{font-weight:900;font-size:16.5px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -86,14 +89,14 @@ h3{font-size:17px;margin:20px 0 8px}
 .brow .ds{font-size:13.5px;color:var(--gray);line-height:1.55}
 .bstep{list-style:none;counter-reset:bs;margin:10px 0 4px;padding:0}
 .bstep li{counter-increment:bs;margin:7px 0;padding-left:40px;position:relative;font-size:14.5px;line-height:1.6}
-.bstep li::before{content:counter(bs);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--blk);color:#fff;font-weight:900;text-align:center;line-height:28px;font-size:15px}
+.bstep li::before{content:counter(bs);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--yel);color:var(--ink);border:2px solid var(--ink);font-weight:900;text-align:center;line-height:24px;font-size:15px}
 .dline{background:var(--bg);border-left:7px solid var(--yel);padding:9px 12px;font-size:14px;font-weight:700;line-height:1.65;margin:9px 0}
-.bbtn{display:block;background:var(--blk);color:#fff;text-align:center;padding:13px 18px;border-radius:10px;font-weight:900;text-decoration:none;font-size:15.5px;min-height:50px;margin-top:10px}
+.bbtn{display:block;background:var(--yel);color:var(--ink);border:2.5px solid var(--ink);text-align:center;padding:13px 18px;border-radius:12px;font-weight:900;text-decoration:none;font-size:15.5px;min-height:50px;margin-top:10px;box-shadow:var(--shs)}
 .soon{display:block;text-align:center;background:var(--soonbg);color:var(--gray);border:2px dashed #a8a8a8;border-radius:10px;padding:13px 18px;font-weight:900;font-size:15.5px;min-height:50px;margin-top:10px}
 /* place picker */
-.place{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:12px 0 4px}
-.place a{display:block;border:2px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff}
-.place a.main{border:3px solid var(--blk)}
+.place{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:12px 0 4px}
+.place a{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff;box-shadow:var(--sh)}
+.place a.main{border:3px solid var(--ink)}
 .place img{width:100%;height:104px;object-fit:cover;display:block}
 .place .tx{display:block;padding:10px 14px 12px}
 .place b{display:block;font-size:16.5px;line-height:1.45}
@@ -101,12 +104,12 @@ h3{font-size:17px;margin:20px 0 8px}
 .place .tag{display:inline-block;background:var(--yel);color:#000;border:1.5px solid #000;font-size:12px;font-weight:900;border-radius:5px;padding:2px 8px;margin-bottom:4px}
 /* area maps */
 .areamap{margin:12px 0}
-.areamap svg{width:100%;height:auto;border:2px solid var(--blk);border-radius:12px;background:#fff;display:block}
+.areamap svg{width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:#fff;display:block;box-shadow:var(--sh)}
 .areamap figcaption{font-size:12.5px;color:var(--gray);margin-top:5px;line-height:1.6}
 .gtags{display:flex;gap:7px;flex-wrap:wrap;margin:6px 0 2px}
-.gtags span{font-size:12.5px;font-weight:900;border:2px solid var(--blk);border-radius:6px;padding:3px 9px;background:#fff}
+.gtags span{font-size:12.5px;font-weight:900;border:2px solid var(--ink);border-radius:6px;padding:3px 9px;background:#fff}
 /* spot cards (uniform fragment form, 3-B) */
-.spot{border:2px solid var(--line);border-radius:14px;margin:16px 0;background:#fff;overflow:hidden}
+.spot{border:1px solid var(--line);border-radius:16px;margin:20px 0;background:#fff;overflow:hidden;box-shadow:var(--sh)}
 .spot .ph{position:relative}
 .spot .ph img{width:100%;height:auto;display:block}
 .spot .ph figcaption{font-size:12px;color:var(--gray);padding:6px 14px 0;line-height:1.55}
@@ -120,36 +123,36 @@ h3{font-size:17px;margin:20px 0 8px}
 .st{font-size:12.5px;font-weight:900;border-radius:6px;padding:4px 10px;border:2px solid #000}
 .st-book{background:var(--yel);color:#000}
 .st-walk{background:#fff;color:#000}
-.st-self{background:#000;color:#fff}
+.st-self{background:#ececec;color:#000}
 .spot .dir{font-size:16.5px;font-weight:900;margin:3px 0 6px}
-.pfrag{border:2.5px solid var(--blk);border-radius:10px;padding:9px 12px;font-size:16px;font-weight:900;line-height:1.65;margin:8px 0;background:#fff}
+.pfrag{border:2.5px solid var(--ink);border-radius:12px;padding:10px 13px;font-size:16.5px;font-weight:900;line-height:1.65;margin:8px 0;background:#fff}
 .pfrag .sm{font-size:13px;color:var(--gray);font-weight:700}
 .frag{display:flex;gap:8px;flex-wrap:wrap;margin:7px 0}
 .frag span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 11px;font-size:14px;font-weight:700}
 .spot .src{font-size:12.5px;color:var(--gray);margin:6px 0 0}
 /* chips */
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.chips a{border:2px solid var(--blk);color:var(--ink);border-radius:999px;padding:11px 18px;font-weight:900;text-decoration:none;font-size:15px;min-height:44px;display:inline-block;background:#fff}
+.chips a{border:2px solid var(--ink);color:var(--ink);border-radius:999px;padding:11px 18px;font-weight:900;text-decoration:none;font-size:15px;min-height:44px;display:inline-block;background:#fff;box-shadow:var(--shs)}
 /* intro / features */
 .feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:12px 0}
-.feat .f{border:2px solid var(--line);border-radius:14px;padding:16px;background:#fff}
+.feat .f{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;box-shadow:var(--sh)}
 .feat .f .fh{display:flex;gap:10px;align-items:center;margin-bottom:6px}
 .feat .f img{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--bg)}
 .feat .f h3{margin:0;font-size:16.5px}
 .feat .f p{margin:4px 0 0;font-size:14.5px;line-height:1.65}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}
-.step{border:2px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.step{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:var(--sh)}
 .step img.ph{width:100%;height:130px;object-fit:cover;display:block}
 .step .tx{padding:12px 14px 14px}
-.step .sn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--blk);color:#fff;font-weight:900;font-size:15px;margin-bottom:6px}
+.step .sn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--yel);color:var(--ink);border:2px solid var(--ink);font-weight:900;font-size:15px;margin-bottom:6px}
 .step b{display:block;font-size:16.5px;line-height:1.45;margin-bottom:3px}
 .step p{margin:0;font-size:14px;color:var(--ink);line-height:1.6}
 .step .who{display:flex;gap:8px;align-items:center;margin-top:9px}
 .step .who img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:var(--bg)}
 .step .who span{font-size:13px;color:var(--gray);line-height:1.5}
 /* plans */
-.plan{border:2px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;background:#fff}
+.plan{border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0;background:#fff;box-shadow:var(--sh)}
 .plan h3{margin:0 0 4px;font-size:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .plan .lead{font-size:14px;color:var(--gray);margin:0 0 8px}
 .prow{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);flex-wrap:wrap}
@@ -159,7 +162,7 @@ h3{font-size:17px;margin:20px 0 8px}
 .prow .pr small{font-size:13px;color:var(--gray);font-weight:700}
 .plan .src{font-size:12.5px;color:var(--gray);margin:8px 0 0}
 /* pickup guide */
-.pickup{border:3px solid var(--blk);border-radius:14px;padding:16px;margin:14px 0;background:#fff}
+.pickup{border:3px solid var(--ink);border-radius:16px;padding:18px;margin:16px 0;background:#fff;box-shadow:var(--sh)}
 .pickup h3{margin:0 0 6px;font-size:18px}
 .pickup ol{margin:8px 0;padding-left:22px}
 .pickup li{margin:7px 0;font-size:15px}
@@ -171,27 +174,27 @@ h3{font-size:17px;margin:20px 0 8px}
 .talk .nm{display:block;font-weight:900;font-size:13.5px}
 .talk .role{display:block;font-size:11px;color:var(--gray)}
 .talk .av{width:48px;height:48px;border-radius:50%;margin:0 auto 3px;display:block;object-fit:cover;background:var(--bg)}
-.talk p{background:var(--bg);border-radius:12px;padding:9px 13px;margin:0;flex:1;font-size:14.5px}
+.talk p{background:#fff;border:1px solid var(--line);box-shadow:var(--shs);border-radius:12px;padding:9px 13px;margin:0;flex:1;font-size:14.5px}
 /* faq / notes */
 .faq dt{font-weight:900;margin:15px 0 4px}
 .faq dd{margin:0 0 13px}
-.notebox{border:2px solid var(--blk);border-left:8px solid var(--yel);border-radius:10px;padding:12px 16px;background:#fff;margin:14px 0}
+.notebox{border:2px solid var(--ink);border-left:8px solid var(--yel);border-radius:12px;padding:12px 16px;background:#fff;margin:14px 0;box-shadow:var(--shs)}
 .notebox ul{margin:6px 0;padding-left:20px}
 .notebox li{margin:5px 0;font-size:14.5px}
 /* products */
 .prod{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:14px 0}
-.prod a{display:block;border:2px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff}
+.prod a{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);background:#fff;box-shadow:var(--sh)}
 .prod img{width:100%;height:200px;object-fit:cover;display:block;background:var(--bg)}
 .prod .cap{display:block;padding:10px 14px 14px}
 .prod .cap b{display:block;font-size:15px;line-height:1.5}
 .prod .cap .pr{display:block;font-size:21px;font-weight:900;color:var(--ink);margin-top:3px}
 .prod .cap .why{display:block;font-size:13px;color:var(--gray);margin-top:3px;line-height:1.6}
-.cta-band{border:3px solid var(--blk);border-radius:14px;padding:20px 16px;margin:26px 0;text-align:center;background:#fff}
+.cta-band{border:3px solid var(--ink);border-radius:16px;padding:22px 18px;margin:28px 0;text-align:center;background:#fff;box-shadow:var(--sh)}
 .cta-band p{margin:0 0 6px}
 .cta-band .bbtn{max-width:520px;margin:10px auto 0}
 .cta-band .soon{max-width:520px;margin:10px auto 0}
 .disc{font-size:11.5px;color:#7c8894;line-height:1.7;margin:18px 0 4px}
-footer.site{background:var(--bg);border-top:2px solid var(--blk);padding:28px 16px 22px;font-size:13px;color:var(--gray)}
+footer.site{background:#fff;border-top:1px solid var(--line);padding:28px 16px 22px;font-size:13px;color:var(--gray)}
 footer.site .in{max-width:1080px;margin:0 auto}
 footer.site a{color:var(--ink);padding:11px 2px;display:inline-block;min-height:44px}
 footer.site h4{color:var(--ink);margin:14px 0 4px;font-size:13.5px}
@@ -205,8 +208,8 @@ html{scroll-behavior:smooth}
  .nums .n{font-size:24px;white-space:nowrap}
  .spot .bd{padding:4px 13px 14px}
  .prow .pr{font-size:22px}
- .krow{flex-wrap:wrap}
- .krow .gate{margin-left:0}
+ .krow .th{width:80px;height:60px}
+ .krow .gate{margin-left:auto}
  .route .big{font-size:19px}
 }
 </style>
@@ -235,32 +238,26 @@ html{scroll-behavior:smooth}
 <figure class="hero"><img src="../img/hero-tokyo-station.jpg" alt="東京駅丸の内駅舎" width="1280" height="960"><figcaption>写真：東京駅丸の内駅舎（Wikimedia Commons、CC BY-SA 3.0）</figcaption></figure>
 <h1>東京駅の荷物預かり</h1>
 <p class="core">旅の始まりも、終わりも、東京駅。<br>だから荷物は、<b>ここに置くのが自然で安心</b>です。</p>
-<div class="castduo">
 <div class="cast">
 <img src="../img/avatar-morita.png" alt="森田">
-<div class="bub"><b class="nm">森田（荷物預かりアドバイザー）</b>：着いたら、まず預けましょう。いちばん近い預け先は、このすぐ下です。</div>
-</div>
-<div class="cast">
-<img src="../img/avatar-takahashi.png" alt="高橋">
-<div class="bub"><b class="nm">高橋（編集長）</b>：行きも帰りも、通るのは東京駅。料金と場所は、着く前に決めておけます。</div>
-</div>
+<div class="bub"><b class="nm">森田（荷物預かりアドバイザー）</b>：着いたら、まず預けましょう。いちばん近いのは③、改札の目の前です。</div>
 </div>
 
 <div class="nums">
 <div class="c"><div class="n">10か所</div><div class="l">東京駅の預け先</div></div>
-<div class="c"><div class="n"><span class="hl">500円〜</span></div><div class="l">預かり料金（1個）</div></div>
-<div class="c"><div class="n">100か所以上</div><div class="l">コインロッカー</div></div>
+<div class="c"><div class="n"><span class="hl">300円〜</span></div><div class="l">コインロッカー</div></div>
+<div class="c"><div class="n">500円〜</div><div class="l">有人窓口（1個）</div></div>
 <div class="c"><div class="n">最長30日</div><div class="l">有人窓口の預かり</div></div>
 </div>
 
 <div class="kbox" aria-label="先に結論：状況ごとの行き先">
-<div class="kh">先に結論：迷ったらここ<small>あなたの状況 → 行き先は1つだけ</small></div>
-<a class="krow" href="#route-main"><span class="sit">新幹線で着いた</span><span class="arr">→</span><span class="dst">③ 新幹線南のりかえ口の預かり所</span><span class="gate">改札内</span></a>
-<a class="krow" href="#card-yaesu-south"><span class="sit">帰りの新幹線に乗る</span><span class="arr">→</span><span class="dst">① 八重洲南口カウンター</span><span class="gate">改札外</span></a>
-<a class="krow" href="#card-yamato-daimaru"><span class="sit">ホテルをチェックアウトした</span><span class="arr">→</span><span class="dst">⑨ 大丸東京店3階・ヤマト運輸</span><span class="gate">改札外</span></a>
-<a class="krow" href="#card-lockers"><span class="sit">ロッカーに入れたい</span><span class="arr">→</span><span class="dst">⑦ グランスタ地下のロッカー</span><span class="gate">改札内</span></a>
-<a class="krow" href="#booking"><span class="sit">確実に押さえたい（予約）</span><span class="arr">→</span><span class="dst">⑥ 予約できるロッカー</span><span class="gate">改札外</span></a>
-<a class="krow" href="#card-sagawa"><span class="sit">荷物を宿へ送りたい</span><span class="arr">→</span><span class="dst">⑧ 佐川急便・東京駅一番街</span><span class="gate">改札外</span></a>
+<div class="kh">先に結論：迷ったらここ<small>行き先は1つだけ</small></div>
+<a class="krow main" href="#route-main"><img class="th" src="../img/spot3-shinkansen-south-gate.jpg" alt="新幹線南のりかえ口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">新幹線で着いた</span><span class="dst"><span class="arr">→</span>③ 新幹線南のりかえ口の預かり所（改札の目の前）</span><span class="gate">改札内</span></span></a>
+<a class="krow" href="#card-yaesu-south"><img class="th" src="../img/spot1-yaesu-south.jpg" alt="八重洲南口の入口" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">帰りの新幹線に乗る</span><span class="dst"><span class="arr">→</span>① 八重洲南口カウンター</span><span class="gate">改札外</span></span></a>
+<a class="krow" href="#card-yamato-daimaru"><img class="th" src="../img/spot9-grantokyo-north.jpg" alt="大丸東京店が入るビル" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">ホテルをチェックアウトした</span><span class="dst"><span class="arr">→</span>⑨ 大丸東京店3階・ヤマト運輸</span><span class="gate">改札外</span></span></a>
+<a class="krow" href="#card-lockers"><img class="th" src="../img/spot2-gransta-north-gate.jpg" alt="グランスタ地下北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">ロッカーに入れたい</span><span class="dst"><span class="arr">→</span>⑦ グランスタ地下のロッカー</span><span class="gate">改札内</span></span></a>
+<a class="krow" href="#booking"><img class="th" src="../img/spot10-marunouchi-north-gate.jpg" alt="丸の内北口の改札" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">確実に押さえたい（予約）</span><span class="dst"><span class="arr">→</span>⑥ 予約できるロッカー</span><span class="gate">改札外</span></span></a>
+<a class="krow" href="#card-sagawa"><img class="th" src="../img/spot8-ichibangai-baggage.jpg" alt="佐川急便の手荷物預かり処の店舗" width="1280" height="960" loading="lazy"><span class="tx"><span class="sit">荷物を宿へ送りたい</span><span class="dst"><span class="arr">→</span>⑧ 佐川急便・東京駅一番街</span><span class="gate">改札外</span></span></a>
 </div>
 
 <section class="route" id="route-main">
@@ -269,8 +266,8 @@ html{scroll-behavior:smooth}
 <p>改札の目の前です。降りてすぐ預けて、手ぶらで出かけられます。</p>
 <svg viewBox="0 0 400 150" role="img" aria-label="新幹線南のりかえ口の現在地から、改札前の預かり所へ向かう主ルート図">
 <rect x="6" y="6" width="388" height="138" rx="10" fill="#ffffff"/>
-<rect x="20" y="20" width="170" height="48" rx="8" fill="#111111"/>
-<text x="105" y="52" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">新幹線 南のりかえ口</text>
+<rect x="20" y="20" width="170" height="48" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="105" y="52" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">新幹線 南のりかえ口</text>
 <circle cx="52" cy="104" r="19" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
 <text x="52" y="112" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">★</text>
 <text x="80" y="112" font-size="19" font-weight="bold" fill="#111111">現在地</text>
@@ -357,8 +354,8 @@ html{scroll-behavior:smooth}
 <figure class="areamap">
 <svg viewBox="0 0 400 262" role="img" aria-label="改札内の新幹線南のりかえ口と丸の内中央口から、預かり所へ向かう模式図">
 <rect x="6" y="6" width="388" height="250" rx="10" fill="#ffffff"/>
-<rect x="20" y="20" width="196" height="46" rx="8" fill="#111111"/>
-<text x="118" y="50" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">新幹線 南のりかえ口</text>
+<rect x="20" y="20" width="196" height="46" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="118" y="50" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">新幹線 南のりかえ口</text>
 <circle cx="46" cy="92" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
 <text x="46" y="99" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">★</text>
 <text x="72" y="99" font-size="17" font-weight="bold" fill="#111111">現在地</text>
@@ -367,8 +364,8 @@ html{scroll-behavior:smooth}
 <circle cx="330" cy="43" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
 <text x="330" y="51" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">3</text>
 <text x="20" y="140" font-size="16" font-weight="bold" fill="#111111">③ 預かり所は改札の目の前</text>
-<rect x="20" y="156" width="170" height="46" rx="8" fill="#111111"/>
-<text x="105" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">丸の内中央口</text>
+<rect x="20" y="156" width="170" height="46" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="105" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">丸の内中央口</text>
 <line x1="192" y1="179" x2="256" y2="179" stroke="#111111" stroke-width="6"/>
 <polygon points="254,170 254,188 274,179" fill="#111111"/>
 <circle cx="304" cy="179" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
@@ -410,8 +407,8 @@ html{scroll-behavior:smooth}
 <figure class="areamap">
 <svg viewBox="0 0 400 330" role="img" aria-label="グランスタ地下の地下北口改札と八重洲地下中央口から、預け先とロッカーへ向かう模式図">
 <rect x="6" y="6" width="388" height="318" rx="10" fill="#ffffff"/>
-<rect x="20" y="20" width="160" height="46" rx="8" fill="#111111"/>
-<text x="100" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">地下北口改札</text>
+<rect x="20" y="20" width="160" height="46" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="100" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">地下北口改札</text>
 <circle cx="46" cy="92" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
 <text x="46" y="99" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">★</text>
 <text x="72" y="99" font-size="17" font-weight="bold" fill="#111111">現在地</text>
@@ -420,8 +417,8 @@ html{scroll-behavior:smooth}
 <circle cx="294" cy="43" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
 <text x="294" y="51" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">2</text>
 <text x="20" y="140" font-size="16" font-weight="bold" fill="#111111">② BAGGAGE STORAGE＋（改札を入ってすぐ）</text>
-<rect x="20" y="156" width="200" height="46" rx="8" fill="#111111"/>
-<text x="120" y="186" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">八重洲地下中央口</text>
+<rect x="20" y="156" width="200" height="46" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="120" y="186" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">八重洲地下中央口</text>
 <line x1="222" y1="179" x2="286" y2="179" stroke="#111111" stroke-width="6"/>
 <polygon points="284,170 284,188 304,179" fill="#111111"/>
 <circle cx="334" cy="179" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
@@ -480,8 +477,8 @@ html{scroll-behavior:smooth}
 <figure class="areamap">
 <svg viewBox="0 0 400 262" role="img" aria-label="八重洲南口と八重洲北口から、預け先へ向かう模式図">
 <rect x="6" y="6" width="388" height="250" rx="10" fill="#ffffff"/>
-<rect x="20" y="20" width="150" height="46" rx="8" fill="#111111"/>
-<text x="95" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">八重洲南口</text>
+<rect x="20" y="20" width="150" height="46" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="95" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">八重洲南口</text>
 <circle cx="46" cy="92" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
 <text x="46" y="99" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">★</text>
 <text x="72" y="99" font-size="17" font-weight="bold" fill="#111111">現在地</text>
@@ -490,8 +487,8 @@ html{scroll-behavior:smooth}
 <circle cx="284" cy="43" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
 <text x="284" y="51" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">1</text>
 <text x="20" y="140" font-size="16" font-weight="bold" fill="#111111">① お荷物サービスカウンター（改札の外）</text>
-<rect x="20" y="156" width="150" height="46" rx="8" fill="#111111"/>
-<text x="95" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">八重洲北口</text>
+<rect x="20" y="156" width="150" height="46" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="95" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">八重洲北口</text>
 <line x1="172" y1="179" x2="236" y2="179" stroke="#111111" stroke-width="6"/>
 <polygon points="234,170 234,188 254,179" fill="#111111"/>
 <circle cx="284" cy="179" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
@@ -543,8 +540,8 @@ html{scroll-behavior:smooth}
 <figure class="areamap">
 <svg viewBox="0 0 400 246" role="img" aria-label="丸の内北口からヤマト運輸カウンターと、北自由通路のマルチエキューブへ向かう模式図">
 <rect x="6" y="6" width="388" height="234" rx="10" fill="#ffffff"/>
-<rect x="20" y="20" width="150" height="46" rx="8" fill="#111111"/>
-<text x="95" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">丸の内北口</text>
+<rect x="20" y="20" width="150" height="46" rx="8" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="95" y="50" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">丸の内北口</text>
 <circle cx="46" cy="92" r="17" fill="#ffcc00" stroke="#111111" stroke-width="3"/>
 <text x="46" y="99" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">★</text>
 <text x="72" y="99" font-size="17" font-weight="bold" fill="#111111">現在地</text>
