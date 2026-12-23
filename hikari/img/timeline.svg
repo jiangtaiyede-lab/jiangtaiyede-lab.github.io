@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" font-family="sans-serif">
+<rect width="1100" height="330" fill="#ffffff"/>
+<text x="30" y="42" font-size="24" font-weight="bold" fill="#1a3a5c">大半のプロバイダ（au one net・BIGLOBE・So-net・@nifty・コミュファnet）</text>
+<line x1="40" y1="105" x2="1060" y2="105" stroke="#2f6fb2" stroke-width="5"/>
+<circle cx="90" cy="105" r="11" fill="#2f6fb2"/><circle cx="400" cy="105" r="11" fill="#2f6fb2"/><circle cx="720" cy="105" r="13" fill="#d64545"/><circle cx="1010" cy="105" r="11" fill="#2f6fb2"/>
+<text x="90" y="82" font-size="19" text-anchor="middle" fill="#333">2026/11/1</text><text x="90" y="140" font-size="19" text-anchor="middle" fill="#333">申出スタート</text>
+<text x="400" y="82" font-size="19" text-anchor="middle" fill="#333">2027/1/1</text><text x="400" y="140" font-size="19" text-anchor="middle" fill="#333">値上げ開始（1月利用分）</text>
+<text x="720" y="82" font-size="21" font-weight="bold" text-anchor="middle" fill="#d64545">2027/1/31</text><text x="720" y="140" font-size="20" font-weight="bold" text-anchor="middle" fill="#d64545">申出の期限</text>
+<text x="1010" y="82" font-size="19" text-anchor="middle" fill="#333">2027/2/28</text><text x="1010" y="140" font-size="19" text-anchor="middle" fill="#333">手続き完了の期限</text>
+<text x="30" y="205" font-size="24" font-weight="bold" fill="#8a5a00">ASAHIネットだけ別日程（3か月遅れ）</text>
+<line x1="40" y1="262" x2="1060" y2="262" stroke="#d99a16" stroke-width="5"/>
+<circle cx="200" cy="262" r="11" fill="#d99a16"/><circle cx="480" cy="262" r="11" fill="#d99a16"/><circle cx="760" cy="262" r="13" fill="#d64545"/><circle cx="1010" cy="262" r="11" fill="#d99a16"/>
+<text x="200" y="239" font-size="19" text-anchor="middle" fill="#333">2027/2/1</text><text x="200" y="297" font-size="19" text-anchor="middle" fill="#333">申出スタート</text>
+<text x="480" y="239" font-size="19" text-anchor="middle" fill="#333">2027/4月利用分</text><text x="480" y="297" font-size="19" text-anchor="middle" fill="#333">値上げ開始</text>
+<text x="760" y="239" font-size="21" font-weight="bold" text-anchor="middle" fill="#d64545">2027/4/30</text><text x="760" y="297" font-size="20" font-weight="bold" text-anchor="middle" fill="#d64545">申出の期限</text>
+<text x="1010" y="239" font-size="19" text-anchor="middle" fill="#333">2027/5/31</text><text x="1010" y="297" font-size="19" text-anchor="middle" fill="#333">手続き完了の期限</text>
+</svg>
