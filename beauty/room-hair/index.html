@@ -475,6 +475,15 @@ footer.site .fchar{
 .peek-row img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(120,70,20,.28)}
 
 .hero-room{background:linear-gradient(120deg,#ffe3d3 0%,#ffb59f 45%,#f08a63 110%)}
+
+/* ---- AI引用強化（2026-12-29）: gift 合格形の結論ボックスと表（beauty には table 用クラスが無いため最小追加。ヒーローには触れない） ---- */
+.concl{background:#fff7cc;border:1px solid #e8d98a;border-radius:12px;padding:16px 18px;margin:16px 0}
+.concl .ttl{font-weight:900;color:#7a5b00;margin-bottom:4px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff;margin:12px 0}
+.tscroll table{border-collapse:collapse;min-width:560px;width:100%;font-size:14.5px}
+.tscroll th,.tscroll td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.tscroll th{background:var(--gold-strong);color:#fff;font-weight:800}
+@media(max-width:640px){.tscroll table{font-size:13.5px}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -513,6 +522,52 @@ footer.site .fchar{
 </div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ffefe6"/></svg>
 </div>
+
+<!-- AI引用強化（2026-12-29）: 冒頭結論＋数字まとめ＋早見表（設計書 §2-1 追加A） -->
+<section class="sec"><div class="in">
+<p>結論を先に：このお部屋のヘアケアは全16点です。シャンプー5点とヘアオイル4点が中心で、価格は1,599円〜12,099円（税込）です。送料無料は11点で、送料がかかる5点は460円か580円のどちらかです。髪の悩みの表記がある商品もあるので、ダメージヘア向け・オイリーヘア向けなどの表記から選ぶと絞りやすくなります。</p>
+<h2 class="world-name">ヘアケアの数字まとめ（自前の集計）</h2>
+<div class="tscroll"><table>
+<tr><th>価格帯</th><th>点数</th><th>価格の幅</th></tr>
+<tr><td>〜1,999円</td><td>4点</td><td>1,599円〜1,980円</td></tr>
+<tr><td>2,000〜2,999円</td><td>4点</td><td>2,086円〜2,926円</td></tr>
+<tr><td>3,000〜4,999円</td><td>4点</td><td>3,114円〜4,340円</td></tr>
+<tr><td>5,000〜9,999円</td><td>2点</td><td>5,350円〜5,391円</td></tr>
+<tr><td>10,000円〜</td><td>2点</td><td>10,970円〜12,099円</td></tr>
+</table></div>
+<div class="tscroll"><table>
+<tr><th>種類</th><th>点数</th></tr>
+<tr><td>シャンプー</td><td>5点</td></tr>
+<tr><td>ヘアオイル</td><td>4点</td></tr>
+<tr><td>リーブイン</td><td>2点</td></tr>
+<tr><td>スプレー</td><td>2点</td></tr>
+<tr><td>ヘアマスク</td><td>1点</td></tr>
+<tr><td>コンディショナー</td><td>1点</td></tr>
+<tr><td>ドライシャンプー</td><td>1点</td></tr>
+</table></div>
+<p>送料無料は11点。送料がかかるのは5点（送料460円が2点、送料580円が3点）です。</p>
+<p class="src">※計算の方法：この部屋の商品カード全16点の価格と送料表示（2026年12月14日確認）を、価格帯と種類ごとに数えています。送料込み合計は、価格（税込）に送料を足した金額です。価格と送料は変わることがあるので、購入前に販売ページで確認してください。</p>
+<h2 class="world-name">ヘアケア早見表｜価格と送料込み合計</h2>
+<div class="tscroll"><table>
+<tr><th>商品名</th><th>価格（税込）</th><th>送料</th><th>送料込み合計</th><th>容量・内容（カード表記）</th></tr>
+<tr><td>Olaplex／オラプレックス No.3 ヘアパーフェクター</td><td>4,340円 (税込)</td><td>送料無料</td><td>4,340円</td><td>100ml</td></tr>
+<tr><td>K18 リーブイン モレキュラー リペア ヘアマスク</td><td>10,970円 (税込)</td><td>送料無料</td><td>10,970円</td><td>50ml</td></tr>
+<tr><td>COLOR WOW／カラー ワウ ドリームコート スプレー</td><td>5,391円 (税込)</td><td>送料無料</td><td>5,391円</td><td>200ml</td></tr>
+<tr><td>Gisou／ギソウ ハニーインフューズド ヘアオイル</td><td>12,099円 (税込)</td><td>送料無料</td><td>12,099円</td><td>50ml</td></tr>
+<tr><td>Mielle／ミエーレ ローズマリーオイル</td><td>2,268円 (税込)</td><td>送料460円</td><td>2,728円</td><td>59ml／ビオチン配合スカルプ＆ヘアオイル</td></tr>
+<tr><td>Batiste／バティスト ドライシャンプー ボリューム</td><td>1,980円 (税込)</td><td>送料無料</td><td>1,980円</td><td>120g／ボリュームタイプ／英国製</td></tr>
+<tr><td>Shea Moisture ブラックキャスター シャンプー</td><td>2,086円 (税込)</td><td>送料460円</td><td>2,546円</td><td>384ml／ブラックキャスターオイル配合</td></tr>
+<tr><td>Aussie／オージー トータルミラクル シャンプー</td><td>2,390円 (税込)</td><td>送料無料</td><td>2,390円</td><td>360ml／ダメージヘア向け</td></tr>
+<tr><td>Garnier／ガルニエ フルクティス ココナッツ ヘアオイル</td><td>1,599円 (税込)</td><td>送料580円</td><td>2,179円</td><td>112ml／ビタミンE＆ココナッツ配合</td></tr>
+<tr><td>Garnier／ガルニエ フルクティス トリプルニュートリション オイル</td><td>1,949円 (税込)</td><td>送料580円</td><td>2,529円</td><td>150mL／3種のオイル配合</td></tr>
+<tr><td>Sukin／スーキン ディープクレンズ シャンプー</td><td>1,708円 (税込)</td><td>送料580円</td><td>2,288円</td><td>500ml／オーストラリア発／オイリーヘア向け</td></tr>
+<tr><td>OGX ココナッツミルク シャンプー</td><td>2,926円 (税込)</td><td>送料無料</td><td>2,926円</td><td>385ml／ココナッツミルク配合</td></tr>
+<tr><td>MONDAY／マンデー スムースシャンプー</td><td>3,580円 (税込)</td><td>送料無料</td><td>3,580円</td><td>354mL／広がりやすい髪向け</td></tr>
+<tr><td>Kristin Ess シグネチャー コンディショナー</td><td>3,900円 (税込)</td><td>送料無料</td><td>3,900円</td><td>296mL／全髪質向け</td></tr>
+<tr><td>Olaplex／オラプレックス No.6 ボンドスムーサー</td><td>3,114円 (税込)</td><td>送料無料</td><td>3,114円</td><td>100ml</td></tr>
+<tr><td>Color Wow ボムシェル ボリューマイザー ミニ</td><td>5,350円 (税込)</td><td>送料無料</td><td>5,350円</td><td>50mlミニ</td></tr>
+</table></div>
+</div></section>
 
 <!-- ROOM SHELF: product cards (facts verified on Rakuten, 2026-12-13) -->
 <section class="sec world-peach">
@@ -657,6 +712,14 @@ footer.site .fchar{
 <div class="peek-row"><img src="../assets/mascot-guide.webp" alt="" aria-hidden="true"><span class="bubble">さらさらヘアで、またきてね♪</span></div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fff6f9"/></svg>
 </section>
+
+<!-- AI引用強化（2026-12-29）: 選び方ガイド（設計書 §2-1 追加B） -->
+<section class="sec"><div class="in">
+<h2 class="world-name">ヘアケアの選び方｜種類と悩みの表記から</h2>
+<p>このお部屋の16点は、種類で分けるとシャンプー5点、ヘアオイル4点、リーブイン2点、スプレー2点、ヘアマスク1点、コンディショナー1点、ドライシャンプー1点です。</p>
+<p>悩みの表記がある商品から選ぶなら、ダメージヘア向けと書かれたAussie／オージー トータルミラクル シャンプー（2,390円・送料無料）、オイリーヘア向けのSukin／スーキン ディープクレンズ シャンプー（1,708円＋送料580円＝合計2,288円）、広がりやすい髪向けのMONDAY／マンデー スムースシャンプー（3,580円・送料無料）、全髪質向けのKristin Ess シグネチャー コンディショナー（3,900円・送料無料）があります。頭皮のケアには、ビオチン配合のスカルプ＆ヘアオイル、Mielle／ミエーレ ローズマリーオイル（2,268円＋送料460円＝合計2,728円）があります。</p>
+<p>シャンプー5点は354ml〜500mlの大容量が中心です。水を使わずに整えたい日は、Batiste／バティスト ドライシャンプー ボリューム（1,980円・送料無料）が、この部屋で唯一のドライシャンプーです。</p>
+</div></section>
 
 <div class="nexts">
 <a href="../">トップへもどる</a>

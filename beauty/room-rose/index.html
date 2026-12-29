@@ -475,6 +475,15 @@ footer.site .fchar{
 .peek-row img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(120,70,20,.28)}
 
 .hero-room{background:linear-gradient(120deg,#ffd9e8 0%,#f78fb8 45%,#e2689a 110%)}
+
+/* ---- AI引用強化（2026-12-29）: gift 合格形の結論ボックスと表（beauty には table 用クラスが無いため最小追加。ヒーローには触れない） ---- */
+.concl{background:#fff7cc;border:1px solid #e8d98a;border-radius:12px;padding:16px 18px;margin:16px 0}
+.concl .ttl{font-weight:900;color:#7a5b00;margin-bottom:4px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff;margin:12px 0}
+.tscroll table{border-collapse:collapse;min-width:560px;width:100%;font-size:14.5px}
+.tscroll th,.tscroll td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.tscroll th{background:var(--gold-strong);color:#fff;font-weight:800}
+@media(max-width:640px){.tscroll table{font-size:13.5px}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -513,6 +522,49 @@ footer.site .fchar{
 </div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fdeef4"/></svg>
 </div>
+
+<!-- AI引用強化（2026-12-29）: 冒頭結論＋数字まとめ＋早見表（設計書 §2-3 追加A） -->
+<section class="sec"><div class="in">
+<p>結論を先に：このお部屋のリップは全17点です。ティントが12点と中心で、価格は1,000円〜6,050円（税込）、1,999円以下が14点を占めます。送料無料は12点です。色数が書かれている商品は8点あり、色から選びたい人は色数の多い順に見ると絞りやすくなります。</p>
+<h2 class="world-name">リップの数字まとめ（自前の集計）</h2>
+<div class="tscroll"><table>
+<tr><th>価格帯</th><th>点数</th><th>価格の幅</th></tr>
+<tr><td>〜1,999円</td><td>14点</td><td>1,000円〜1,991円</td></tr>
+<tr><td>2,000〜2,999円</td><td>1点</td><td>2,200円</td></tr>
+<tr><td>5,000〜9,999円</td><td>2点</td><td>5,830円〜6,050円</td></tr>
+</table></div>
+<div class="tscroll"><table>
+<tr><th>種類</th><th>点数</th></tr>
+<tr><td>ティント</td><td>12点</td></tr>
+<tr><td>グロス・プランパー</td><td>2点</td></tr>
+<tr><td>リップスティック</td><td>1点</td></tr>
+<tr><td>バーム</td><td>1点</td></tr>
+<tr><td>リップ＆チーク</td><td>1点</td></tr>
+</table></div>
+<p>送料無料は12点。送料がかかるのは5点（送料300円が2点、330円・770円・1,000円が各1点）です。</p>
+<p class="src">※計算の方法：この部屋の商品カード全17点の価格と送料表示（2026年12月14日確認）を、価格帯と種類ごとに数えています。送料込み合計は、価格（税込）に送料を足した金額です。rom&nd ザ ジューシーラスティングティントは色により900〜1,056円のため、価格帯の数では1,056円で数えています。価格と送料は変わることがあるので、購入前に販売ページで確認してください。</p>
+<h2 class="world-name">リップ早見表｜価格と送料込み合計</h2>
+<div class="tscroll"><table>
+<tr><th>商品名</th><th>価格（税込）</th><th>送料</th><th>送料込み合計</th><th>容量・内容（カード表記）</th></tr>
+<tr><td>イヴ・サンローラン ラブシャイン リップスティック</td><td>6,050円 (税込)</td><td>送料無料</td><td>6,050円</td><td>全24色</td></tr>
+<tr><td>rom&nd／ロムアンド ザ ジューシーラスティングティント</td><td>900〜1,056円 (税込) ※色により異なる</td><td>送料無料</td><td>900〜1,056円</td><td>色により900〜1,056円・全35色</td></tr>
+<tr><td>Dior／ディオール アディクト リップ マキシマイザー</td><td>5,830円 (税込)</td><td>送料無料</td><td>5,830円</td><td>全15色</td></tr>
+<tr><td>peripera／ペリペラ インク ベルベット</td><td>1,070円 (税込)</td><td>送料無料</td><td>1,070円</td><td>送料無料（韓国製・4g）</td></tr>
+<tr><td>rom&nd／ロムアンド グラスティングメルティングバーム</td><td>1,320円 (税込)</td><td>送料無料</td><td>1,320円</td><td>全15色／ヴィーガン処方</td></tr>
+<tr><td>peripera／ペリペラ インクムードグロイティント</td><td>1,210円 (税込)</td><td>送料無料</td><td>1,210円</td><td>色：20 BROWN YAKGWA</td></tr>
+<tr><td>dasique／デイジーク ジューシーデュイティント</td><td>1,400円 (税込)</td><td>送料300円</td><td>1,700円</td><td>全26色／3.5g</td></tr>
+<tr><td>ETUDE／エチュード フィクシングティント</td><td>1,485円 (税込)</td><td>送料330円</td><td>1,815円</td><td>マットティント</td></tr>
+<tr><td>3CE ベルベットリップティント</td><td>1,000円 (税込)</td><td>送料無料</td><td>1,000円</td><td>4.0g／色：ザットベージュ</td></tr>
+<tr><td>fwee／フィー リップアンドチーク ブラーリープリンポット</td><td>1,980円 (税込)</td><td>送料無料</td><td>1,980円</td><td>30色展開／リップ＆チーク</td></tr>
+<tr><td>hince／ヒンス ムードインハンサーウォーターリキッドグロウ</td><td>1,500円 (税込)</td><td>送料300円</td><td>1,800円</td><td>4ml</td></tr>
+<tr><td>LAKA／ラカ フルーティーグラムティント</td><td>2,200円 (税込)</td><td>送料無料</td><td>2,200円</td><td>全50色</td></tr>
+<tr><td>AMUSE／アミューズ デューティント</td><td>1,099円 (税込)</td><td>送料無料</td><td>1,099円</td><td>光沢仕上げのティント</td></tr>
+<tr><td>colorgram／カラーグラム タンフルグラスティントミルク</td><td>1,155円 (税込)</td><td>送料無料</td><td>1,155円</td><td>色：17 ロージーミルク</td></tr>
+<tr><td>NYX バターグロス</td><td>1,449円 (税込)</td><td>送料1,000円</td><td>2,449円</td><td>色：クレームブリュレ／ヴィーガン処方／お取り寄せ</td></tr>
+<tr><td>CLIO／クリオ クリスタルグラムティント</td><td>1,780円 (税込)</td><td>送料無料</td><td>1,780円</td><td>韓国直送</td></tr>
+<tr><td>メイベリン ニューヨーク SPステイ ヴィニルインク</td><td>1,991円 (税込)</td><td>送料770円</td><td>2,761円</td><td>4.2ml／全8色／中国製</td></tr>
+</table></div>
+</div></section>
 
 <!-- ROOM SHELF: product cards (facts verified on Rakuten, 2026-12-13) -->
 <section class="sec world-rose">
@@ -665,6 +717,15 @@ footer.site .fchar{
 <div class="peek-row"><img src="../assets/companion-pickup.webp" alt="" aria-hidden="true"><span class="bubble">気になる色はあった？ また遊びにきてね♪</span></div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fff6f9"/></svg>
 </section>
+
+<!-- AI引用強化（2026-12-29）: 選び方ガイド（設計書 §2-3 追加B） -->
+<section class="sec"><div class="in">
+<h2 class="world-name">リップの選び方｜仕上がりと色数から</h2>
+<p>このお部屋の17点の中心はティント12点です。仕上がりで分けると、ツヤ系とマット・ベルベット系に分かれます。</p>
+<p>ツヤ仕上がりなら、光沢仕上げと明記されたAMUSE デューティント（1,099円・送料無料）、rom&nd ザ ジューシーラスティングティント（色により900〜1,056円・送料無料）、rom&nd グラスティングメルティングバーム（1,320円・送料無料）、NYX バターグロス（1,449円＋送料1,000円＝合計2,449円）、Dior アディクト リップ マキシマイザー（5,830円・送料無料）です。</p>
+<p>マット・ベルベット系は、マットティントと明記されたETUDE フィクシングティント（1,485円＋送料330円＝合計1,815円）、3CE ベルベットリップティント（1,000円・送料無料）、peripera インク ベルベット（1,070円・送料無料）です。</p>
+<p>色数で選ぶなら、色数が書かれているのは8点あります。多い順に、LAKA フルーティーグラムティント（全50色・2,200円・送料無料）、rom&nd ザ ジューシーラスティングティント（全35色）、fwee リップアンドチーク ブラーリープリンポット（30色展開・1,980円・送料無料）、dasique ジューシーデュイティント（全26色・1,400円＋送料300円＝合計1,700円）、YSL ラブシャイン リップスティック（全24色・6,050円・送料無料）です。</p>
+</div></section>
 
 <div class="nexts">
 <a href="../">トップへもどる</a>

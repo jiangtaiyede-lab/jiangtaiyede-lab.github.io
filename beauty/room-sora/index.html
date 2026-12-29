@@ -475,6 +475,15 @@ footer.site .fchar{
 .peek-row img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(120,70,20,.28)}
 
 .hero-room{background:linear-gradient(120deg,#d9e6fb 0%,#a9c3f2 45%,#7d9fe0 110%)}
+
+/* ---- AI引用強化（2026-12-29）: gift 合格形の結論ボックスと表（beauty には table 用クラスが無いため最小追加。ヒーローには触れない） ---- */
+.concl{background:#fff7cc;border:1px solid #e8d98a;border-radius:12px;padding:16px 18px;margin:16px 0}
+.concl .ttl{font-weight:900;color:#7a5b00;margin-bottom:4px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff;margin:12px 0}
+.tscroll table{border-collapse:collapse;min-width:560px;width:100%;font-size:14.5px}
+.tscroll th,.tscroll td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.tscroll th{background:var(--gold-strong);color:#fff;font-weight:800}
+@media(max-width:640px){.tscroll table{font-size:13.5px}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -513,6 +522,48 @@ footer.site .fchar{
 </div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#e8effc"/></svg>
 </div>
+
+<!-- AI引用強化（2026-12-29）: 冒頭結論＋数字まとめ＋早見表（設計書 §2-4 追加A） -->
+<section class="sec"><div class="in">
+<p>結論を先に：このお部屋のフレグランスは全16点です。オードパルファム6点、ボディミスト5点、お試しセット3点、練り香水1点、そのほかのフレグランス1点で、価格は3,040円〜34,980円（税込）です。送料無料は15点で、送料がかかるのは1点だけです。香りを試してから決めたい人は、お試しセット3点から始められます。</p>
+<h2 class="world-name">フレグランスの数字まとめ（自前の集計）</h2>
+<div class="tscroll"><table>
+<tr><th>価格帯</th><th>点数</th><th>価格の幅</th></tr>
+<tr><td>3,000〜4,999円</td><td>6点</td><td>3,040円〜4,950円</td></tr>
+<tr><td>5,000〜9,999円</td><td>6点</td><td>5,680円〜7,099円</td></tr>
+<tr><td>10,000円〜</td><td>4点</td><td>20,410円〜34,980円</td></tr>
+</table></div>
+<div class="tscroll"><table>
+<tr><th>種類</th><th>点数</th></tr>
+<tr><td>オードパルファム</td><td>6点</td></tr>
+<tr><td>ボディミスト</td><td>5点</td></tr>
+<tr><td>お試しセット</td><td>3点</td></tr>
+<tr><td>練り香水</td><td>1点</td></tr>
+<tr><td>そのほかのフレグランス</td><td>1点</td></tr>
+</table></div>
+<p>送料無料は15点。送料がかかるのは1点（Glossier You ソリッドパフュームの送料1,000円）だけです。</p>
+<p class="src">※計算の方法：この部屋の商品カード全16点の価格と送料表示（2026年12月14日確認）を、価格帯と種類ごとに数えています。送料込み合計は、価格（税込）に送料を足した金額です。価格と送料は変わることがあるので、購入前に販売ページで確認してください。</p>
+<h2 class="world-name">フレグランス早見表｜価格と送料込み合計</h2>
+<div class="tscroll"><table>
+<tr><th>商品名</th><th>価格（税込）</th><th>送料</th><th>送料込み合計</th><th>容量・内容（カード表記）</th></tr>
+<tr><td>LE LABO／ル ラボ Another 13 オードパルファム</td><td>34,980円 (税込)</td><td>送料無料</td><td>34,980円</td><td>50ml</td></tr>
+<tr><td>BYREDO／バイレード Blanche オードパルファム</td><td>21,650円 (税込)</td><td>送料無料</td><td>21,650円</td><td>50ml</td></tr>
+<tr><td>Glossier／グロッシアー You オードパルファム</td><td>20,410円 (税込)</td><td>送料無料</td><td>20,410円</td><td>50ml</td></tr>
+<tr><td>DIPTYQUE／ディプティック オルフェオン オードパルファム</td><td>34,680円 (税込)</td><td>送料無料</td><td>34,680円</td><td>75ml</td></tr>
+<tr><td>Victoria's Secret ベアバニラ シマー ミスト</td><td>3,040円 (税込)</td><td>送料無料</td><td>3,040円</td><td>250ml／シマー入り／バニラとカシミアの香り</td></tr>
+<tr><td>Victoria's Secret ピュアセダクション ミスト</td><td>3,260円 (税込)</td><td>送料無料</td><td>3,260円</td><td>250ml／プラムとフリージアの香り</td></tr>
+<tr><td>Bath & Body Works イントゥ・ザ・ナイト ミスト</td><td>4,292円 (税込)</td><td>送料無料</td><td>4,292円</td><td>236ml／ダークベリー・ジャスミン・アンバー</td></tr>
+<tr><td>Bath & Body Works ウォームバニラシュガー ミスト</td><td>4,341円 (税込)</td><td>送料無料</td><td>4,341円</td><td>236ml／バニラ・白蘭・シュガーの香り</td></tr>
+<tr><td>Sol de Janeiro チーロサ62 ミスト</td><td>6,270円 (税込)</td><td>送料無料</td><td>6,270円</td><td>90ml／ピスタチオ・塩キャラメルの香り</td></tr>
+<tr><td>Lattafa／ラターファ ヤラ モワ EDP</td><td>5,720円 (税込)</td><td>送料無料</td><td>5,720円</td><td>100ml／UAE製</td></tr>
+<tr><td>Ariana Grande クラウドピンク EDP 30mL</td><td>6,600円 (税込)</td><td>送料無料</td><td>6,600円</td><td>30mL／公式ストア</td></tr>
+<tr><td>Glossier／グロッシアー You ソリッドパフューム</td><td>7,099円 (税込)</td><td>送料1,000円</td><td>8,099円</td><td>3g／練り香水／詰め替え可能</td></tr>
+<tr><td>MAISON MARGIELA レプリカ メモリーボックス</td><td>5,680円 (税込)</td><td>送料無料</td><td>5,680円</td><td>2ml×10本セット／並行輸入品</td></tr>
+<tr><td>Clean Reserve スパークリングシュガー</td><td>7,095円 (税込)</td><td>送料無料</td><td>7,095円</td><td>50ml／限定エディション</td></tr>
+<tr><td>MAISON MARGIELA レプリカ ディスカバリーセット</td><td>3,980円 (税込)</td><td>送料無料</td><td>3,980円</td><td>2mL×4本（3種）セット</td></tr>
+<tr><td>TOCCA／トッカ ディスカバリーボックス</td><td>4,950円 (税込)</td><td>送料無料</td><td>4,950円</td><td>1.5mL×8個セット／アメリカ製</td></tr>
+</table></div>
+</div></section>
 
 <!-- ROOM SHELF: product cards (facts verified on Rakuten, 2026-12-13) -->
 <section class="sec world-sky">
@@ -657,6 +708,15 @@ footer.site .fchar{
 <div class="peek-row"><img src="../assets/companion-fairy.webp" alt="" aria-hidden="true"><span class="bubble">お気に入りの香りが見つかりますように♪</span></div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fff6f9"/></svg>
 </section>
+
+<!-- AI引用強化（2026-12-29）: 選び方ガイド（設計書 §2-4 追加B） -->
+<section class="sec"><div class="in">
+<h2 class="world-name">フレグランスの選び方｜形と香りのメモから</h2>
+<p>このお部屋の16点は、形で分けるとオードパルファム6点、ボディミスト5点、お試しセット3点、練り香水1点、そのほかのフレグランス1点です。</p>
+<p>しっかり香らせたい人はオードパルファム6点から。容量は50mlが中心で、DIPTYQUE オルフェオン オードパルファムは75ml、Ariana Grande クラウドピンク EDPは30mlです。軽くつけたい人は、236ml・250mlの大容量ボディミスト5点が比べやすくなっています。持ち運びには、詰め替え可能な練り香水のGlossier You ソリッドパフューム（3g・7,099円＋送料1,000円＝合計8,099円）があります。</p>
+<p>初めての香りは、お試しセット3点（MAISON MARGIELA レプリカ メモリーボックス 2ml×10本 5,680円／レプリカ ディスカバリーセット 2ml×4本 3,980円／TOCCA ディスカバリーボックス 1.5ml×8個 4,950円・いずれも送料無料）から試せます。</p>
+<p>香りのメモがカードに書かれているのは5点です。バニラ系は、Victoria's Secret ベアバニラ シマー ミスト（バニラとカシミア・3,040円・送料無料）とBath & Body Works ウォームバニラシュガー ミスト（バニラ・白蘭・シュガー・4,341円・送料無料）。フルーティ系は、Victoria's Secret ピュアセダクション ミスト（プラムとフリージア・3,260円・送料無料）とSol de Janeiro チーロサ62 ミスト（ピスタチオ・塩キャラメル・6,270円・送料無料）。深みのある香りは、Bath & Body Works イントゥ・ザ・ナイト ミスト（ダークベリー・ジャスミン・アンバー・4,292円・送料無料）です。香りのメモがない商品は、販売ページで香りの説明を確認してください。</p>
+</div></section>
 
 <div class="nexts">
 <a href="../">トップへもどる</a>

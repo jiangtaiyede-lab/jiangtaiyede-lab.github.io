@@ -475,6 +475,15 @@ footer.site .fchar{
 .peek-row img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(120,70,20,.28)}
 
 .hero-room{background:linear-gradient(120deg,#e2d5fa 0%,#b39de8 45%,#8f76d6 110%)}
+
+/* ---- AI引用強化（2026-12-29）: gift 合格形の結論ボックスと表（beauty には table 用クラスが無いため最小追加。ヒーローには触れない） ---- */
+.concl{background:#fff7cc;border:1px solid #e8d98a;border-radius:12px;padding:16px 18px;margin:16px 0}
+.concl .ttl{font-weight:900;color:#7a5b00;margin-bottom:4px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff;margin:12px 0}
+.tscroll table{border-collapse:collapse;min-width:560px;width:100%;font-size:14.5px}
+.tscroll th,.tscroll td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.tscroll th{background:var(--gold-strong);color:#fff;font-weight:800}
+@media(max-width:640px){.tscroll table{font-size:13.5px}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
@@ -513,6 +522,50 @@ footer.site .fchar{
 </div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#ece4fc"/></svg>
 </div>
+
+<!-- AI引用強化（2026-12-29）: 冒頭結論＋数字まとめ＋早見表（設計書 §2-6 追加A） -->
+<section class="sec"><div class="in">
+<p>結論を先に：このお部屋のベースメイクは全17点です。クッションが8点と中心で、価格は1,390円〜3,590円（税込）に収まっています。送料無料は13点です。SPFの表記があるのは5点だけなので、日焼け止め効果を重視する人は、その5点から見てください。</p>
+<h2 class="world-name">ベースメイクの数字まとめ（自前の集計）</h2>
+<div class="tscroll"><table>
+<tr><th>価格帯</th><th>点数</th><th>価格の幅</th></tr>
+<tr><td>〜1,999円</td><td>7点</td><td>1,390円〜1,991円</td></tr>
+<tr><td>2,000〜2,999円</td><td>7点</td><td>2,420円〜2,970円</td></tr>
+<tr><td>3,000〜4,999円</td><td>3点</td><td>3,560円〜3,590円</td></tr>
+</table></div>
+<div class="tscroll"><table>
+<tr><th>種類</th><th>点数</th></tr>
+<tr><td>クッション</td><td>8点</td></tr>
+<tr><td>パウダー</td><td>3点</td></tr>
+<tr><td>リキッドファンデーション</td><td>2点</td></tr>
+<tr><td>プライマー</td><td>2点</td></tr>
+<tr><td>コンシーラー</td><td>1点</td></tr>
+<tr><td>セッティングスプレー</td><td>1点</td></tr>
+</table></div>
+<p>送料無料は13点。送料がかかるのは4点（送料580円が1点、600円が2点、1,000円が1点）です。</p>
+<p class="src">※計算の方法：この部屋の商品カード全17点の価格と送料表示（2026年12月14日確認）を、価格帯と種類ごとに数えています。送料込み合計は、価格（税込）に送料を足した金額です。価格と送料は変わることがあるので、購入前に販売ページで確認してください。</p>
+<h2 class="world-name">ベースメイク早見表｜価格と送料込み合計</h2>
+<div class="tscroll"><table>
+<tr><th>商品名</th><th>価格（税込）</th><th>送料</th><th>送料込み合計</th><th>容量・内容（カード表記）</th></tr>
+<tr><td>TIRTIR／ティルティル マスクフィット レッドクッション</td><td>2,970円 (税込)</td><td>送料無料</td><td>2,970円</td><td>レッドは全6色</td></tr>
+<tr><td>CLIO／クリオ キルカバー クッション企画セット</td><td>3,560円 (税込)</td><td>送料無料</td><td>3,560円</td><td>本品＋レフィルのセット</td></tr>
+<tr><td>rom&nd／ロムアンド ベアウォータークッション</td><td>2,464円 (税込)</td><td>送料無料</td><td>2,464円</td><td>全5色</td></tr>
+<tr><td>TIRTIR／ティルティル マスクフィット オーラクッション</td><td>2,920円 (税込)</td><td>送料無料</td><td>2,920円</td><td>SPF30 PA++</td></tr>
+<tr><td>MISSHA／ミシャ M クッション プロカバー</td><td>1,815円 (税込)</td><td>送料600円</td><td>2,415円</td><td>全2色／15g</td></tr>
+<tr><td>MISSHA／ミシャ M クッション ネオカバー</td><td>1,980円 (税込)</td><td>送料600円</td><td>2,580円</td><td>SPF50+ PA+++／15g／No.21・23</td></tr>
+<tr><td>メイベリン ニューヨーク フィットミー リキッド R</td><td>1,991円 (税込)</td><td>送料無料</td><td>1,991円</td><td>SPF22／30ml</td></tr>
+<tr><td>メイベリン ニューヨーク フィットミー リキッド DN</td><td>2,420円 (税込)</td><td>送料無料</td><td>2,420円</td><td>SPF30／30ml</td></tr>
+<tr><td>メイベリン ニューヨーク フィットミー パウダー</td><td>1,760円 (税込)</td><td>送料無料</td><td>1,760円</td><td>8.5g／全4色</td></tr>
+<tr><td>メイベリン ニューヨーク フィットミー ルースセッティングパウダー</td><td>1,892円 (税込)</td><td>送料無料</td><td>1,892円</td><td>全4色</td></tr>
+<tr><td>メイベリン ニューヨーク フィットミー プライマー 01</td><td>1,859円 (税込)</td><td>送料無料</td><td>1,859円</td><td>SPF20／30ml</td></tr>
+<tr><td>espoir／エスポア ビーベルベット セバムカットクッション</td><td>2,750円 (税込)</td><td>送料無料</td><td>2,750円</td><td>15.8g</td></tr>
+<tr><td>CLIO／クリオ キルカバー ファンウェア コンシーラー</td><td>1,390円 (税込)</td><td>送料無料</td><td>1,390円</td><td>6g</td></tr>
+<tr><td>CLIO／クリオ キルカバー グラス クッション</td><td>3,560円 (税込)</td><td>送料無料</td><td>3,560円</td><td>本体＋レフィル／PDRN配合</td></tr>
+<tr><td>e.l.f.／エルフ パワーグリップ プライマー</td><td>2,499円 (税込)</td><td>送料580円</td><td>3,079円</td><td>24ml／ジェルベース</td></tr>
+<tr><td>ロレアル パリ インファリブル ブラーフェクション パウダー</td><td>2,899円 (税込)</td><td>送料1,000円</td><td>3,899円</td><td>約6g／タルクフリー／ルースタイプ</td></tr>
+<tr><td>NYX セッティングスプレー デューイ</td><td>3,590円 (税込)</td><td>送料無料</td><td>3,590円</td><td>60ml</td></tr>
+</table></div>
+</div></section>
 
 <!-- ROOM SHELF: product cards (facts verified on Rakuten, 2026-12-13) -->
 <section class="sec world-lav">
@@ -665,6 +718,14 @@ footer.site .fchar{
 <div class="peek-row"><img src="../assets/mascot-hero.webp" alt="" aria-hidden="true"><span class="bubble">お気に入りの土台が見つかりますように♪</span></div>
 <svg class="wave-b" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C240,60 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#fff6f9"/></svg>
 </section>
+
+<!-- AI引用強化（2026-12-29）: 選び方ガイド（設計書 §2-6 追加B） -->
+<section class="sec"><div class="in">
+<h2 class="world-name">ベースメイクの選び方｜SPFとセット内容から</h2>
+<p>このお部屋の17点の中心はクッション8点です。まず、SPFの表記があるのは5点だけです。高い順に、MISSHA M クッション ネオカバー（SPF50+ PA+++・1,980円＋送料600円＝合計2,580円）、TIRTIR マスクフィット オーラクッション（SPF30 PA++・2,920円・送料無料）、メイベリン フィットミー リキッド DN（SPF30・2,420円・送料無料）、フィットミー リキッド R（SPF22・1,991円・送料無料）、フィットミー プライマー 01（SPF20・1,859円・送料無料）です。SPFの表記がない商品は、販売ページで確認してください。</p>
+<p>本体＋レフィルのセットは2点あります。CLIO キルカバー クッション企画セットとCLIO キルカバー グラス クッション（いずれも3,560円・送料無料）で、続けて使う前提なら比べる候補になります。</p>
+<p>色数が書かれているのは5点です。TIRTIR マスクフィット レッドクッション（全6色・2,970円・送料無料）、rom&nd ベアウォータークッション（全5色・2,464円・送料無料）、メイベリン フィットミー パウダーとフィットミー ルースパウダー（各全4色）、MISSHA M クッション プロカバー（全2色・1,815円＋送料600円＝合計2,415円）です。</p>
+</div></section>
 
 <div class="nexts">
 <a href="../">トップへもどる</a>
