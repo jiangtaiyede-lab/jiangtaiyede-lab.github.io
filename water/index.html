@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ウォーターサーバーくらべマガジン｜月額と2年総額で比べる全10サービス</title>
+<meta name="description" content="ウォーターサーバー主要10サービスを、水代・サーバー代・電気代の公式目安まで入れた月額総額と2年総額で比較。最安は月2,970円のウォータースタンド（縛りなし）。解約金0円〜50,000円の差まで、各社の公式情報に基づいて同じ条件で並べました。">
+<style>
+:root{--ink:#1d2733;--mut:#52657a;--line:#d8dee3;--bg:#f7f7f7;--card:#fff;--acc:#19448e;--acc2:#eef3fa;--yel:#ffd900;--red:#e60033;--grn:#4c8462}
+*{box-sizing:border-box}body{margin:0;font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16.5px;letter-spacing:.025em}
+a{color:var(--acc)}
+.seclink{text-align:right;font-weight:700;font-size:14.5px;margin:10px 0 4px}
+header.site{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:10}
+header.site .in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:16px}
+.logo{font-weight:900;font-size:18px;color:var(--ink);text-decoration:none;line-height:1.3}.logo span{color:var(--red)}
+nav.g{display:flex;gap:14px;font-size:14px;margin-left:auto}nav.g a{color:var(--mut);text-decoration:none}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(23px,4.5vw,34px);line-height:1.45;margin:8px 0 12px;background:#fff;color:var(--ink);font-weight:900;padding:16px 18px 15px;border:2px solid var(--acc);border-top:9px solid var(--acc);border-radius:8px;box-shadow:0 2px 6px rgba(25,68,142,.12)}
+.ptag{display:inline-block;background:var(--acc);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.18em;padding:4px 12px 4px 14px;border-radius:4px;margin:14px 0 0}
+h2{font-size:clamp(20px,3.4vw,26px);background:var(--acc);padding:.75em 1em;position:relative;margin:40px 0 14px;line-height:1.5;color:#fff}h2::before{content:"";position:absolute;display:block;pointer-events:none;top:-4px;left:0;width:100%;height:calc(100% + 4px);box-sizing:content-box;border-top:solid 2px var(--acc);border-bottom:solid 2px var(--acc)}
+h3{font-size:19px;margin:26px 0 8px;padding-left:10px;border-left:7px solid var(--acc);line-height:1.5}
+.hero{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff;display:block}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:#5c676d;margin:6px 0 4px}
+.meta .who{background:#eef1f5;border-radius:6px;padding:2px 10px}
+.lead{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.concl{background:#fff7cc;border:1px solid #e8d98a;border-radius:12px;padding:16px 18px;margin:16px 0}
+.concl .ttl{font-weight:900;color:#7a5b00;margin-bottom:4px}
+.warn{background:#fdf2f2;border:1px solid #f0c4c4;border-radius:12px;padding:16px 18px;margin:16px 0}
+.warn .ttl{font-weight:900;color:var(--red);margin-bottom:4px}
+.marker{background:linear-gradient(transparent 62%,var(--yel) 62%);font-weight:800;padding:0 2px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.stat{flex:1 1 200px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat .num{font-size:30px;font-weight:900;color:var(--acc);line-height:1.2}
+.stat .lbl{font-size:13.5px;color:var(--mut)}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff;margin:12px 0}
+table{border-collapse:collapse;min-width:560px;width:100%;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--acc);color:#fff;font-weight:800}
+td.hl{background:var(--acc2);font-weight:800}
+.steps{display:grid;gap:12px;margin:14px 0}
+.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;gap:14px}
+.step .no{flex:0 0 auto;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center}
+.step h3{border:none;padding:0;margin:0 0 4px;font-size:18px}
+.step p{margin:4px 0}
+.cta{display:inline-block;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:12px 22px;margin:8px 0}
+.prod{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.prod h3{margin-top:0}
+.pcard{display:flex;gap:16px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:12px 0;align-items:flex-start}
+.pcard a.pimg{flex:0 0 auto;line-height:0}
+.pcard a.pimg img{width:150px;height:150px;object-fit:contain;border:1px solid var(--line);border-radius:10px;background:#fff;display:block}
+.pcard .pinfo{flex:1 1 auto;min-width:0}
+.pcard .pname{font-weight:900;font-size:17px;line-height:1.5;margin:2px 0 4px}
+.pcard .pname a{color:var(--ink);text-decoration:none}
+.pcard .pprice{font-size:15px;margin:4px 0 6px}
+.pcard .pprice strong{color:#ff0000;font-size:19px}
+@media (max-width:640px){.pcard{flex-direction:column;align-items:center}.pcard a.pimg img{width:200px;height:200px}.pcard .pinfo{width:100%}}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 18px;margin:12px 0}
+.faq dt{font-weight:900;margin:14px 0 4px;color:var(--acc)}
+.faq dd{margin:0 0 14px}
+.src{font-size:13.5px;color:var(--mut)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.pgrid figure{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;margin:0;text-align:center}
+.pgrid img{width:100%;max-width:150px;height:170px;object-fit:contain;display:block;margin:0 auto 8px}
+.pgrid figcaption{font-size:13.5px;line-height:1.6}
+.pgrid .jan{font-weight:800;color:var(--acc)}
+@media (max-width:640px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;background:var(--acc);color:#fff;text-decoration:none;padding:10px 14px;align-items:center;gap:10px;box-shadow:0 -2px 10px rgba(0,0,0,.18)}
+.stickybar .sb-name{font-weight:800;font-size:14.5px;line-height:1.4;flex:1 1 auto}
+.stickybar .sb-btn{flex:0 0 auto;background:#fff;color:var(--acc);font-weight:900;border-radius:8px;padding:8px 14px;font-size:14.5px}
+@media (max-width:768px){.stickybar{display:flex}body{padding-bottom:62px}}
+footer.site{border-top:1px solid var(--line);background:#fff;padding:24px 16px;font-size:13px;color:var(--mut)}
+footer.site .in{max-width:1080px;margin:0 auto}
+@media (max-width:640px){nav.g{display:none}table{font-size:13.5px}.stat .num{font-size:26px}}
+.disc{font-size:11.5px;color:#78909c;line-height:1.7;margin:18px 0 4px}
+.fig{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff;display:block;margin:12px 0}
+.official{background:#fff;border:2px solid var(--acc);border-radius:12px;padding:16px 18px;margin:16px 0}
+.official .ttl{font-weight:900;color:var(--acc);font-size:17px;margin-bottom:4px}
+.official p{margin:4px 0}
+.official ul{margin:8px 0 4px;padding-left:22px}
+.official li{margin:5px 0;font-weight:700}
+.talk{display:flex;gap:12px;align-items:flex-start;margin:16px 0}
+.talk img{flex:0 0 auto;width:76px;height:76px}
+.talk .bubble{position:relative;flex:1;background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:10px 16px}
+.talk .bubble::before{content:"";position:absolute;left:-9px;top:28px;width:15px;height:15px;background:#fff;border-left:1.5px solid var(--acc);border-bottom:1.5px solid var(--acc);transform:rotate(45deg)}
+.talk .who{font-weight:900;color:var(--acc);font-size:13.5px}
+.talk p{margin:2px 0}
+@media (max-width:640px){.talk img{width:58px;height:58px}.talk .bubble{padding:8px 12px}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-FXZPJWXX71');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"オシバズ","url":"https://jiangtaiyede-lab.github.io/"}</script>
+</head>
+<body>
+<header class="site"><div class="in"><a class="logo" href="./">ウォーターサーバー<span>くらべマガジン</span></a><nav class="g"><a href="./">トップ</a><a href="total-cost.html">総額で比べる</a><a href="jousui-vs-takuhai.html">浄水型と宅配型の違い</a><a href="#faq">よくある質問</a></nav></div></header>
+<main>
+<span class="ptag">ウォーターサーバーの比べ方</span>
+<h1>ウォーターサーバーは「月額総額」と「2年総額」で比べると順位が変わります【全10サービス】</h1>
+<p class="meta">2026年12月29日公開｜ウォーターサーバーくらべマガジン編集部</p>
+<img class="hero" src="img/hero.jpg" alt="グラスに水を注ぐ様子（実物写真）" width="1260" height="900">
+<div class="who"><img src="img/chara_water.svg" alt="案内役のしずく" width="64" height="64"><p>このサイトは、ウォーターサーバーを<strong>各社の公式情報だけ</strong>に基づいて比べるサイトです。「月額◯円〜」の表示だけでは、水代・サーバー代・電気代を合わせた実際の負担は分かりません。第1回は主要10サービスを、<strong>月額総額と2年総額まで同じ条件で試算</strong>して並べました。</p></div>
+<div class="concl"><p class="ttl">結論｜迷ったらこの3点から</p>
+<p>①<strong>月額の安さで選ぶなら浄水型の定額制</strong>。ウォータースタンド ピュアライフS（縛りなしプラン）は月2,970円で、解約金も0円です。<br>
+②<strong>天然水を届けてもらうならプレミアムウォーター</strong>（1セット25L 4,082円、電気代の公式目安を足すと月5,142円）。ただし最低利用期間は5年です。期間の短さならコスモウォーター smartプラス（2年）。<br>
+③<strong>契約期間の縛りなしで始めるなら</strong>、クリクラ ベーシック（違約金0円）とウォータースタンドの縛りなしプランが候補です。</p></div>
+<p class="lead"><strong>先に注意点：</strong>電気代は、公式に目安金額を公表している会社だけ試算に足しています。公表していない会社は「電気代別」と明記し、足していません。だから電気代込みの社と電気代別の社を単純に順位づけはしません。試算の条件は<a href="#total">総額試算表</a>の下と<a href="total-cost.html">総額ページ</a>に全て書いています。価格と条件は2026年12月29日に各社の公式情報で確認しました。</p>
+<h2>選び方の軸（先に定義）</h2>
+<p>このサイトでは、次の4つの軸で全サービスを同じものさしで比べます。</p>
+<div class="steps">
+<div class="step"><div class="no">1</div><div><h3>水の種類</h3><p>天然水（採水地の水をボトルで届ける）／RO水（不純物を取り除いてミネラルを調整した水）／水道水をろ過する浄水型。味や成分の根拠が違うので、まずここで分けます。違いの詳細は<a href="jousui-vs-takuhai.html">浄水型と宅配型はどちらがいいか</a>に分けました。</p></div></div>
+<div class="step"><div class="no">2</div><div><h3>月額総額</h3><p>水代＋サーバー代・サポート料＋電気代の公式目安（ある社だけ）を足した金額で見ます。「月額◯円〜」の最小表示では比べません。</p></div></div>
+<div class="step"><div class="no">3</div><div><h3>契約期間と解約金</h3><p>最低利用期間は「なし」から5年まで幅があり、期間内の解約金は0円〜50,000円と差が大きい軸です。総額と同じ重さで見ます。</p></div></div>
+<div class="step"><div class="no">4</div><div><h3>水の補充の手間</h3><p>宅配型は12Lボトル（約12kg）の受け取りと交換、浄水型はタンクへの給水が要ります。どちらが自分の生活に合うかで選びます。</p></div></div>
+</div>
+<h2>全10サービスの比較表（2026年12月29日確認）</h2>
+<div class="tscroll"><table>
+<tr><th>サービス</th><th>タイプ</th><th>水の種類</th><th>代表プラン・機種</th><th>月額総額（試算）</th><th>初期費用</th><th>最低利用期間</th><th>期間内の解約金・手数料</th><th>フィルター・メンテナンス</th><th>設置</th><th>公式サイト</th></tr>
+<tr><td class="hl">コスモウォーター</td><td>宅配</td><td>天然水</td><td>smartプラスNext／smartプラス</td><td>4,704円／5,029円</td><td>2,200円／0円</td><td>3年／2年</td><td>サーバー引取手数料 33,000円</td><td>—</td><td>床置き</td><td><a href="https://www.cosmowater.com/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">プレミアムウォーター</td><td>宅配</td><td>天然水</td><td>もっとPREMIUMプラン・amadanaスタンダード</td><td>5,142円（25Lセット）</td><td>3,300円</td><td>5年</td><td>契約解除料 45,000円（1年未満）から年数で逓減</td><td>—</td><td>床置き</td><td><a href="https://premium-water.net/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">アクアクララ</td><td>宅配</td><td>RO水＋ミネラル</td><td>2年割プラン・アクア8</td><td>4,340円</td><td>0円</td><td>2年</td><td>12,980円（更新月以外の退会）</td><td>あんしんサポート料に定期メンテナンス込み</td><td>床置き</td><td><a href="https://www.aquaclara.co.jp/clp/rks/a1/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">クリクラ</td><td>宅配</td><td>RO水</td><td>ベーシックプラン</td><td>3,960円</td><td>初回ボトル3本 5,250円（購入条件）</td><td>なし</td><td>0円</td><td>年1回のサーバー本体交換（あんしんサポートパック）</td><td>床置き</td><td><a href="https://www.crecla.jp/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">うるのん</td><td>宅配</td><td>天然水</td><td>3年プラン・Forma</td><td>4,400円（送料・電気代別）</td><td>0円</td><td>3年</td><td>16,500円（3年未満でサーバーを返す場合）</td><td>—</td><td>床置き</td><td><a href="https://ulunom.tokai.jp/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">エブリィフレシャス</td><td>浄水</td><td>水道水をろ過</td><td>lite／tall</td><td>3,373円／3,701円</td><td>0円</td><td>解約金の対象は3年</td><td>解約金 40,000円（3年未満・不課税）</td><td>カートリッジは月100L使用で年1回交換が目安・無料配送</td><td>床置き</td><td><a href="https://every.frecious.jp/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">ハミングウォーター</td><td>浄水</td><td>水道水をろ過</td><td>flows</td><td>4,121円</td><td>2,200円</td><td>2年</td><td>サーバー引取手数料 33,000円</td><td>フィルターは8か月に1回無料配送</td><td>床置き</td><td><a href="https://www.hummingwater.com/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">ウォータースタンド</td><td>浄水</td><td>水道水をろ過</td><td>ピュアライフS／ピュアライフL（縛りなしプラン）</td><td>2,970円／3,300円</td><td>0円</td><td>1年（縛りなしプラン）</td><td>0円</td><td>フィルターは9か月ごとに無料で定期配送（レンタル料に含む）</td><td>床置き（給水型）</td><td><a href="https://waterstand.jp/waterstand-purelife/3m-half.html" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">クリクラ feel free</td><td>浄水</td><td>水道水をろ過</td><td>putio（お得プラン）</td><td>3,140円</td><td>0円</td><td>5年（お得プラン）</td><td>解約金 35,000円（1年未満）から年数で逓減</td><td>フィルターは半年に1度、本体は1年に1度まるごと交換（月額に含む）</td><td>卓上</td><td><a href="https://www.crecla.jp/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+<tr><td class="hl">Locca</td><td>浄水</td><td>水道水をろ過</td><td>litta2（基本プラン）</td><td>3,100円</td><td>3,300円</td><td>5年</td><td>契約解除料 50,000円（1年未満）から年数で逓減</td><td>カートリッジ代は定額に含む</td><td>床置き</td><td><a href="https://locca.premium-water.net/" target="_blank" rel="sponsored noopener">公式サイト</a></td></tr>
+</table></div>
+<p class="src">月額総額の試算条件：宅配型は月24L（プレミアムウォーターのみ12.5L×2本＝25Lセット単位）。電気代は公式の目安金額がある社だけ加算し、ない社は加算していません（うるのんは送料も地域で変動するため含めていません）。内訳は次の試算表を見てください。</p>
+<h2 id="total">2年総額の試算表（自前の集計）</h2>
+<div class="tscroll"><table>
+<tr><th>サービス・機種</th><th>月額の内訳</th><th>月額総額</th><th>初期費用</th><th>2年総額</th><th>電気代の扱い</th></tr>
+<tr><td class="hl">ウォータースタンド ピュアライフS（縛りなし）</td><td>定額 2,970円</td><td>2,970円</td><td>0円</td><td><strong>71,280円</strong></td><td>別（公式の目安を確認できず）</td></tr>
+<tr><td class="hl">クリクラ feel free putio（お得プラン）</td><td>レンタル料 2,680円＋あんしんサポートパック 460円</td><td>3,140円</td><td>0円</td><td><strong>75,360円</strong></td><td>別（公式の目安なし）</td></tr>
+<tr><td class="hl">Locca litta2（基本プラン）</td><td>定額 2,580円＋電気代 約520円</td><td>3,100円</td><td>3,300円</td><td><strong>77,700円</strong></td><td>公式目安を加算</td></tr>
+<tr><td class="hl">ウォータースタンド ピュアライフL（縛りなし）</td><td>定額 3,300円</td><td>3,300円</td><td>0円</td><td><strong>79,200円</strong></td><td>別（公式の目安を確認できず）</td></tr>
+<tr><td class="hl">エブリィフレシャス lite</td><td>定額 2,750円＋電気代 約623円</td><td>3,373円</td><td>0円</td><td><strong>80,952円</strong></td><td>公式目安を加算</td></tr>
+<tr><td class="hl">エブリィフレシャス tall</td><td>定額 3,300円＋電気代 約401円</td><td>3,701円</td><td>0円</td><td><strong>88,824円</strong></td><td>公式目安を加算</td></tr>
+<tr><td class="hl">クリクラ ベーシック（宅配）</td><td>水 3,500円＋あんしんサポートパック 460円</td><td>3,960円</td><td>初回ボトル3本 5,250円</td><td><strong>100,290円</strong></td><td>別（公式の目安なし）</td></tr>
+<tr><td class="hl">ハミングウォーター flows</td><td>定額 3,410円＋電気代 約711円</td><td>4,121円</td><td>2,200円</td><td><strong>101,104円</strong></td><td>公式目安を加算</td></tr>
+<tr><td class="hl">アクアクララ アクア8（2年割）</td><td>水 3,240円＋あんしんサポート料 1,100円</td><td>4,340円</td><td>0円</td><td><strong>104,160円</strong></td><td>別（公式の目安なし）</td></tr>
+<tr><td class="hl">うるのん Forma（3年プラン）</td><td>水 4,400円＋レンタル料 0円</td><td>4,400円</td><td>0円</td><td><strong>105,600円</strong></td><td>別（送料も地域で変動）</td></tr>
+<tr><td class="hl">コスモウォーター smartプラスNext</td><td>水 4,320円＋電気代 384円</td><td>4,704円</td><td>2,200円</td><td><strong>115,096円</strong></td><td>公式目安を加算</td></tr>
+<tr><td class="hl">コスモウォーター smartプラス</td><td>水 4,320円＋電気代 709円</td><td>5,029円</td><td>0円</td><td><strong>120,696円</strong></td><td>公式目安を加算</td></tr>
+<tr><td class="hl">プレミアムウォーター amadanaスタンダード（もっとPREMIUM）</td><td>水 4,082円（25Lセット）＋電気代 約1,060円</td><td>5,142円</td><td>3,300円</td><td><strong>126,708円</strong></td><td>公式目安を加算 ※最低利用期間5年</td></tr>
+</table></div>
+<p>※計算の方法：2年総額＝初期費用＋月額総額×24。宅配型は月24L（12L×2本、プレミアムウォーターは25Lセット）で統一し、浄水型は使用量で変わらない定額制のため水道代を含みません。キャンペーン価格・初回特典は含めず、通常価格で統一しています。解約金は総額に入れず、比較表に条件として並記しました。クリクラ（ベーシック）の初回ボトル3本5,250円は手数料ではなく水の購入条件のため、初回分として総額に加算しています。使用量を変えた場合の金額は<a href="total-cost.html">総額ページ</a>にあります。</p>
+<p class="seclink">使用量別に見る：<a href="total-cost.html">ウォーターサーバーは結局いくらかかるか（使用量別の月額と解約金）</a></p>
+<h2>浄水型と宅配型の違い（要点）</h2>
+<p>宅配型は、水の入ったボトルが定期的に届き、空ボトルと交換して使う方式です。天然水を選べるのは宅配型だけで、使った量だけ水代がかかります。一方で12Lボトルは約12kgあり、受け取りと交換の手間がかかります。浄水型は、水道水をサーバー内のフィルターでろ過する定額制で、どれだけ使っても月額は変わりません。ボトルの保管場所も要りませんが、水の種類は「水道水のろ過」に限られ、タンクへの給水やフィルター交換の手間があります。</p>
+<p class="seclink">困りごと別に選ぶ：<a href="jousui-vs-takuhai.html">浄水型と宅配型はどちらがいいか</a></p>
+<h2>用途別のおすすめ</h2>
+<h3>とにかく月額を抑えたい</h3>
+<p>浄水型の定額制が安い部類です。ウォータースタンド ピュアライフS（縛りなしプラン、月2,970円・解約金0円）、Locca litta2（月3,100円、ただし最低利用期間5年）、クリクラ feel free putio（月3,140円、お得プランは5年契約）が2年総額でも上位です。縛りの長さとセットで見てください。</p>
+<h3>天然水を飲みたい</h3>
+<p>天然水は宅配型だけの選択肢です。プレミアムウォーター（1セット25L 4,082円〜）、コスモウォーター（12L 1本2,160円）、うるのん（12L 1本2,200円）が対象で、採水地や硬度は各社の公式案内で確認できます。</p>
+<h3>縛りなしで試したい</h3>
+<p>クリクラ ベーシックは契約期間なし・違約金0円で、1本から注文できます。ウォータースタンドの縛りなしプランも解約金0円です。どちらも「まず試す」用途に向きます。</p>
+<h3>ボトルの受け取り・交換をしたくない</h3>
+<p>浄水型はボトル配送そのものがありません。代わりに給水タンクへ水道水を注ぐ手間があります。水道直結型（ウォータースタンド アイコン等）は給水の手間もありませんが、設置工事が必要です。</p>
+<h2>個別紹介（全10サービス・同じ形式）</h2>
+
+<div class="prod" id="p-cosmo">
+<h3>コスモウォーター</h3>
+<p class="pprice">月額総額 <strong>4,704円</strong>（smartプラスNext）／<strong>5,029円</strong>（smartプラス）｜2年総額 115,096円／120,696円</p>
+<p>タイプ：宅配型・天然水（ワンウェイ方式）／水代：12L 1本2,160円／サーバーレンタル料・配送料：0円（北海道は1本216円）／電気代の公式目安：Next 月384円・プラス 月709円（エコモード使用時）／サイズ：幅30×奥行34×高さ110cm</p>
+<p><strong>良い点：</strong>サーバー代が0円で、電気代の公式目安まで公表されているため総額が読みやすい部類です。smartプラスは規定利用期間が2年と宅配型では短めです。</p>
+<p><strong>悪い点：</strong>期間内の解約はサーバー引取手数料33,000円がかかります。smartプラスNextは期間が3年です。任意オプションの安心サービス（月440円）は試算に入れていません。</p>
+<p><strong>向いている人：</strong>天然水を、総額の見通しが立つ形で始めたい人。</p>
+<a class="cta" href="https://www.cosmowater.com/" target="_blank" rel="sponsored noopener">コスモウォーター公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-premium">
+<h3>プレミアムウォーター</h3>
+<p class="pprice">月額総額 <strong>5,142円</strong>（もっとPREMIUM・amadanaスタンダード、25Lセット）｜2年総額 126,708円</p>
+<p>タイプ：宅配型・天然水（ワンウェイ方式）／水代：12.5L×2本（1セット）4,082円／サーバーレンタル料：0円（機種により220円〜）／初回登録事務手数料：3,300円／電気代の公式目安：amadanaスタンダード 約1,060円／月</p>
+<p><strong>良い点：</strong>天然水のセット単価は安い部類で、妊婦・未就学児のいる家庭向けのMOM CLUBプラン（1セット3,866円〜）もあります。</p>
+<p><strong>悪い点：</strong>もっとPREMIUMプランの最低利用期間は5年で、10サービスで最長です。契約解除料は1年未満45,000円から始まります。配送料は北海道・青森・秋田・岩手・沖縄本島で1セット220円、沖縄離島は715円かかります。</p>
+<p><strong>向いている人：</strong>長く続ける前提で、天然水の単価を抑えたい人。</p>
+<a class="cta" href="https://premium-water.net/" target="_blank" rel="sponsored noopener">プレミアムウォーター公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-aquaclara">
+<h3>アクアクララ</h3>
+<p class="pprice">月額総額 <strong>4,340円</strong>（2年割プラン・アクア8）｜2年総額 104,160円</p>
+<p>タイプ：宅配型・RO水＋ミネラル（回収型ボトル）／水代：12L 1本1,620円（2年割）／あんしんサポート料：月1,100円（設置・配達・定期メンテナンス・故障対応を含む）／申込手数料・入会金：なし／注文ノルマ：なし</p>
+<p><strong>良い点：</strong>公式ページで料金体系が明快に示されています。子育てアクアプランは対象家庭で月550円引き（アクア8なら月3,790円）です。</p>
+<p><strong>悪い点：</strong>電気代の公式目安は公表されておらず、試算には含めていません。2年割プランは更新月以外の退会で12,980円がかかります。サポート料は毎月必須です。</p>
+<p><strong>向いている人：</strong>料金の内訳がはっきりした宅配型を選びたい人。</p>
+<a class="cta" href="https://www.aquaclara.co.jp/clp/rks/a1/" target="_blank" rel="sponsored noopener">アクアクララ公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-crecla">
+<h3>クリクラ（宅配型）</h3>
+<p class="pprice">月額総額 <strong>3,960円</strong>（ベーシックプラン）｜2年総額 100,290円</p>
+<p>タイプ：宅配型・RO水（回収型ボトル）／水代：12L 1本1,750円（ベーシック）／あんしんサポートパック：月460円（加入必須・年1回のサーバー本体交換を含む）／契約期間：なし</p>
+<p><strong>良い点：</strong>契約期間の縛りがなく違約金0円で、12L 1本から注文できます。サーバーは年1回、本体ごと交換される仕組みです。</p>
+<p><strong>悪い点：</strong>初回は12Lボトル3本（5,250円）の購入が条件です。直近3か月の利用本数が6本未満の場合、月1,100円のサーバーレンタル料が発生する場合があります。電気代の公式目安は公表されていません。</p>
+<p><strong>向いている人：</strong>縛りなしで、使う量を自分で調整しながら始めたい人。</p>
+<a class="cta" href="https://www.crecla.jp/" target="_blank" rel="sponsored noopener">クリクラ公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-ulunom">
+<h3>うるのん</h3>
+<p class="pprice">月額総額 <strong>4,400円</strong>（3年プラン・Forma、送料・電気代別）｜2年総額 105,600円</p>
+<p>タイプ：宅配型・天然水（ワンウェイ方式、TOKAI）／水代：12L 1本2,200円／サーバーレンタル料：Forma 0円／契約期間：3年／配送：1回2本単位、間隔は2週・3週・4週から選択</p>
+<p><strong>良い点：</strong>配送スキップは年2回まで無料です。Grandeには電気代の目安（通常 月755円／ECOモード 月513円）が公式の申込画面に表示されています。</p>
+<p><strong>悪い点：</strong>配送料が地域で大きく変わります（1本あたり関東〜関西165円／南東北・中国・四国・九州220円／北東北275円／北海道638円／沖縄1,738円）。試算には含めていないため、地域によっては総額が上がります。3年未満でサーバーを返すと16,500円がかかります。</p>
+<p><strong>向いている人：</strong>送料の安い地域で、TOKAIの天然水を使いたい人。</p>
+<a class="cta" href="https://ulunom.tokai.jp/" target="_blank" rel="sponsored noopener">うるのん公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-every">
+<h3>エブリィフレシャス</h3>
+<p class="pprice">月額総額 <strong>3,373円</strong>（lite）／<strong>3,701円</strong>（tall）｜2年総額 80,952円／88,824円</p>
+<p>タイプ：浄水型・給水タンク方式／月額：lite 2,750円・tall 3,300円（レンタル料・カートリッジ費用を含む）／電気代の公式目安：lite 約623円〜・tall 約401円〜／除去物質数：lite 32種類・tall 55種類</p>
+<p><strong>良い点：</strong>定額で水量を気にせず使え、カートリッジは月約100L使用で年1回交換が目安、交換用は無料で届きます。初期費用・設置工事はありません。</p>
+<p><strong>悪い点：</strong>契約から3年未満の解約は解約金40,000円（不課税）で、10サービスの中で高額な部類です。水道代は月額に含まれません。</p>
+<p><strong>向いている人：</strong>長く使う前提で、浄水型の定額制を使いたい人。</p>
+<a class="cta" href="https://every.frecious.jp/" target="_blank" rel="sponsored noopener">エブリィフレシャス公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-humming">
+<h3>ハミングウォーター</h3>
+<p class="pprice">月額総額 <strong>4,121円</strong>（flows）｜2年総額 101,104円</p>
+<p>タイプ：浄水型・給水タンク方式（コスモライフ）／月額：3,410円（本州・四国・九州。北海道3,630円・沖縄3,740円）／初回出荷手数料：2,200円／電気代の公式目安：約711円／月（エコモード使用時）／除去項目：33項目</p>
+<p><strong>良い点：</strong>フィルターは8か月に1回、自動で無料配送されます。電気代の公式目安も公表されています。</p>
+<p><strong>悪い点：</strong>規定利用期間（2年）内の返却はサーバー引取手数料33,000円がかかります。支払いはクレジットカードのみです。設置後1か月の月額0円は初回特典のため、試算には含めていません。</p>
+<p><strong>向いている人：</strong>フィルター交換を自動配送に任せたい人。</p>
+<a class="cta" href="https://www.hummingwater.com/" target="_blank" rel="sponsored noopener">ハミングウォーター公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-waterstand">
+<h3>ウォータースタンド</h3>
+<p class="pprice">月額総額 <strong>2,970円</strong>（ピュアライフS・縛りなし）／<strong>3,300円</strong>（ピュアライフL・縛りなし）｜2年総額 71,280円／79,200円</p>
+<p>タイプ：浄水型・給水型（水道直結型の機種もあり）／月額：ピュアライフS 縛りなしプラン2,970円・3年プラン2,750円・5年プラン2,530円／解約金：縛りなしプランは0円</p>
+<p><strong>良い点：</strong>縛りなしプランは解約金0円で、月額も10サービスで最安です。フィルターは9か月ごと（1日9.3L使用時の目安）に無料で定期配送され、レンタル料に含まれます。</p>
+<p><strong>悪い点：</strong>ピュアライフの電気代の公式目安は確認できませんでした（試算は電気代別）。3年プラン・5年プランは解約金があり（1年未満40,000円〜）、機種で条件が分かれます。水道直結型のアイコン（月4,400円）は設置工事が必要です。</p>
+<p><strong>向いている人：</strong>縛りなし・解約金0円で、浄水型を最安で始めたい人。</p>
+<a class="cta" href="https://waterstand.jp/waterstand-purelife/3m-half.html" target="_blank" rel="sponsored noopener">ウォータースタンド公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-feelfree">
+<h3>クリクラ feel free（浄水型）</h3>
+<p class="pprice">月額総額 <strong>3,140円</strong>（putio・お得プラン）｜2年総額 75,360円</p>
+<p>タイプ：浄水型・給水タンク方式（タンク容量3L）／月額：レンタル料2,680円＋あんしんサポートパック460円／初回金：0円／プラン：お得プラン（5年）3,140円・スタンダードプラン（2年）3,440円・ライトプラン（1年）3,760円</p>
+<p><strong>良い点：</strong>putioは卓上型で置き場所を選びません。フィルターは半年に1度、本体は1年に1度まるごと交換され、いずれも月額に含まれます。</p>
+<p><strong>悪い点：</strong>お得プランは5年契約で、解約金が期間に応じて残ります（1年未満35,000円／1〜2年20,000円／2〜3年15,000円／3〜4年10,000円／4〜5年5,000円）。3Lタンクへの給水の手間があります。電気代の公式目安は公表されていません。</p>
+<p><strong>向いている人：</strong>卓上型で置きたい、本体の定期交換まで任せたい人。</p>
+<a class="cta" href="https://www.crecla.jp/" target="_blank" rel="sponsored noopener">クリクラ feel free 公式サイトで見る</a>
+</div>
+
+<div class="prod" id="p-locca">
+<h3>Locca</h3>
+<p class="pprice">月額総額 <strong>3,100円</strong>（litta2・基本プラン）｜2年総額 77,700円</p>
+<p>タイプ：浄水型・給水タンク方式（プレミアムウォーター系）／月額：litta2 2,580円・Slim-RⅡ 2,900円・Locca Smart 3,300円（レンタル料・配送料・カートリッジ代を含む）／初回登録事務手数料：3,300円／電気代の公式目安：litta2 約520円／月</p>
+<p><strong>良い点：</strong>定額は安い部類で、電気代の公式目安も公表されています。お得プラン（litta2・6年）は月2,380円です。</p>
+<p><strong>悪い点：</strong>最低利用期間は5年で、契約解除料は1年未満50,000円から始まります（1〜2年40,000円／2〜3年30,000円／3〜4年20,000円／4〜5年10,000円／5年以上0円）。水道代は別です。旧モデル「litta」は2026年10月で新規申込受付を終了しています。</p>
+<p><strong>向いている人：</strong>長く使う前提で、浄水型の定額を抑えたい人。</p>
+<a class="cta" href="https://locca.premium-water.net/" target="_blank" rel="sponsored noopener">Locca公式サイトで見る</a>
+</div>
+
+<h2>そのほかの選択肢（比較表とは別枠）</h2>
+<p>次の2件は水素水サーバーで、比較10件とはジャンルが違うため表には混ぜず、別枠で紹介します。</p>
+<div class="prod" id="p-aquabank">
+<h3>アクアバンク（水素水サーバー）</h3>
+<p>水道水から水素水を作るサーバーのレンタルです。水素水という用途で検討している人向けの選択肢で、天然水・RO水の比較とは軸が違います。申し込みは次のリンクから確認できます。</p>
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BJ2A0+B0J4BU+4NAI+60H7M" target="_blank" rel="sponsored noopener">アクアバンク水素水サーバーを見る</a>
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BJ2A0+BA220A+4K9C+TS3OI" target="_blank" rel="sponsored noopener">アクアバンク定額制プランを見る</a>
+</div>
+
+<h2 id="faq">よくある質問</h2>
+<div class="faq">
+<dt>ウォーターサーバーの月額はいくらくらいですか？</dt>
+<dd>このサイトの試算（月24L・電気代の公式目安がある社は加算）では、月2,970円（ウォータースタンド ピュアライフS・縛りなし）〜5,142円（プレミアムウォーター）の幅です。2年総額では71,280円〜126,708円になります。内訳は<a href="#total">試算表</a>を見てください。</dd>
+<dt>月額のほかにかかる費用はありますか？</dt>
+<dd>初回登録事務手数料・出荷手数料（0円〜3,300円）、電気代（公式目安で月384円〜約1,060円）、浄水型の水道代、宅配型の地域別送料（うるのん等）が代表例です。期間内の解約金も別にかかります。</dd>
+<dt>電気代は月いくらくらいですか？</dt>
+<dd>公式に目安を公表している社では、コスモウォーター384円〜709円、エブリィフレシャス約401円〜623円、Locca約520円、ハミングウォーター約711円、プレミアムウォーター約1,060円です。公表していない社は「電気代別」と明記し、試算に足していません。</dd>
+<dt>浄水型と宅配型はどちらがおすすめですか？</dt>
+<dd>月額の安さとボトルの手間のなさなら浄水型、天然水を飲みたいなら宅配型です。困りごと別の向き不向きは<a href="jousui-vs-takuhai.html">浄水型と宅配型はどちらがいいか</a>にまとめています。</dd>
+<dt>契約期間の縛りがないサービスはありますか？</dt>
+<dd>クリクラ（宅配型）ベーシックプランは契約期間なし・違約金0円です。ウォータースタンドの縛りなしプランも解約金0円です（ピュアライフS 月2,970円）。</dd>
+<dt>水を使わない月は配送を止められますか？</dt>
+<dd>宅配型は配送スキップの仕組みがありますが、条件は社ごとに違います（うるのんは年2回まで無料、3回目から1回1,100円）。浄水型は定額制のため、使わない月も月額はそのままかかります。</dd>
+<dt>ウォーターサーバーの水はそのまま赤ちゃんのミルクに使えますか？</dt>
+<dd>厚生労働省の調乳ガイドラインは、調乳に使う湯は70℃以上を保つこと、調乳後2時間以内に使わなかったミルクは捨てることを求めています。サーバーの温水は沸かした湯ではないため、各社の案内とあわせて確認してください。詳しくは<a href="jousui-vs-takuhai.html#milk">ミルクの節</a>に書いています。</dd>
+<dt>賃貸の部屋でも置けますか？</dt>
+<dd>給水タンク型の浄水型と宅配型は工事不要で置けます。水道直結型は設置工事が必要なため、賃貸では管理会社への確認が要ります。</dd>
+</div>
+<p class="seclink">次に読む：<a href="total-cost.html">ウォーターサーバーは結局いくらかかるか</a>｜<a href="jousui-vs-takuhai.html">浄水型と宅配型はどちらがいいか</a></p>
+<h2>このサイトの約束</h2>
+<p>事実は各社の公式情報に基づいて書き、公式に書かれていないことは「未確認」と明記します。金額には確認日を付け、発表や価格が更新されたらこのサイトも更新します。比較は、月額の最小表示ではなく、水代・サーバー代・電気代の公式目安まで入れた総額を、同じ条件で並べます。電気代の公式目安がない社は加算せず、その旨を明記します。</p>
+<p class="src">出典：コスモウォーター公式情報／プレミアムウォーター公式情報・公式FAQ／アクアクララ公式LP（2026年12月29日実読）／クリクラ公式情報（宅配型・feel free）／うるのん公式情報／エブリィフレシャス公式情報／ハミングウォーター公式情報／ウォータースタンド公式規約・公式製品ページ／Locca公式FAQ（2026年12月18日更新）。うるのんの地域別送料・Grandeの電気代目安、クリクラ feel free のプラン別料金と解約金、Locca の現行機種と解除料は、公式FAQ・公式文書と照合した公式確認済みの情報に基づきます。価格・条件の確認日は2026年12月29日。ヒーロー画像：Pexelsのフリーライセンス写真（Pixabay撮影）。</p>
+<p class="src">著者・編集：ウォーターサーバーくらべマガジン編集部（メーカー公式情報と公的出典に基づく編集です）。更新履歴：2026年12月29日 初版。</p>
+<p class="disc">※このページにはアフィリエイト広告が含まれます。申し込みボタンがあるのは提携済みのリンクのみで、他の会社へのリンクは公式サイトへの通常リンクです。</p>
+</main>
+<footer class="site"><div class="in">ウォーターサーバーくらべマガジン｜事実は各社の公式情報に基づきます。申し込みや解約の前には、最新の公式案内を確認してください。<br><a href="./">トップ</a>｜<a href="total-cost.html">総額で比べる</a>｜<a href="jousui-vs-takuhai.html">浄水型と宅配型の違い</a>｜<a href="#faq">よくある質問</a></div></footer>
+<a class="stickybar" href="total-cost.html"><span class="sb-name">使用量で総額は変わります</span><span class="sb-btn">総額表を見る</span></a>
+
+<script>
+(function(){if(window.__gaAff)return;window.__gaAff=1;
+document.addEventListener('click',function(e){
+try{var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';var d=h.indexOf('px.a8.net')>=0?'px.a8.net':(h.indexOf('hb.afl.rakuten.co.jp')>=0?'hb.afl.rakuten.co.jp':null);
+if(!d||typeof gtag!=='function')return;
+var y=a.getBoundingClientRect().top+window.scrollY;var H=document.documentElement.scrollHeight||1;
+var z=y<H/3?'top':(y<2*H/3?'middle':'bottom');
+gtag('event','affiliate_click',{page_path:location.pathname,link_domain:d,link_text:(a.textContent||'').trim().slice(0,60),link_zone:z});
+}catch(_){}});})();
+</script>
+</body>
+</html>
