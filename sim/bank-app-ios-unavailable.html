@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>銀行・証券アプリが急に使えない｜iOS最低バージョン引き上げの対象・対処と機種変更の2年総額比較【格安SIMくらべマガジン】</title>
+<meta name="description" content="銀行・証券・決済アプリの最低対応iOSが引き上げられ、2026年12月23日から順次使えなくなる人が出ています。しきい値は社ごとに「iOS 18以上」「18.7.7以上」「18.7.11以上」の3系統。iPhone 8・X以前で更新できない人と、ブラウザ版でも詰む人の対処、楽天モバイル・ワイモバイルへの機種変更の2年総額を公式情報でまとめました。">
+<style>
+:root{--ink:#16323a;--sub:#44545c;--line:#d5dee2;--acc:#00838b;--uq:#009ad6;--bg:#e7f5f7;--red:#b02a37;--gold:#8a6d00}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;color:var(--ink);line-height:1.8;letter-spacing:.025em;font-size:16px;background:#fff}
+header{border-bottom:1px solid var(--line);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;max-width:840px;margin:0 auto}
+.logo{font-weight:900;font-size:19px;white-space:nowrap}nav{white-space:nowrap}.logo span{color:var(--acc)}
+nav a{color:var(--sub);text-decoration:none;font-size:13px;margin-left:12px}
+main{max-width:840px;margin:0 auto;padding:0 16px 48px}
+h1{font-size:27px;line-height:1.5;margin:14px 0 10px;font-weight:900;background:#e7f5f7;border:2px solid var(--acc);border-top:12px solid var(--acc);border-radius:10px;padding:16px 18px}
+h2{font-size:21px;font-weight:900;background:#00bcd1;color:#fff;border-radius:8px;padding:10px 14px;margin:36px 0 14px;line-height:1.55}
+h3{font-size:18px;font-weight:700;border-bottom:2px solid var(--line);padding-bottom:6px;margin:26px 0 10px}
+.lead{font-size:16.5px}
+.pr{background:#fff8e1;border:1px solid #e6cf7a;border-radius:8px;padding:10px 14px;font-size:13px;color:#6b5d1e;margin:14px 0}
+.know{background:var(--bg);border-radius:12px;padding:16px 20px;margin:18px 0}
+.know b.t{font-size:17px}
+.know ul{margin:8px 0 0;padding-left:20px}
+.cpcard{border:2px solid var(--uq);border-radius:14px;padding:16px;margin:16px 0}
+.cpcard.red{border-color:#e60012}
+.cpcard .ttl{font-weight:900;font-size:18px}
+.cpcard img{width:100%;height:auto;border-radius:10px;display:block;margin:10px 0}
+.big{font-size:20px;font-weight:900}
+.note{font-size:12.5px;color:var(--sub)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:12px 0}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700}
+td.hl{background:#fff3f3;font-weight:700}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.scroll table{min-width:560px}
+.cta{display:block;background:linear-gradient(180deg,#00bcc6,#0098a2);box-shadow:0 2px 2px rgba(0,0,0,.1),0 4px 8px -4px rgba(0,0,0,.2);color:#fff;text-align:center;font-weight:900;font-size:17px;padding:15px;border-radius:999px;text-decoration:none;margin:18px 0}
+.cta small{display:block;font-weight:400;font-size:12px}
+.banner{font-weight:900;text-align:center;font-size:17px;margin:20px 0}
+img.fig{width:100%;height:auto;border-radius:12px;display:block;margin:12px 0}
+img.logoimg{width:100%;height:72px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px}
+img.rkimg{height:26px;vertical-align:middle;margin-right:6px;border-radius:4px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 20px}
+.toc ol{margin:6px 0;padding-left:22px}
+.hist{font-size:13.5px;color:var(--sub)}
+.src{font-size:12.5px;color:var(--sub)}
+.faq dt{font-weight:700;margin-top:16px}
+.faq dd{margin:6px 0 0}
+.close{border:2px solid var(--line);border-radius:14px;padding:16px;margin:20px 0}
+@media(max-width:640px){h1{font-size:22px}h2{font-size:18px}.logo{font-size:16px}nav a{margin-left:8px;font-size:12px}}
+
+.tabs{display:flex;gap:8px;margin:14px 0 0}
+.tabs button{flex:1;padding:12px 8px;border:2px solid var(--uq);background:#fff;color:var(--acc);font-weight:700;font-size:14.5px;border-radius:10px 10px 0 0;cursor:pointer;font-family:inherit}
+.tabs button.on{background:var(--uq);color:#fff}
+.tabpanel{display:none}
+.tabpanel.on{display:block}
+.tabpanel .cpcard{margin-top:0;border-radius:0 0 14px 14px}
+
+.floatbtns{position:fixed;right:10px;bottom:14px;display:flex;flex-direction:column;gap:10px;z-index:50}
+.floatbtns a{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.92);border:2px solid #4dd0e1;color:#0097a7;text-decoration:none;font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+.lead strong{color:#009ad6}
+.notes{list-style:none;margin:8px 0;padding:0;font-size:13.5px}.notes li{padding-left:1.2em;text-indent:-1.2em;margin:3px 0}.notes li::before{content:"※";margin-right:.2em;color:#009ad6;font-weight:700}
+
+picture{display:block;width:100%}picture img{width:100%;height:auto;display:block}
+table{font-size:15px}.note{font-size:13.5px}.notes{font-size:14px}.src{font-size:13.5px}.cta small{font-size:13px}.hist{font-size:14px}
+.disc{font-size:11.5px;color:#78909c;line-height:1.7;margin:18px 0 4px}.prnote{font-size:12px;color:#78909c;margin:2px 0 10px}.mk{background:linear-gradient(transparent 62%,#ffe500 62%);font-weight:700;padding:0 2px}.rb{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#00838b;color:#fff;font-weight:900;font-size:13px;margin-right:6px;vertical-align:middle;padding:0 4px}.rb.gold{background:#b8860b}tr.best td{background:#fff8e1}td.hl,th.hl{background:#fff8e1}
+
+.talk{display:flex;gap:12px;align-items:flex-start;margin:16px 0}
+.talk img{flex:0 0 auto;width:76px;height:76px}
+.talk .bubble{position:relative;flex:1;background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:10px 16px}
+.talk .bubble::before{content:"";position:absolute;left:-9px;top:28px;width:15px;height:15px;background:#fff;border-left:1.5px solid var(--acc);border-bottom:1.5px solid var(--acc);transform:rotate(45deg)}
+.talk .who{font-weight:900;color:var(--acc);font-size:13.5px}
+.talk p{margin:2px 0}
+@media (max-width:640px){.talk img{width:58px;height:58px}.talk .bubble{padding:8px 12px}}
+.seclink{margin:12px 0;text-align:right;font-weight:700}.seclink a{color:var(--acc)}
+/* linkify 2026-11-30 */
+td a.cell,th a.cell{font-weight:700}
+a.imglink{display:block}
+.stickybar{display:none}
+@media (max-width:768px){.stickybar{display:flex;align-items:center;position:fixed;left:0;right:0;bottom:0;height:62px;z-index:60;background:#fff;border-top:2px solid var(--acc);box-shadow:0 -2px 10px rgba(0,0,0,.14);padding:6px 12px calc(6px + env(safe-area-inset-bottom))}.stickybar a{display:flex;align-items:center;justify-content:center;width:100%;max-width:1080px;margin:0 auto;min-height:46px;border-radius:999px;background:linear-gradient(180deg,#00bcc6,#0098a2);color:#fff!important;font-weight:800;text-decoration:none;padding:6px 16px;text-align:center}body{padding-bottom:62px}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXZPJWXX71"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FXZPJWXX71');
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://jiangtaiyede-lab.github.io/"}, {"@type": "ListItem", "position": 2, "name": "格安SIMくらべマガジン", "item": "https://jiangtaiyede-lab.github.io/sim/"}, {"@type": "ListItem", "position": 3, "name": "銀行・証券アプリが急に使えない｜iOS最低バージョン引き上げの対象・対処と機種変更の2年総額比較", "item": "https://jiangtaiyede-lab.github.io/sim/bank-app-ios-unavailable.html"}]}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"オシバズ","url":"https://jiangtaiyede-lab.github.io/"}</script>
+</head>
+<body>
+<header class="site"><a href="https://jiangtaiyede-lab.github.io/sim/">格安SIM<em>くらべマガジン</em></a><nav><a href="https://jiangtaiyede-lab.github.io/sim/">ホーム</a></nav></header>
+<main>
+<h1>銀行・証券アプリが急に使えない｜iOSの最低バージョン引き上げで対象になる人と、機種変更の2年総額</h1>
+<img src="img/ios_hero.jpg" alt="ホームボタンがある古いiPhoneを手に持った実物写真" style="width:100%;border-radius:12px;margin:8px 0 4px">
+<p class="src">出典：各社の公式お知らせ（2026年12月31日確認）。料金は楽天モバイル・ワイモバイル公式の2026年12月31日確認分です。</p>
+<div class="talk"><img src="img/chara_hikari_point.svg" alt="案内キャラクター「ヒカリ」"><div class="bubble"><div class="who">ヒカリ（料金・節約係）</div><p>結論から言うね。2026年12月23日から、銀行・証券・決済アプリの<strong>最低対応iOSの引き上げ</strong>が各社で順次始まっています。まず大事なのは、しきい値は<strong>全社一律ではありません</strong>。「iOS 18以上」「18.7.7以上」「18.7.11以上」の3系統があり、自分の銀行がどれかで対象かどうかが変わります。そして<strong>iPhone 8・X・7以前は、iOS 18系そのものに入れない</strong>ため全社の対象です。更新できない人の受け皿は「ブラウザ版」ですが、銀行によってはブラウザでも詰むので、その書き分けまで下にまとめました。</p></div></div>
+
+<h2>自分は対象か｜カギは「機種」と「銀行ごとのしきい値」</h2>
+<h3>対象になるのは、大きく2つの層です</h3>
+<ul>
+<li><strong>iOSを上げられない人</strong>：iPhone 8・X・7以前、iPhone SE（第1世代）は、iOS 18系自体に対応していません。この層は、しきい値がどの系統の銀行でも対象になります。逆に<strong>iPhone XS・XR以降はiOS 18.7.13まで上げられる</strong>ため、更新すれば今回の全条件を満たせます（iPhone 11以降・SE第2世代以降は最新のiOSへ更新可能）</li>
+<li><strong>ブラウザ版でも詰む人</strong>：アプリが使えなくてもブラウザ版で代替できる銀行が多い一方、例外があります。<strong>ゆうちょ銀行</strong>はブラウザ版「ゆうちょダイレクト」で送金・支払いをするのに<strong>有料トークンが必要で、申し込みから使えるまで約1か月</strong>かかります（書面で再申し込みすると、お客さま番号も変わります）。<strong>三井住友銀行</strong>は、SMBCセーフティパスを登録した端末がiOS 18にできないと<strong>ブラウザからもログインできなくなります</strong>（解除は別の端末での本人確認か窓口手続き）。<strong>みずほ銀行</strong>は、アプリで振込用暗証番号を出していた人はブラウザだけでは振込できず、ご利用カード等の申し込みが必要です</li>
+</ul>
+<img src="img/ios_bank_app.jpg" alt="スマートフォンで銀行アプリを操作している実物写真" style="width:100%;border-radius:12px;margin:8px 0 4px">
+<h3>社ごとのしきい値（公式確認分）</h3>
+<div class="tscroll"><table class="tbl"><tr><th>社・アプリ</th><th>最低対応iOS（変更後）</th><th>開始日</th><th>公式が示す対処</th></tr>
+<tr><td>三井住友銀行（三井住友銀行アプリ）</td><td class="hl">iOS 18以上</td><td>2026年12月23日より順次</td><td>iOS 18以上への更新＋アプリ最新版が必須。セーフティパス登録端末が更新できない場合は上記のとおりブラウザも不可</td></tr>
+<tr><td>みずほ銀行（みずほ銀行アプリ）</td><td class="hl">iOS 18以上</td><td>2026年12月25日以降</td><td>ブラウザ版「みずほダイレクト」を案内。ただし振込用暗証番号をアプリで出していた人は、ご利用カード等の申し込みが必要</td></tr>
+<tr><td>楽天証券（iSPEED／iSPEED 先物／iSPEED FX／iGrow）</td><td class="hl">第1弾：iOS 18以上／第2弾：18.7.7以上</td><td>第1弾は2026年12月24日夕方、第2弾は12月30日夕方</td><td>更新できない端末ではアプリ利用不可。建玉・未約定注文がある場合はウェブサイトや別の端末で取引</td></tr>
+<tr><td>ゆうちょ銀行（ゆうちょ通帳アプリ・ゆうちょ認証アプリ）</td><td class="hl">iOS 18.7.7以上</td><td>2026年12月28日より順次</td><td>ゆうちょダイレクト（ブラウザ版・無料）、ATM・窓口、他の端末。ただし送金には有料トークンが必要で開始まで約1か月</td></tr>
+<tr><td>りそなグループ（りそな・埼玉りそな・関西みらい・みなと）</td><td class="hl">iOS 18.7.7以上</td><td>2026年12月28日7時</td><td>マイゲートのスマホ認証はハードウェアトークンへの切り替えが必要で、届くまで約10日</td></tr>
+<tr><td>d払い</td><td class="hl">iOS 18.7.7以上</td><td>2026年12月28日をもってサポート終了</td><td>最新のiOSへの更新。公式お知らせに「ご利用の機種によってはOSのアップデートができない場合がございます。その際は、セキュリティ確保の観点から、<strong>機種の変更をご検討ください</strong>」と明記</td></tr>
+<tr><td>マネックス証券（対象8アプリ）</td><td class="hl">マネックス証券アプリは18.7.11未満が終了（FXアプリは18.7未満、アプリにより異なる）</td><td>2026年12月29日以降順次</td><td>ウェブサイトや別の端末での取引</td></tr>
+</table></div>
+<div class="talk"><img src="img/chara_hikari_warn.svg" alt="案内キャラクター「ヒカリ」"><div class="bubble"><div class="who">ヒカリ（料金・節約係）</div><p>ネットでよく見る「iOS 18.7.7未満は全部使えなくなる」という言い方は<strong>正確ではありません</strong>。三井住友・みずほ・楽天証券（第1弾）の線は「18以上」で、マネックス証券アプリは「18.7.11以上」とさらに上です。自分のiPhoneのiOSバージョンは「設定 → 一般 → 情報」で確認できます。使っている銀行の行と見比べてください。</p></div></div>
+
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8C2PDU+5W58+5YRHE" rel="nofollow sponsored noopener" target="_blank">楽天モバイルの乗り換え条件を公式サイトで確認する<small>乗り換えで10,000ポイント（要事前エントリー）</small></a>
+<h2>期限｜終了が始まるスケジュール</h2>
+<div class="tscroll"><table class="tbl"><tr><th>日付</th><th>内容</th></tr>
+<tr><td>2026年12月23日</td><td>三井住友銀行が順次開始（iOS 18未満が対象）</td></tr>
+<tr><td>2026年12月24日夕方</td><td>楽天証券の第1弾（iOS 18未満の4アプリが終了）</td></tr>
+<tr><td>2026年12月25日以降</td><td>みずほ銀行（iOS 18未満の対応を終了）</td></tr>
+<tr><td>2026年12月28日</td><td>ゆうちょ銀行が順次開始（18.7.7未満）／りそなグループ（7時から18.7.6以下は利用不可）／d払い（18.7.6以下のサポート終了）</td></tr>
+<tr><td>2026年12月29日以降</td><td>マネックス証券が順次開始（アプリごとに基準が異なる）</td></tr>
+<tr><td>2026年12月30日夕方</td><td>楽天証券の第2弾（18.7.7未満も終了、対象はトウシルを含む5アプリ）</td></tr>
+</table></div>
+<p>「順次」とある社は、開始日を過ぎてもまだ使えている場合があります。ただし予告なく自分の番が来るため、対象の機種を使っている人は、使えなくなる前に対処を済ませる前提で動いてください。各社は今後も最低バージョンを随時引き上げる旨を明言しているため、一度対処しても、古い機種のままでは同じことが繰り返されます。</p>
+
+<h2>手続き｜まずやることは3つ</h2>
+<h3>やり方1：iOSを更新する（iPhone XS・XR以降の人）</h3>
+<p>iPhone XS・XR以降なら、iOS 18.7.13まで更新でき、今回の3系統すべての条件を満たせます。手順は「設定 → 一般 → ソフトウェアアップデート」から最新のiOSをインストールし、あわせて各アプリも最新版に更新してください。これが一番安く済む対処です。</p>
+<h3>やり方2：ブラウザ版・別の端末でしのぐ（更新できない人）</h3>
+<p>iPhone 8・X以前の人は、ブラウザ版のインターネットバンキングや、家族の端末・パソコンでの取引に切り替えるのが公式の案内です。ただし先に書いたとおり、<strong>ゆうちょ銀行は送金用トークンの到着まで約1か月</strong>、<strong>りそなグループはハードウェアトークンの到着まで約10日</strong>かかり、<strong>三井住友銀行はセーフティパスの条件次第でブラウザ自体に入れません</strong>。給与の受け取りや支払いの期限がある人は、この待ち時間を見込んで早めに申し込んでください。</p>
+<h3>やり方3：機種変更する（更新できず、ブラウザでも詰む人）</h3>
+<p>d払いの公式お知らせが「機種の変更をご検討ください」と明記しているように、更新できない機種を使い続ける限り、対象は今後も広がります。電話番号はそのままに、対応機種へ乗り換える（MNP）場合の総額を、次の節で楽天モバイルとワイモバイルで比べます。乗り換え手続きの流れや不安点は<a href="sim-switch-guide.html">格安SIMの乗り換えガイド</a>にまとめています。</p>
+<img src="img/ios_unboxing.jpg" alt="新しいスマートフォンを箱から取り出す実物写真" style="width:100%;border-radius:12px;margin:8px 0 4px">
+
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+9BSPOI+424K+BWVTE" rel="nofollow sponsored noopener" target="_blank">ワイモバイルの乗り換え特典を確認する<small>Y!mobile正規取扱店【Yステーション】／乗り換えで15,000円相当を還元</small></a>
+<h2>乗り換え先の比較｜iPhone 17eと回線の2年総額（2026年12月31日確認）</h2>
+<p>機種変更するなら、端末代と回線料を合わせた2年総額で比べるのが確実です。当サイトが提携する2社について、公式料金から当サイトで計算しました。</p>
+<div class="know"><b class="t">計算の条件</b><ul>
+<li>端末は両社とも <strong>iPhone 17e（256GB）</strong> を他社からの乗り換え（MNP）と同時に購入し、端末代は一括価格（楽天モバイル 133,400円／ワイモバイル 133,344円＝シンプル3 M・Lの場合）</li>
+<li>月額は割引前の料金で24か月分を計算（楽天モバイルの段階制は、その容量帯の料金が続くものとして固定）</li>
+<li>初期費用は、楽天モバイル 0円（同一名義の累計4回線目まで）／ワイモバイルはオンラインストアの事務手数料無料を前提に0円として計算</li>
+<li>通話料・オプション料・ポイント還元は含みません。2年総額＝端末代＋月額×24か月＋初期費用（当サイトの計算）</li>
+</ul></div>
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0">
+<img src="img/logo_rakuten.svg" alt="楽天モバイルのロゴ" style="width:100%;height:54px;object-fit:contain;background:#fff;border:1px solid #d5dee2;border-radius:8px;padding:4px">
+<img src="img/logo_ymobile.svg" alt="ワイモバイルのロゴ" style="width:100%;height:54px;object-fit:contain;background:#fff;border:1px solid #d5dee2;border-radius:8px;padding:4px">
+</div>
+<div class="tscroll"><table class="tbl"><tr><th>乗り換え先</th><th>プランと月額（税込）</th><th>端末代（一括）</th><th>2年総額</th><th>公式で確認する</th></tr>
+<tr><td><img src="img/logo_rakuten.svg" alt="楽天モバイルのロゴ" style="width:104px;height:40px;object-fit:contain;display:block;margin-bottom:4px">楽天モバイル</td><td>Rakuten最強プラン 〜3GB：1,078円／月</td><td>133,400円</td><td><strong>159,272円</strong></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8C2PDU+5W58+5YRHE" rel="nofollow sponsored noopener" target="_blank">楽天モバイル 公式サイト</a></td></tr>
+<tr><td>楽天モバイル</td><td>Rakuten最強プラン 〜20GB：2,178円／月</td><td>133,400円</td><td><strong>185,672円</strong></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8C2PDU+5W58+5YRHE" rel="nofollow sponsored noopener" target="_blank">楽天モバイル 公式サイト</a></td></tr>
+<tr><td>楽天モバイル</td><td>Rakuten最強プラン 無制限：3,278円／月</td><td>133,400円</td><td><strong>212,072円</strong></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8C2PDU+5W58+5YRHE" rel="nofollow sponsored noopener" target="_blank">楽天モバイル 公式サイト</a></td></tr>
+<tr><td><img src="img/logo_ymobile.svg" alt="ワイモバイルのロゴ" style="width:104px;height:40px;object-fit:contain;display:block;margin-bottom:4px">ワイモバイル</td><td>シンプル3 M（30GB）：4,378円／月</td><td>133,344円</td><td><strong>238,416円</strong></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+9BSPOI+424K+BWVTE" rel="nofollow sponsored noopener" target="_blank">Y!mobile正規取扱店で確認する</a></td></tr>
+</table></div>
+<ul class="notes">
+<li>ワイモバイルのシンプル3 S（5GB・月3,278円）は端末代の割引対象外のため、端末セットの表ではシンプル3 Mで計算しました。回線だけの2年総額は、シンプル3 Sが78,672円、シンプル3 Mが105,072円です</li>
+<li>端末を「2年で返却する買い方」にすると、最初の2年の端末負担は大きく下がります。楽天モバイルの「買い替え超トクプログラム」は48回払いの1〜24回目が月1円（乗り換え等の条件あり、25か月目に端末を返却）で2年負担は24円、ワイモバイルの「新トクするサポート(A)」は1〜24回目が月229円で2年実質5,496円（25か月目に返却）です。使う場合は、上の2年総額から一括の端末代を、この負担額に置き換えて読んでください</li>
+<li>乗り換え特典は2年総額に含めていません。楽天モバイルは乗り換えで10,000ポイント（要事前エントリー）、ワイモバイルはY!mobile正規取扱店【Yステーション】経由の乗り換えで15,000円相当の還元があります（条件は各社の公式ページで確認してください）</li>
+<li>今の端末がそのまま使える人（SIMのみの乗り換え）は、回線だけの2年総額が楽天モバイル 〜3GB 25,872円／〜20GB 52,272円／無制限 78,672円です</li>
+</ul>
+<p>料金プラン全体の比較は<a href="index.html">格安SIMの比較トップ</a>、キャンペーンの詳しい条件は<a href="index.html#campaign">キャンペーン比較の節</a>にまとめています。</p>
+
+<h2>よくある質問</h2>
+<div class="faq"><h3>Q. iPhone XSを使っています。対象ですか？</h3><p>A. XS・XRはiOS 18.7.13まで更新できるため、最新の状態に更新すれば今回の3系統すべての条件を満たせます。まずは「設定 → 一般 → ソフトウェアアップデート」を確認してください。</p></div>
+<div class="faq"><h3>Q. 「iOS 18.7.7未満は全部のアプリが使えなくなる」というのは本当ですか？</h3><p>A. 正確ではありません。しきい値は社ごとに「iOS 18以上」（三井住友・みずほ・楽天証券の第1弾）、「18.7.7以上」（ゆうちょ・りそな・d払い・楽天証券の第2弾）、「18.7.11以上」（マネックス証券アプリ）の3系統があります。自分の銀行の条件で判断してください。</p></div>
+<div class="faq"><h3>Q. iPhone 8です。もうアプリは使えませんか？</h3><p>A. iPhone 8はiOS 18系に対応していないため、対象の社のアプリは順次使えなくなります。開始日は社ごとに2026年12月23日〜30日に分かれ、「順次」の社はまだ使えている場合もありますが、対処は早めが安全です。</p></div>
+<div class="faq"><h3>Q. ブラウザ版があれば、機種変更しなくても大丈夫ですか？</h3><p>A. 銀行によります。ゆうちょ銀行はブラウザ版で送金するには有料トークンが必要で、使えるまで約1か月かかります。三井住友銀行はSMBCセーフティパスの登録端末がiOS 18にできないとブラウザからもログインできません。みずほ銀行は振込用暗証番号をアプリで出していた人は、ブラウザだけでは振込できません。支払いの期限がある人は、この待ち時間に注意してください。</p></div>
+<div class="faq"><h3>Q. なぜ急に使えなくなったのですか？</h3><p>A. Appleが2026年12月21日（現地時間）に脆弱性3件を修正したiOS／iPadOS 27.3.1を公開したことが、各社の公式の理由です。古いiOSを狙う不正送金・不正アクセスへの対策として、各社が最低対応バージョンを引き上げました。</p></div>
+<div class="faq"><h3>Q. 機種変更すると電話番号は変わりますか？</h3><p>A. MNP（乗り換え）で申し込めば、今の電話番号をそのまま使えます。手続きの流れは<a href="sim-switch-guide.html">格安SIMの乗り換えガイド</a>にまとめています。</p></div>
+
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BGUDR+8C2PDU+5W58+5YRHE" rel="nofollow sponsored noopener" target="_blank">楽天モバイルの乗り換え条件を公式サイトで確認する<small>乗り換えで10,000ポイント（要事前エントリー）</small></a>
+<p class="src">写真素材：Cult of Mac／Signature Bank／Bursa'da Haber（各サイトで公開されている実物写真）</p><p class="disc">※このページにはアフィリエイト広告が含まれます。リンク経由で申し込みがあると紹介料が発生しますが、順位と点数は料金・条件の比較基準だけで付けています。</p><p class="src"><a href="index.html">格安SIMおすすめ比較ランキング（トップ）</a>｜<a href="about.html">運営者情報</a></p></main>
+<script>
+document.querySelectorAll('a[href^="https://px.a8.net"],a[href^="https://hb.afl.rakuten.co.jp"]').forEach(function(a){a.addEventListener('click',function(){if(typeof gtag==='function'){gtag('event','affiliate_click',{link_url:a.href,link_text:(a.textContent||'').trim().slice(0,80),link_zone:(a.closest('table')?'table':(a.classList.contains('cta')?'cta':'body')),link_domain:(a.href.indexOf('rakuten')>-1?'rakuten':'a8')});}});});
+</script>
+</body>
+</html>
